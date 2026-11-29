@@ -298,13 +298,13 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 /* ---------- location map: India → Punjab → Mohali, scroll-driven 3D zoom ---------- */
 .abx-loc__map{position:relative;border-radius:1.6rem;overflow:hidden;background:#211c19;min-height:60rem;isolation:isolate;perspective:1400px}
 .abx-loc__plane{position:absolute;inset:-70%;transform-origin:50% 58%;will-change:transform}
-.abx-loc__map::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(#211c19 0%,rgba(33,28,25,.92) 14%,rgba(33,28,25,.55) 28%,rgba(33,28,25,0) 44%)}
+.abx-loc__map::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;opacity:var(--fog,0);background:linear-gradient(#211c19 0%,rgba(33,28,25,.92) 14%,rgba(33,28,25,.55) 28%,rgba(33,28,25,0) 44%)}
 .abx-loc__svgwrap,.abx-loc__svgwrap svg{position:absolute;inset:0;width:100%;height:100%;display:block}
 .abx-loc__map .m-grid{fill:none;stroke:rgba(255,255,255,.055);stroke-width:1;vector-effect:non-scaling-stroke}
 .abx-loc__map .m-nb{fill:#211c19;stroke:none}
-.abx-loc__map .m-states path{fill:#2e2723;stroke:#5a4b43;stroke-width:.9;stroke-linejoin:round;vector-effect:non-scaling-stroke;transition:fill .25s}
-.abx-loc__map .m-pb__top{fill:#2e2723;stroke:#ffd2bf;stroke-width:1;stroke-linejoin:round;vector-effect:non-scaling-stroke}
-.abx-loc__map .m-pb__side{fill:#2e2723;stroke:none}
+.abx-loc__map .m-states path{fill:#3a312b;stroke:#76645a;stroke-width:.9;stroke-linejoin:round;vector-effect:non-scaling-stroke;transition:fill .25s}
+.abx-loc__map .m-pb__top{fill:#3a312b;stroke:#ffd2bf;stroke-width:1;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.abx-loc__map .m-pb__side{fill:#3a312b;stroke:none}
 .abx-loc__map .m-lbl text{font-family:"Sora",system-ui,sans-serif;font-weight:600;letter-spacing:.18em;fill:rgba(255,236,226,.5);text-anchor:middle;opacity:0;pointer-events:none}
 .abx-loc__map .m-lbl .m-lbl__pb{fill:#fff;font-weight:700;letter-spacing:.22em}
 .abx-loc__map .m-mohali{fill:transparent}

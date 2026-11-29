@@ -69,7 +69,8 @@
     return `${(cx - w / 2).toFixed(1)} ${(cy - h / 2).toFixed(1)} ${w.toFixed(1)} ${h.toFixed(1)}`;
   };
   const F = 2.4; // the plane is 1.9x the card, so its edges never come into view when it tilts and turns
-  const vbIndia = () => fit(IN[0], IN[1], IN[2], IN[3], 1.14);
+  // extra room above India so Jammu & Kashmir sits clear of the step chips
+  const vbIndia = () => fit(IN[0], IN[1] - (IN[3] - IN[1]) * 0.12, IN[2], IN[3], 1.06);
   const vbPunjab = () => { const cx = (PB[0] + PB[2]) / 2 + 20, cy = (PB[1] + PB[3]) / 2 + 20, w = (PB[2] - PB[0]) * 1.9, h = (PB[3] - PB[1]) * 1.9; return fit(cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2, 1); };
   const vbMohali = () => { const w = (PB[2] - PB[0]) * 1.62, h = (PB[3] - PB[1]) * 1.22, cx = MO[0] - 44, cy = MO[1] + 4; return fit(cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2, 1); };
 
@@ -108,7 +109,7 @@
     };
 
     if (typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined' || matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      svg.setAttribute('viewBox', vbPunjab()); top.style.fill = '#FF5A1F'; side.style.fill = '#9c3510';
+      map.style.setProperty('--fog', 0); svg.setAttribute('viewBox', vbPunjab()); top.style.fill = '#FF5A1F'; side.style.fill = '#9c3510';
       map.classList.add('is-static'); steps.forEach((s, i) => s.classList.toggle('is-on', i === 2));
       requestAnimationFrame(placePin); addEventListener('resize', () => { svg.setAttribute('viewBox', vbPunjab()); placePin(); });
       return;
@@ -136,6 +137,7 @@
     });
     tl.to(svg, { attr: { viewBox: vbPunjab }, duration: 1 }, 0)
       .to(plane, { rotationX: 46, rotationZ: -8, scale: 1.22, yPercent: 3, duration: 1 }, 0)
+      .fromTo(map, { '--fog': 0 }, { '--fog': 1, duration: 0.6, ease: 'none' }, 0.2) // horizon fade only once the map tilts
       .to(statesG, { opacity: 0.62, duration: 0.5 }, 0.35)
       .to([top, pbLabel], { y: -3.2, duration: 0.55 }, 0.42)
       .to(top, { fill: '#FF5A1F', duration: 0.55 }, 0.42)
