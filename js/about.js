@@ -123,13 +123,16 @@
       steps.forEach((s, k) => s.classList.toggle('is-on', k === i));
       map.classList.toggle('is-moved', p > 0.03);
     };
-    const pinEl = (innerWidth >= 1024 && map.parentElement.offsetHeight <= innerHeight - 110) ? map.parentElement : map;
+    // desktop: hold map + text column in the middle of the screen; mobile: hold the whole block with its bottom
+    // at the bottom of the screen, so the languages card stays visible right above the map while it zooms
+    const wide = innerWidth >= 1024 && map.parentElement.offsetHeight <= innerHeight - 110;
+    const pinEl = map.parentElement;
     const tl = gsap.timeline({
       defaults: { ease: 'power2.inOut' },
       scrollTrigger: {
         // the map (desktop: map + its text column) stops in the middle of the screen, fully visible,
         // and the zoom plays while it is held there; then the page carries on to the next section
-        trigger: pinEl, pin: true, start: 'center 54%', end: () => '+=' + Math.round(innerHeight * 1.25),
+        trigger: pinEl, pin: true, start: wide ? 'center 54%' : 'bottom bottom-=14', end: () => '+=' + Math.round(innerHeight * 1.25),
         scrub: 0.6, invalidateOnRefresh: true, anticipatePin: 1,
         onUpdate: (st) => setStep(st.progress),
         onRefresh: placePin,
