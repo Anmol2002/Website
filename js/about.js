@@ -68,7 +68,7 @@
     const cx = (x1 + x2) / 2, cy = (y1 + y2) / 2;
     return `${(cx - w / 2).toFixed(1)} ${(cy - h / 2).toFixed(1)} ${w.toFixed(1)} ${h.toFixed(1)}`;
   };
-  const F = 1.5; // the plane is 1.5x the card (so its edges never show when tilted)
+  const F = 2.4; // the plane is 1.9x the card, so its edges never come into view when it tilts and turns
   const vbIndia = () => fit(IN[0], IN[1], IN[2], IN[3], 1.14);
   const vbPunjab = () => { const cx = (PB[0] + PB[2]) / 2 + 20, cy = (PB[1] + PB[3]) / 2 + 20, w = (PB[2] - PB[0]) * 1.9, h = (PB[3] - PB[1]) * 1.9; return fit(cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2, 1); };
   const vbMohali = () => { const w = (PB[2] - PB[0]) * 1.62, h = (PB[3] - PB[1]) * 1.22, cx = MO[0] - 44, cy = MO[1] + 4; return fit(cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2, 1); };
@@ -122,10 +122,14 @@
       steps.forEach((s, k) => s.classList.toggle('is-on', k === i));
       map.classList.toggle('is-moved', p > 0.03);
     };
+    const pinEl = (innerWidth >= 1024 && map.parentElement.offsetHeight <= innerHeight - 110) ? map.parentElement : map;
     const tl = gsap.timeline({
       defaults: { ease: 'power2.inOut' },
       scrollTrigger: {
-        trigger: map, start: 'top 92%', end: 'bottom 96%', scrub: 0.6, invalidateOnRefresh: true,
+        // the map (desktop: map + its text column) stops in the middle of the screen, fully visible,
+        // and the zoom plays while it is held there; then the page carries on to the next section
+        trigger: pinEl, pin: true, start: 'center 54%', end: () => '+=' + Math.round(innerHeight * 1.25),
+        scrub: 0.6, invalidateOnRefresh: true, anticipatePin: 1,
         onUpdate: (st) => setStep(st.progress),
         onRefresh: placePin,
       },
