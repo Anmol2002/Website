@@ -42,6 +42,7 @@
     if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
   };
   const check = () => { if (scrolled() >= 0.4) open(); };
+  if (/[?&]audit=1\b/.test(location.search)) setTimeout(open, 900); // e.g. from Manpreet's AI on the contact page
   addEventListener('scroll', check, { passive: true });
 
   pop.addEventListener('click', (e) => { if (e.target.closest('[data-au-close]')) close(); });

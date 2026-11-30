@@ -80,6 +80,7 @@ if (!reduce) {
   gsap.set('.reveal', { opacity: 0 });
   ScrollTrigger.batch('.reveal', {
     start: 'top 90%',
+    once: true, // play once: scrolling back must not hide and replay content
     onEnter: (els) => gsap.fromTo(els, { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: EASE_OUT, stagger: 0.1, overwrite: true, clearProps: 'transform' }),
   });
   gsap.from('.steps__line', { scaleX: 0, duration: 1.4, ease: EASE_INOUT, scrollTrigger: { trigger: '.steps', start: 'top 95%' } });

@@ -183,6 +183,7 @@
 <link rel="stylesheet" href="css/style.css?v=20261123d">
 <link rel="stylesheet" href="css/contact.css?v=20261123a">
 <script>(function(){var d=document.documentElement;if(!matchMedia("(prefers-reduced-motion: reduce)").matches){d.classList.add("pt-in");setTimeout(function(){d.classList.remove("pt-in")},4000)}})();</script>
+<link rel="stylesheet" href="css/ai.css?v=20261130c">
 <link rel="stylesheet" href="css/extras.css?v=20261130d">
 <link rel="stylesheet" href="css/readable.css?v=20261124p">
 </head>
@@ -429,6 +430,40 @@
 </section>
 
 <!-- ============ FAQ ============ -->
+<section class="mai wrap" id="ask-ai" aria-labelledby="mai-h">
+  <div class="mai__grid">
+    <div class="mai__intro">
+      <p class="mai__k reveal">MANPREET’S AI · ONLINE</p>
+      <h2 class="mai__h reveal" id="mai-h">ASK ME<br>ANYTHING.<br><span>MY AI ANSWERS.</span></h2>
+      <p class="mai__p reveal">It knows my work, prices, process and availability. Ask what you’d ask me on a call, and every answer comes with a link to the right page.</p>
+      <ul class="mai__facts reveal">
+        <li><b>Instant</b><span>answers, day or night</span></li>
+        <li><b>Real links</b><span>to pricing, work and more</span></li>
+        <li><b>Then me</b><span>reply in 3–4 hours</span></li>
+      </ul>
+    </div>
+    <div class="mai__box reveal">
+      <div class="mai__glow" aria-hidden="true"></div>
+      <div class="mai__chat">
+        <div class="mai__top">
+          <span class="mai__orb" aria-hidden="true"></span>
+          <div class="mai__who"><b>Manpreet’s AI</b><span>Trained on my portfolio, prices and process</span></div>
+          <button type="button" class="mai__new">New chat</button>
+        </div>
+        <div class="mai__log" role="log" aria-live="polite" aria-label="Conversation with Manpreet’s AI" data-lenis-prevent></div>
+        <div class="mai__bottom">
+          <form class="mai__form" autocomplete="off">
+            <label for="mai-q" class="mai__sr">Ask Manpreet’s AI</label>
+            <input id="mai-q" class="mai__in" name="q" maxlength="300" placeholder="Ask about prices…" enterkeyhint="send">
+            <button type="submit" class="mai__send" aria-label="Send question"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </form>
+          <p class="mai__note">AI answers come from my website. For anything important, I confirm it personally.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="faq wrap" id="faq">
   <div><p class="kicker reveal">BEFORE YOU WRITE</p><h2 class="h2 reveal">FAQ</h2></div>
   <div class="faq__list">
@@ -454,9 +489,10 @@
 <script src="vendor/gsap.min.js"></script>
 <script src="vendor/ScrollTrigger.min.js"></script>
 <script src="vendor/lenis.min.js"></script>
-<script src="js/contact.js?v=20261123a"></script>
+<script src="js/contact.js?v=20261130a"></script>
 <script src="js/menu.js?v=20261123a"></script>
 <script src="js/nav.js?v=20261123a"></script>
+<script src="js/ai.js?v=20261130g" defer></script>
 <script src="js/extras.js?v=20261126p"></script>
 <script>
 /* pricing buttons on /services open the form with the plan already chosen (?plan=landing|website|saas) */

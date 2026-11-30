@@ -57,8 +57,23 @@
       links.forEach((l) => {
         const el = document.createElement('a'); el.className = 'mai__link'; el.href = l.href;
         if (l.href === '#free-audit') {
-          el.addEventListener('click', (e) => { if (window.maiOpenAudit) { e.preventDefault(); window.maiOpenAudit(); } else { el.href = '/contact'; } });
+          if (window.maiOpenAudit) el.addEventListener('click', (e) => { e.preventDefault(); window.maiOpenAudit(); });
+          else el.href = '/?audit=1'; // the audit form lives on the home page
         } else if (l.href.startsWith('http')) { el.target = '_blank'; el.rel = 'noopener'; }
+        else {
+          // a link to the page we're already on scrolls to the section (Contact → the form) instead of reloading
+          const u = new URL(l.href, location.origin);
+          const here = u.pathname.replace(/\.html$/, '').replace(/\/$/, '') === location.pathname.replace(/\.html$/, '').replace(/\/$/, '');
+          if (here) {
+            const id = u.hash ? u.hash.slice(1) : (document.getElementById('form') ? 'form' : 'top');
+            el.href = '#' + id;
+            el.addEventListener('click', (e) => {
+              const target = document.getElementById(id); if (!target) return;
+              e.preventDefault();
+              if (typeof lenis !== 'undefined' && lenis.scrollTo) lenis.scrollTo(target, { offset: -90 }); else target.scrollIntoView({ behavior: 'smooth' });
+            });
+          }
+        }
         el.textContent = l.label; el.insertAdjacentHTML('beforeend', ARROW); wrap.appendChild(el);
       });
       body.appendChild(wrap);
