@@ -24,8 +24,8 @@ Key facts:
 - [Contact](https://uiuxflow.co.in/contact): Have a SaaS product, website or app in mind? Contact Manpreet Kaur, a Top Rated freelance UI/UX designer in India and get a reply within 3–4 hours.
 
 ## Pricing (USD, design only in Figma)
-- Landing page: $99 (1 page, desktop + mobile, Figma file, 1 round of revisions)
-- Website design: from $599 (up to 5 pages, desktop + mobile, reusable components, 2 rounds of revisions)
+- Landing page: $99 (1 page, desktop + mobile, Figma file, 2 rounds of revisions)
+- Website design: from $599 (up to 7 pages, desktop + mobile, reusable components, 5 rounds of revisions)
 - Product & SaaS design: from $1,499, quoted per project (user flows, dashboards and app screens, design system, prototype)
 - Details: https://uiuxflow.co.in/services#pricing
 
