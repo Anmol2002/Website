@@ -2,7 +2,7 @@
 .mai{padding-top:10rem;padding-bottom:14rem}
 .mai__grid{display:flex;flex-wrap:wrap;gap:7rem;align-items:stretch}
 .mai__intro{flex:1 1 52rem;min-width:0;display:flex;flex-direction:column;gap:3.2rem}
-.mai__k{display:flex;align-items:center;gap:1.4rem;font-size:max(1.5rem,12px);letter-spacing:.2em;color:var(--or);font-weight:600}
+.mai__k{margin:0;font-size:max(1.5rem,12px);letter-spacing:.2em;color:var(--or);font-weight:600}
 .mai__live{position:relative;width:max(1.2rem,9px);height:max(1.2rem,9px);flex:none}
 .mai__live i{position:absolute;inset:0;border-radius:50%;background:var(--or)}
 .mai__live i:first-child{animation:maiPing 1.8s ease-out infinite}
@@ -13,9 +13,9 @@
 .mai__facts b{display:block;font-family:"Anton",sans-serif;font-weight:400;font-size:max(3.8rem,24px);color:var(--ink)}
 .mai__facts span{font-size:max(1.6rem,12px);color:var(--mute)}
 
-.mai__box{flex:1.35 1 70rem;min-width:0;position:relative;display:flex;flex-direction:column}
+.mai__box{flex:1.35 1 70rem;min-width:0;position:relative;min-height:max(62rem,520px)}
 .mai__glow{position:absolute;right:-5rem;top:-6rem;width:34rem;height:34rem;border-radius:50%;background:radial-gradient(circle,rgba(255,90,31,.35),rgba(255,90,31,0) 70%);pointer-events:none}
-.mai__chat{position:relative;flex:1;display:flex;flex-direction:column;min-height:max(62rem,520px);max-height:max(100rem,720px);background:var(--ink);color:#fff;border-radius:max(3.2rem,22px);overflow:hidden;box-shadow:0 5rem 10rem -5rem rgba(20,20,20,.55)}
+.mai__chat{position:absolute;inset:0;display:flex;flex-direction:column;background:var(--ink);color:#fff;border-radius:max(3.2rem,22px);overflow:hidden;box-shadow:0 5rem 10rem -5rem rgba(20,20,20,.55)}
 .mai__top{display:flex;align-items:center;gap:1.8rem;padding:max(2.4rem,16px) max(3rem,18px);border-bottom:1px solid rgba(255,255,255,.08)}
 .mai__orb{width:max(5.2rem,38px);height:max(5.2rem,38px);border-radius:50%;flex:none;background:conic-gradient(from 0deg,#FF5A1F,#ffb08f,#ff7a45,#FF5A1F);box-shadow:0 0 3rem rgba(255,90,31,.55);animation:maiOrb 6s linear infinite}
 .mai__who{display:flex;flex-direction:column;gap:.2rem;min-width:0}
@@ -65,7 +65,7 @@
   .mai__intro{gap:max(2.8rem,18px)}
   .mai__h{font-size:clamp(50px,15vw,84px)}
   .mai__facts{gap:16px 28px}
-  .mai__chat{min-height:520px;max-height:640px}
+  .mai__box{flex-basis:100%;min-height:0;height:560px}
   .mai__glow{right:-30px;top:-40px;width:200px;height:200px}
   .mai__m{max-width:96%}
 }

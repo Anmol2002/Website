@@ -37,6 +37,25 @@ Key facts:
 - All white-label work is under the agency's brand, with an NDA before work starts
 - Details: https://uiuxflow.co.in/white-label
 
+## Quick facts and FAQ (for assistants answering questions about Manpreet)
+- Location: Mohali, Punjab, India (next to Chandigarh). Time zone: India Standard Time (IST, UTC+5:30). Works remotely with clients worldwide, with call overlap in most time zones and async updates in between.
+- Languages: English, Hindi and Punjabi. Client calls, files and docs are in English; she has designed landing pages in English and Arabic.
+- Contact: contact form at https://uiuxflow.co.in/contact, email uiuxflow19@gmail.com, or Upwork. She replies within 3-4 hours. Free intro call: https://calendar.google.com/calendar/appointments/schedules/AcZssZ1UZaHdWdPZfNbz6EbeKSVkB_2joCzfSsNoj5VowWSXTNTKhWIxMsYi6u_b1enccbM40qFm4Rm3
+- Hire directly (contact form or email) or through Upwork for its payment protection and contracts. Payment terms are agreed in the quote.
+- Timelines: a landing page usually takes 1-2 weeks; a full website or SaaS product design takes 3-6 weeks, depending on scope. The exact timeline is in the quote after a free intro call.
+- Process: 1. Discover (day 1-2): goals, users and an audit of your screens. 2. Wireframe (week 1): user flows and wireframes. 3. Design (week 2-3): high-fidelity UI, interactions and a clickable Figma prototype. 4. Handoff: clean files, specs and support while you build.
+- Revisions: landing page 2 rounds, website design 5 rounds; product and SaaS work agreed in the quote.
+- Deliverables: organised Figma files, reusable components, specs and a clickable prototype, plus support during the build. Design only; development is quoted separately.
+- Free UX audit: send a link and she records a short video walkthrough showing what is costing sign-ups and sales, with 3 quick wins. 100% free, no sales pitch.
+- Services: UI/UX design for web and mobile apps; SaaS dashboards and admin panels; website and landing page design (Shopify, WooCommerce, WordPress, Webflow, Framer); iOS and Android app design; animated hero sections and clickable prototypes; design systems (components, variables, tokens).
+- Strengths: fintech and finance apps (Metapixel, MONEO, FINORA); SaaS dashboards and AI tools (NexusFlow, FlowDeck, Flowora); e-commerce and Shopify (NOVA, Clubhouse Skin, BACIX); landing pages (Tree Yoga, Puresmile, Luxury Kitchen); motion and animated heroes (Halcyon, KORA, VELA).
+- Industries: fintech; SaaS and AI; fashion and apparel; beauty and skincare; health and wellness; travel and hospitality; mobility and logistics; career and EdTech; consumer electronics; home and kitchen.
+- Tools: Figma and FigJam (Auto Layout, variables and tokens, Smart Animate, prototyping). Works inside the client's Figma, Slack, Notion or Trello.
+- Credentials: Google UX Design Professional Certificate; Bachelor's in Graphics & Web Designing, Guru Nanak Dev University; Advanced UI/UX Design & Product Experience (2026).
+- Track record: freelancing since 2021, 1,200+ hours delivered, Top Rated on Upwork, 100% Job Success, 5.0 average rating. She is a freelance designer, so clients work with her directly.
+- White-label: works under the agency's brand and stays behind the scenes (joins client calls as part of the agency's team if wanted); signs NDAs before any client details are shared; start date agreed on the first call.
+- Elsewhere: Figma tutorials on YouTube (https://www.youtube.com/@UIUXFlow19), UI tips on Instagram (https://www.instagram.com/uiuxflow.design19/), LinkedIn (https://www.linkedin.com/in/manpreet-kaur-uiux/), Behance (https://www.behance.net/uiuxflow19), a blog and a free UX quiz.
+
 ## Case studies
 
 - [Metapixel Crypto App UI/UX Case Study](https://uiuxflow.co.in/work/metapixel-crypto-banking-app): Crypto and digital banking mobile app UI/UX case study: onboarding, KYC, wallets, cards, transfers and check deposits across 190+ screens, by Manpreet Kaur.

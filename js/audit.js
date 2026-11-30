@@ -32,6 +32,8 @@
     const target = matchMedia('(pointer: coarse)').matches ? pop.querySelector('.au__x') : pop.querySelector('input[name="link"]');
     setTimeout(() => target.focus({ preventScroll: true }), 450);
   };
+  // lets other parts of the page (Manpreet's AI) open the free-audit popup on request
+  window.maiOpenAudit = () => { shown = false; open(); };
   const close = () => {
     pop.classList.remove('is-open');
     document.documentElement.classList.remove('au-lock');
