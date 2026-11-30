@@ -156,7 +156,9 @@
       text: 'The landing page includes 2 rounds of revisions and website design includes 5. For product and SaaS work, revision rounds are agreed in your quote. Revisions happen at the wireframe and UI stage, so the final design feels right.', links: [L.pricing, L.faq], source: 'Pricing · FAQ' },
     { id: 'process', keys: ['process', 'steps?', 'how (do|does) (you|she) work', 'approach', 'method', 'phases?', 'stages?', 'what happens'],
       text: 'Her 4-step process: 1. Discover (day 1–2): goals, users and an audit of your screens. 2. Wireframe (week 1): flows and structure. 3. Design (week 2–3): high-fidelity UI and a clickable prototype. 4. Handoff: clean files, specs and support while you build.', links: [L.process, L.how], source: 'Home · Process' },
-    { id: 'start', keys: ['start', 'begin', 'get started', 'kick ?off', 'next step', 'how (do|can) (i|we) hire', 'hire (you|her|manpreet)', 'work with (you|her)', 'onboard', 'available', 'availability', 'free to', 'take (on|my) (project|work)', 'capacity'],
+    { id: 'availability', keys: ['availab', 'avail', 'free (now|to|for)', 'are you free', 'capacity', 'bandwidth', 'busy', 'open to', 'taking (on )?(new )?(projects?|clients?|work)', 'accepting', 'currently (working|booked|free)', 'right now', 'this (week|month)', 'can you take'],
+      text: 'Manpreet is open to new projects worldwide. Send a quick message or book a free intro call: she replies within 3–4 hours, and you agree a start date on the first call.', links: [L.call, L.contact], source: 'Work · Contact' },
+    { id: 'start', keys: ['start', 'begin', 'get started', 'kick ?off', 'next step', 'how (do|can) (i|we) hire', 'hire (you|her|manpreet)', 'work with (you|her)', 'onboard', 'take (on|my) (project|work)'],
       text: 'Getting started is easy: book a free intro call or send a message with what you’re building and what isn’t working. She replies within 3–4 hours, and you agree a start date on the first call.', links: [L.call, L.contact], source: 'Contact · FAQ' },
     { id: 'call', keys: ['call', 'meeting', 'meet', 'zoom', 'google meet', 'video call', 'consult', 'discovery', 'intro call', 'appointment', 'schedule a', 'book'],
       text: 'You can book a free intro call straight into Manpreet’s calendar. It’s a quick chat about your project, with no obligation.', links: [L.call, L.contact], source: 'Contact' },
@@ -205,6 +207,27 @@
     { re: /^(bye|goodbye|see you|cya)\b/, text: 'Thanks for stopping by! Manpreet is just a message away whenever you need her.', links: [L.contact] },
   ];
 
+  // typo tolerance: a word in the question matches a key word of 6+ letters with 1 wrong letter (2 for 9+ letters)
+  const lev = (a, b) => {
+    if (Math.abs(a.length - b.length) > 2) return 9;
+    const d = Array.from({ length: a.length + 1 }, (_, i) => [i]);
+    for (let j = 1; j <= b.length; j++) d[0][j] = j;
+    for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++)
+      d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    return d[a.length][b.length];
+  };
+  const FZ = KB.map((t) => t.keys.filter((k) => /^[a-z]{6,}$/.test(k)));
+  const KNOWN = new Set(FZ.flat());
+  // 0 = no match; 0.9 = a shortened/misspelt form of the key (proces → process); 0.8 = one letter off elsewhere
+  const fuzzyHit = (words, k) => {
+    let best = 0;
+    for (const w of words) {
+      if (w.length < 5 || w === k || KNOWN.has(w)) continue; // correctly spelt known words are never "typos" of another
+      const d = lev(w.length > k.length + 2 ? w.slice(0, k.length) : w, k);
+      if (d <= (k.length >= 9 ? 2 : 1)) best = Math.max(best, k.startsWith(w) || w.startsWith(k.slice(0, -1)) ? 0.9 : 0.8);
+    }
+    return best;
+  };
   const RX = KB.map((t) => t.keys.map((k) => ({ re: new RegExp('(^|[^a-z0-9])' + k, 'i'), w: /\s/.test(k) ? 2 : 1 })));
 
   function local(q) {
@@ -228,8 +251,14 @@
     }
 
     let best = null, bestScore = 0;
-    KB.forEach((topic, i) => {
+    const words = t.split(/[^a-z0-9#$]+/).filter(Boolean);
+    const scoreOf = (i) => {
       let sc = 0; RX[i].forEach((k) => { if (k.re.test(s)) sc += k.w; });
+      FZ[i].forEach((k) => { if (!new RegExp('(^|[^a-z])' + k).test(t)) sc += fuzzyHit(words, k); });
+      return sc;
+    };
+    KB.forEach((topic, i) => {
+      const sc = scoreOf(i);
       if (sc > bestScore) { bestScore = sc; best = topic; }
     });
     // "how much is a SaaS dashboard?" -> the SaaS answer (which has its price), not the general price list
@@ -237,7 +266,7 @@
       let svc = null, svcScore = 0;
       KB.forEach((topic, i) => {
         if (!['landing', 'website', 'ecommerce', 'saas', 'mobile', 'agency', 'fintech', 'aiproducts'].includes(topic.id)) return;
-        let sc = 0; RX[i].forEach((k) => { if (k.re.test(s)) sc += k.w; });
+        const sc = scoreOf(i);
         if (sc > svcScore) { svcScore = sc; svc = topic; }
       });
       if (svc) best = svc;
