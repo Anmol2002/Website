@@ -673,3 +673,11 @@ body.pg-thanks:not(.nav-solid) .nav__logo{color:#fff}
   .pc__price{margin-top:max(2.4rem,16px)}
   .pc__badge{right:max(3.2rem,18px);top:-12px}
 }
+/* pricing cards share row heights, so kicker, name, price, note, list and button line up across all three at any width */
+@supports (grid-template-rows:subgrid){
+  .price__grid{grid-template-rows:repeat(6,auto);row-gap:0}
+  .pc{display:grid;grid-row:span 6;grid-template-rows:subgrid;align-content:start}
+  .pc__cta{align-self:end}
+  .pc__list{align-content:start}
+  @media (max-width:1023px){.price__grid{grid-template-rows:none;row-gap:max(3.2rem,24px)}}
+}
