@@ -633,3 +633,43 @@ body.pg-thanks:not(.nav-solid) .nav__logo{color:#fff}
   .wh .ctabar{margin-top:max(5rem,24px)}
   .wh{padding-bottom:max(4rem,20px)}
 }
+
+/* ---------- Services: pricing ---------- */
+.price{padding-top:4rem;padding-bottom:12rem}
+.price__head{max-width:110rem}
+.price .h2 .o{color:var(--or)}
+.price__lead{margin-top:2.4rem;font-size:max(2.2rem,15px);line-height:1.5;color:var(--mute);max-width:72rem}
+.price__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2.4rem;margin-top:6.4rem;align-items:stretch}
+.pc{position:relative;display:flex;flex-direction:column;background:#FFF5F1;border:1px solid rgba(20,20,20,.1);border-radius:2.4rem;padding:4.4rem 4rem 4rem;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.pc:hover{transform:translateY(-.8rem);box-shadow:0 2.4rem 5rem -2rem rgba(20,20,20,.25)}
+.pc__k{font-size:max(1.3rem,11px);font-weight:600;letter-spacing:.2em;color:var(--or)}
+.pc__name{margin-top:1.2rem;font-size:max(2.8rem,20px);font-weight:600;color:var(--ink)}
+.pc__price{display:flex;align-items:baseline;gap:1rem;margin-top:2.8rem;font-family:"Anton";font-weight:400;font-size:max(9.6rem,58px);line-height:1;color:var(--ink)}
+.pc__price small{font-family:"Sora",system-ui,sans-serif;font-size:max(1.6rem,12px);font-weight:500;color:var(--mute);align-self:center;writing-mode:horizontal-tb}
+.pc__price span{font-family:"Sora",system-ui,sans-serif;font-size:max(1.5rem,12px);font-weight:600;letter-spacing:.08em;color:var(--mute)}
+.pc__note{margin-top:1.6rem;font-size:max(1.8rem,14px);line-height:1.5;color:var(--mute)}
+.pc__list{list-style:none;margin:3.2rem 0 0;padding:3.2rem 0 0;border-top:1px solid rgba(20,20,20,.1);display:grid;gap:1.6rem}
+.pc__list li{display:flex;gap:1.2rem;align-items:flex-start;font-size:max(1.8rem,14px);line-height:1.45;color:var(--ink)}
+.pc__list svg{flex:none;width:max(2.2rem,17px);height:max(2.2rem,17px);margin-top:.1em;color:var(--or)}
+.pc__cta{margin-top:auto;display:flex;align-items:center;justify-content:center;gap:1rem;padding:2rem 2.4rem;border-radius:10rem;border:1.5px solid var(--ink);color:var(--ink);font-weight:600;font-size:max(1.8rem,14px);transition:background .25s,color .25s,border-color .25s}
+.pc__list{margin-bottom:4rem}
+.pc__cta svg{width:max(2rem,16px);height:max(2rem,16px);transition:transform .25s}
+.pc__cta:hover{background:var(--ink);color:#fff}
+.pc__cta:hover svg{transform:translateX(.4rem)}
+.pc--hot{background:var(--ink);border-color:var(--ink);color:#fff}
+.pc--hot .pc__name,.pc--hot .pc__price,.pc--hot .pc__list li{color:#fff}
+.pc--hot .pc__note,.pc--hot .pc__price small,.pc--hot .pc__price span{color:rgba(255,255,255,.62)}
+.pc--hot .pc__list{border-color:rgba(255,255,255,.14)}
+.pc--hot .pc__cta{background:var(--or);border-color:var(--or);color:#fff}
+.pc--hot .pc__cta:hover{background:#fff;border-color:#fff;color:var(--ink)}
+.pc__badge{position:absolute;top:-1.5rem;right:3.2rem;background:var(--or);color:#fff;font-size:max(1.3rem,11px);font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:.9rem 1.6rem;border-radius:10rem;box-shadow:0 .8rem 2rem -.6rem rgba(255,90,31,.6)}
+.price__foot{margin-top:3.6rem;font-size:max(1.6rem,13px);color:var(--mute);text-align:center}
+.price__foot a{color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:.3em}
+@media (max-width:1023px){
+  .price{padding-bottom:max(10rem,64px)}
+  .price__grid{grid-template-columns:1fr;gap:max(3.2rem,24px);margin-top:max(5rem,32px)}
+  .pc{padding:max(5rem,30px) max(4rem,22px) max(4rem,24px);border-radius:max(2.4rem,18px)}
+  .pc:hover{transform:none;box-shadow:none}
+  .pc__price{margin-top:max(2.4rem,16px)}
+  .pc__badge{right:max(3.2rem,18px);top:-12px}
+}
