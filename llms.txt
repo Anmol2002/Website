@@ -25,7 +25,7 @@ Key facts:
 
 ## Pricing (USD, design only in Figma)
 - Landing page: $99 (1 page, desktop + mobile, Figma file, 2 rounds of revisions)
-- Website design: from $599 (up to 7 pages, desktop + mobile, reusable components, 5 rounds of revisions)
+- Website design: from $599 (up to 7 pages, desktop + mobile, animated hero section, reusable components, 5 rounds of revisions)
 - Product & SaaS design: from $1,499, quoted per project (user flows, dashboards and app screens, design system, prototype)
 - Details: https://uiuxflow.co.in/services#pricing
 
