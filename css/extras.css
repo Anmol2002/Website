@@ -219,7 +219,7 @@ html.pt-in::after{content:"MANPREET KAUR";position:fixed;inset:0;z-index:10000;d
 .pc__name{margin-top:1.2rem;font-size:max(2.8rem,20px);font-weight:600;color:var(--ink)}
 .pc__price{display:flex;align-items:baseline;gap:1rem;margin-top:2.8rem;font-family:"Anton";font-weight:400;font-size:max(9.6rem,58px);line-height:1;color:var(--ink)}
 .pc__price small{font-family:"Sora",system-ui,sans-serif;font-size:max(1.6rem,12px);font-weight:500;color:var(--mute);align-self:center;writing-mode:horizontal-tb}
-.pc__price span{font-family:"Sora",system-ui,sans-serif;font-size:max(1.5rem,12px);font-weight:600;letter-spacing:.08em;color:var(--mute)}
+.pc__price span{white-space:nowrap;font-family:"Sora",system-ui,sans-serif;font-size:max(1.5rem,12px);font-weight:600;letter-spacing:.08em;color:var(--mute)}
 .pc__note{margin-top:1.6rem;font-size:max(1.8rem,14px);line-height:1.5;color:var(--mute)}
 .pc__list{list-style:none;margin:3.2rem 0 0;padding:3.2rem 0 0;border-top:1px solid rgba(20,20,20,.1);display:grid;gap:1.6rem}
 .pc__list li{display:flex;gap:1.2rem;align-items:flex-start;font-size:max(1.8rem,14px);line-height:1.45;color:var(--ink)}
@@ -252,5 +252,5 @@ html.pt-in::after{content:"MANPREET KAUR";position:fixed;inset:0;z-index:10000;d
   .pc{display:grid;grid-row:span 6;grid-template-rows:subgrid;align-content:start}
   .pc__cta{align-self:end}
   .pc__list{align-content:start}
-  @media (max-width:1023px){.price__grid{grid-template-rows:none;row-gap:max(3.2rem,24px)}}
+  @media (max-width:1023px){.price__grid{grid-template-rows:none;row-gap:max(3.2rem,24px)}.pc{display:flex;grid-row:auto}.pc__cta{align-self:stretch}}
 }

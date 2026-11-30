@@ -100,6 +100,12 @@
             "itemOffered": {
               "@type": "Service",
               "name": "Overflow design support"
+            },
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": 23,
+              "priceCurrency": "USD",
+              "unitText": "HOUR"
             }
           },
           {
@@ -107,6 +113,12 @@
             "itemOffered": {
               "@type": "Service",
               "name": "Monthly design retainer"
+            },
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "minPrice": 799,
+              "priceCurrency": "USD",
+              "unitText": "MONTH"
             }
           },
           {
@@ -160,7 +172,7 @@
           "name": "How do you charge for white-label design work?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "By monthly hours (overflow or retainer) or per project. After a short call I send a clear quote, so there are no surprises."
+            "text": "Overflow support is $23 an hour (5-hour minimum per request). Monthly retainers start at $799 for 40 hours, or $1,499 for 80 hours. One-off projects get 10% off my public prices. After a short call I send a clear quote, so there are no surprises."
           }
         },
         {
@@ -196,10 +208,10 @@
 <link rel="stylesheet" href="css/style.css?v=20261123d">
 <link rel="stylesheet" href="css/pages.css?v=20261124b">
 <script>(function(){var d=document.documentElement;if(!matchMedia("(prefers-reduced-motion: reduce)").matches){d.classList.add("pt-in");setTimeout(function(){d.classList.remove("pt-in")},4000)}})();</script>
-<link rel="stylesheet" href="css/extras.css?v=20261130a">
+<link rel="stylesheet" href="css/extras.css?v=20261130d">
 <link rel="stylesheet" href="css/contact.css?v=20261123a">
 <link rel="stylesheet" href="css/states.css?v=20261123a">
-<link rel="stylesheet" href="css/wl.css?v=20261127a">
+<link rel="stylesheet" href="css/wl.css?v=20261130a">
 <link rel="stylesheet" href="css/readable.css?v=20261124p">
 </head>
 <body class="pg-services page-wl">
@@ -331,13 +343,36 @@
   <div class="wlcan__row"><span>SaaS &amp; dashboard design</span><span>Web &amp; mobile app UI/UX</span><span>Website design</span><span>Landing pages &amp; CRO</span><span>Shopify &amp; WooCommerce stores</span><span>Figma prototypes &amp; animation</span><span>Design systems</span><span>UX audits</span><span>Redesigns &amp; UI refresh</span><span>AI product UX</span></div>
 </section>
 
-<section class="wlmodels wrap">
+<section class="wlmodels price wrap">
   <p class="kicker reveal">WAYS TO PARTNER</p><h2 class="h2 reveal">PICK A PARTNERSHIP MODEL</h2>
-  <div class="grid3">
-    <div class="pack reveal"><h3>Overflow support</h3><p class="pack__s">For agencies with busy months</p><hr><ul><li>Ad-hoc design tasks</li><li>Pay only for hours used</li><li>Quick help on small jobs</li><li>Your brand on every file</li></ul><a href="#partner-form" class="pack__btn">Get a quote <span class="tarr" aria-hidden="true">→</span></a></div>
-    <div class="pack pack--dark reveal"><span class="pack__pop">Best for agencies</span><h3>Monthly retainer</h3><p class="pack__s">For a steady flow of client work</p><hr><ul><li>Reserved monthly hours</li><li>Priority in my schedule</li><li>In your Slack &amp; Figma</li><li>Flexible from month to month</li></ul><a href="#partner-form" class="pack__btn pack__btn--hot">Get a quote <span class="tarr" aria-hidden="true">→</span></a></div>
-    <div class="pack reveal"><h3>Per project</h3><p class="pack__s">For one-off client projects</p><hr><ul><li>Fixed scope &amp; timeline</li><li>UX to final UI &amp; prototype</li><li>Dev-ready Figma file</li><li>Your brand on every file</li></ul><a href="#partner-form" class="pack__btn">Get a quote <span class="tarr" aria-hidden="true">→</span></a></div>
+  <p class="price__lead reveal">Partner rates in USD, so you can price your own clients with confidence.</p>
+  <div class="price__grid">
+    <article class="pc reveal">
+      <p class="pc__k">FOR BUSY MONTHS</p>
+      <h3 class="pc__name">Overflow support</h3>
+      <p class="pc__price">$23<span>USD / hour</span></p>
+      <p class="pc__note">Pay as you go, billed for the hours used.</p>
+      <ul class="pc__list"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Ad-hoc design tasks</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Pay only for hours used</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Minimum 5 hours per request</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Quick help on small jobs</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Your brand on every file</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>NDA before we start</li></ul>
+      <a class="pc__cta" href="#partner-form" data-plan="overflow">Get a quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </article>
+    <article class="pc pc--hot reveal"><span class="pc__badge">Best for agencies</span>
+      <p class="pc__k">STEADY CLIENT WORK</p>
+      <h3 class="pc__name">Monthly retainer</h3>
+      <p class="pc__price"><small>From</small>$799<span>USD / month</span></p>
+      <p class="pc__note">40 hours (about $20/hr). 80 hours: $1,499.</p>
+      <ul class="pc__list"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Reserved monthly hours</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Priority in my schedule</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>In your Slack &amp; Figma</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Up to 10 unused hours roll over</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Flexible from month to month</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Your brand on every file</li></ul>
+      <a class="pc__cta" href="#partner-form" data-plan="retainer">Get a quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </article>
+    <article class="pc reveal">
+      <p class="pc__k">ONE-OFF PROJECTS</p>
+      <h3 class="pc__name">Per project</h3>
+      <p class="pc__price">10%<span>off public prices</span></p>
+      <p class="pc__note">Website from $539, product &amp; SaaS from $1,349.</p>
+      <ul class="pc__list"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Fixed scope &amp; timeline</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Fixed quote before we start</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>UX to final UI &amp; prototype</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Dev-ready Figma file</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Your brand on every file</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>NDA before we start</li></ul>
+      <a class="pc__cta" href="#partner-form" data-plan="project">Get a quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </article>
   </div>
+  <p class="price__foot reveal">Prices in USD · Design only, in Figma · <a href="services#pricing">See my public prices</a></p>
 </section>
 
 <section class="wlwork wrap">
@@ -350,7 +385,7 @@
 <section class="faq wrap" id="faq">
   <div><p class="kicker reveal">PARTNER FAQ</p><h2 class="h2 reveal">FAQ</h2></div>
   <div class="faq__list">
-    <div class="fq open reveal"><button>Will my clients know you designed the work?<i></i></button><div class="fq__a"><p>No. I work under your brand and stay behind the scenes. If you’d like me on client calls, I join as part of your team.</p></div></div><div class="fq reveal"><button>Do you sign NDAs?<i></i></button><div class="fq__a"><p>Yes. I’m happy to sign your NDA before you share any client details or files.</p></div></div><div class="fq reveal"><button>How do you charge for white-label design work?<i></i></button><div class="fq__a"><p>By monthly hours (overflow or retainer) or per project. After a short call I send a clear quote, so there are no surprises.</p></div></div><div class="fq reveal"><button>Can you work inside our tools?<i></i></button><div class="fq__a"><p>Yes. I design in your Figma and join your Slack, Notion or Trello, so all the work stays in your systems.</p></div></div><div class="fq reveal"><button>How quickly can you start?<i></i></button><div class="fq__a"><p>We agree a start date on our first call. Once you share access and brand files, I can get going.</p></div></div><div class="fq reveal"><button>What about time zones?<i></i></button><div class="fq__a"><p>I work from Mohali, India (IST) with call overlap in most time zones, plus async updates in between.</p></div></div>
+    <div class="fq open reveal"><button>Will my clients know you designed the work?<i></i></button><div class="fq__a"><p>No. I work under your brand and stay behind the scenes. If you’d like me on client calls, I join as part of your team.</p></div></div><div class="fq reveal"><button>Do you sign NDAs?<i></i></button><div class="fq__a"><p>Yes. I’m happy to sign your NDA before you share any client details or files.</p></div></div><div class="fq reveal"><button>How do you charge for white-label design work?<i></i></button><div class="fq__a"><p>Overflow support is $23 an hour (5-hour minimum per request). Monthly retainers start at $799 for 40 hours, or $1,499 for 80 hours. One-off projects get 10% off my public prices. After a short call I send a clear quote, so there are no surprises.</p></div></div><div class="fq reveal"><button>Can you work inside our tools?<i></i></button><div class="fq__a"><p>Yes. I design in your Figma and join your Slack, Notion or Trello, so all the work stays in your systems.</p></div></div><div class="fq reveal"><button>How quickly can you start?<i></i></button><div class="fq__a"><p>We agree a start date on our first call. Once you share access and brand files, I can get going.</p></div></div><div class="fq reveal"><button>What about time zones?<i></i></button><div class="fq__a"><p>I work from Mohali, India (IST) with call overlap in most time zones, plus async updates in between.</p></div></div>
   </div>
 </section>
 
@@ -419,5 +454,12 @@
 <script src="js/nav.js?v=20261123a"></script>
 <script src="js/extras.js?v=20261126p"></script>
 <script src="js/wl.js?v=20261123a"></script>
+<script>
+/* partnership cards pre-fill the partner form */
+document.addEventListener('click',function(e){var a=e.target.closest('.wlmodels .pc__cta[data-plan]');if(!a)return;
+var M={overflow:['Overflow design support','Under 20 hours'],retainer:['Ongoing white-label partnership','40–80 hours'],project:['One-off client project','Not sure yet']}[a.dataset.plan];if(!M)return;
+function pick(n,t){var s=document.querySelector('select[name="'+n+'"]');if(!s||!t)return;for(var i=0;i<s.options.length;i++){if(s.options[i].text===t){s.selectedIndex=i;s.dispatchEvent(new Event('change',{bubbles:true}));break}}}
+pick('need',M[0]);pick('hours',M[1]);});
+</script>
 </body>
 </html>
