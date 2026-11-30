@@ -10,6 +10,7 @@ Key facts:
 - Tools: Figma, FigJam, Adobe Photoshop, Framer, Webflow, WordPress, Shopify, WooCommerce
 - Credentials: Google UX Design Professional Certificate; Bachelor's in Graphics & Web Designing, Guru Nanak Dev University
 - Proof: Top Rated on Upwork, 100% Job Success, 5.0 average rating
+- Prices: landing page $99, website design from $599, product and SaaS design from $1,499; agencies from $23/hr (see pricing sections below)
 - Hire: https://uiuxflow.co.in/contact (reply within 3-4 hours, free intro call) or Upwork: https://www.upwork.com/freelancers/~0199f7520e8c05b6f7
 - Profiles: https://www.linkedin.com/in/manpreet-kaur-uiux/ · https://www.behance.net/uiuxflow19 · https://www.instagram.com/uiuxflow.design19/ · https://www.youtube.com/@UIUXFlow19
 
@@ -17,9 +18,9 @@ Key facts:
 
 - [Freelance UI/UX Designer in India](https://uiuxflow.co.in/): Top Rated freelance UI/UX designer in India. SaaS UI/UX designer for dashboards, web apps, e-commerce websites and mobile apps, designed in Figma to convert.
 - [About Manpreet Kaur](https://uiuxflow.co.in/about): Meet Manpreet Kaur, a Top Rated freelance Figma UI/UX designer in Mohali, India. Since 2021 I’ve designed SaaS dashboards, e-commerce websites and mobile apps.
-- [UI/UX Design Services: SaaS, Web Apps & Mobile](https://uiuxflow.co.in/services): Freelance UI/UX design services from India: dashboard UI/UX design, web app design, mobile app UI/UX, Shopify websites, Figma prototypes and design systems.
-- [White-Label UI/UX Design Partner for Agencies](https://uiuxflow.co.in/white-label): White-label UI/UX designer for agencies and SaaS teams. I design under your brand in your Figma, with NDA, flexible monthly hours and no client contact.
-- [UI/UX Design Portfolio: 26 Case Studies](https://uiuxflow.co.in/work): Browse 27 UI/UX design case studies by Manpreet Kaur: mobile apps, SaaS platforms, e-commerce websites, landing pages and animated product websites. Each one can be read as an article or viewed as an interactive scroll story.
+- [UI/UX Design Services: SaaS, Web Apps & Mobile](https://uiuxflow.co.in/services): Freelance UI/UX design services from India: landing pages for $99, websites from $599, SaaS dashboards and web apps from $1,499. Designed in Figma.
+- [White-Label UI/UX Design Partner for Agencies](https://uiuxflow.co.in/white-label): White-label UI/UX designer for agencies and SaaS teams, from $23/hr or $799/month. I design under your brand in your Figma, with an NDA.
+- [UI/UX Design Portfolio: 26 Case Studies](https://uiuxflow.co.in/work): Browse 26 UI/UX design case studies by Manpreet Kaur: mobile apps, SaaS platforms, e-commerce websites, landing pages and animated product websites. Each one can be read as an article or viewed as an interactive scroll story.
 - [UI/UX Design Blog: SaaS, E-commerce & Conversion](https://uiuxflow.co.in/blog): Practical UI/UX design articles for founders, SaaS teams and agencies: Shopify conversion, SaaS dashboards, app onboarding, UX audits and design systems.
 - [Contact](https://uiuxflow.co.in/contact): Have a SaaS product, website or app in mind? Contact Manpreet Kaur, a Top Rated freelance UI/UX designer in India and get a reply within 3–4 hours.
 
@@ -28,6 +29,13 @@ Key facts:
 - Website design: from $599 (up to 7 pages, desktop + mobile, animated hero section, reusable components, 5 rounds of revisions)
 - Product & SaaS design: from $1,499, quoted per project (user flows, dashboards and app screens, design system, clickable prototype, responsive across devices, developer-ready handoff)
 - Details: https://uiuxflow.co.in/services#pricing
+
+## White-label pricing for agencies (USD)
+- Overflow support: $23 per hour, pay as you go, minimum 5 hours per request
+- Monthly retainer: from $799 per month for 40 hours (about $20/hr), or $1,499 for 80 hours; up to 10 unused hours roll over; flexible month to month
+- Per project: 10% off public prices (website design from $539, product and SaaS design from $1,349), fixed scope and quote
+- All white-label work is under the agency's brand, with an NDA before work starts
+- Details: https://uiuxflow.co.in/white-label
 
 ## Case studies
 
