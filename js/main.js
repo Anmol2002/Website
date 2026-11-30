@@ -144,6 +144,7 @@ ScrollTrigger.create({ onUpdate: (s) => {
 /* ---------- generic reveals ---------- */
 ScrollTrigger.batch('.reveal', {
   start: 'top 88%',
+  once: true, // play once: scrolling back up and down again must not hide and replay content
   onEnter: (els) => gsap.fromTo(els, { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: EASE_OUT, stagger: 0.1, overwrite: true, clearProps: 'transform' }),
 });
 gsap.set('.reveal', { opacity: 0 });
