@@ -180,7 +180,11 @@
       text: 'Manpreet is a freelance designer, so you work with her directly, from the first call to the final handoff.', links: [L.about, L.contact], source: 'About' },
     { id: 'industries', keys: ['industr', 'niche', 'sector', 'domain', 'health', 'healthcare', 'clinic', 'dental', 'travel', 'hospitality', 'hotel', 'fashion', 'beauty', 'skincare', 'edtech', 'education app', 'logistics', 'delivery app', 'fitness', 'wellness', 'yoga', 'food', 'restaurant', 'electronics', 'kitchen', 'real estate'],
       text: 'She has designed for fintech, SaaS and AI, fashion, beauty and skincare, health and wellness, travel and hospitality, mobility and logistics, career and EdTech, consumer electronics, and home and kitchen brands.', links: [L.industries, L.work], source: 'About · Industries' },
-    { id: 'portfolio', keys: ['portfolio', 'work', 'projects?', 'case stud', 'examples?', 'samples?', 'previous', 'past work', 'best work', 'show me', 'behance', 'dribbble'],
+    { id: 'bestone', keys: ['any (1|one)', 'just (1|one)', 'only (1|one)', 'pick (1|one)', '(1|one) (top|best|project|favou?rite)', 'top (1|one)', 'number (1|one)', '#1', 'single (best|project)', 'favou?rite', 'most proud', 'if i (see|look at) (1|one|only)', 'which (one|project) (is|should)', 'start with'],
+      text: 'If you look at just one, start with Metapixel, the first project in Manpreet’s “Work I’m proud of” selection: a crypto and digital banking app with 190+ screens covering onboarding, cards, transfers and crypto.', links: [P('Metapixel', 'metapixel-crypto-banking-app'), L.work], source: 'Home · Work I’m proud of' },
+    { id: 'best', keys: ['best', 'best (work|projects?|designs?)', 'top (work|projects?|designs?)', 'good (work|projects?)', 'top', 'proud', 'highlight', 'flagship', 'strongest', 'standout', 'impressive', 'featured', 'recommend', 'must see', 'greatest'],
+      text: 'Manpreet’s own picks are: Metapixel (fintech banking app), FlowDeck (AI workspace SaaS), Halcyon (animated sneaker website), NexusFlow (enterprise workflow dashboard), NOVA (fashion e-commerce) and MONEO (AI money coach app).', links: [P('Metapixel', 'metapixel-crypto-banking-app'), P('FlowDeck', 'flowdeck-ai-workspace-saas'), L.work], source: 'Home · Work I’m proud of' },
+    { id: 'portfolio', keys: ['portfolio', 'work', 'projects?', 'case stud', 'examples?', 'samples?', 'previous', 'past work', 'show me', 'behance', 'dribbble'],
       text: 'You can browse 26 case studies: mobile apps, SaaS dashboards, e-commerce stores, landing pages and animated websites, each with an interactive and a read-through version.', links: [L.work, { label: 'Behance', href: SOCIAL.behance }], source: 'Work' },
     { id: 'social', keys: ['instagram', 'insta', 'youtube', 'linkedin', 'social', 'tutorials?', 'reels?', 'videos?', 'follow'],
       text: 'Manpreet shares Figma tutorials on YouTube, quick UI tips as Instagram reels, and her work on LinkedIn and Behance.', links: [{ label: 'YouTube', href: SOCIAL.youtube }, { label: 'Instagram', href: SOCIAL.instagram }, { label: 'LinkedIn', href: SOCIAL.linkedin }], source: 'About · Beyond the screen' },
@@ -210,8 +214,17 @@
 
     // a named case study wins when the question isn't about price
     const proj = PROJECTS.find(([k]) => new RegExp('(^|[^a-z])' + k + '([^a-z]|$)').test(t));
+    const DESC = {
+      metapixel: 'a crypto and digital banking app with 190+ screens: onboarding, KYC, wallets, cards, transfers and crypto',
+      flowdeck: 'an AI workspace SaaS that routes every request to a person or an AI agent, with a dashboard, mobile app and website',
+      halcyon: 'an animated sneaker website with a loader, three colourways, 360° product angles and a bag flow',
+      nexusflow: 'an enterprise workflow SaaS dashboard with a requests table, executive views and an AI assistant',
+      nova: 'a fashion e-commerce website: home, product listing, product page and checkout',
+      moneo: 'an AI money coach app that tracks spending, finds money leaks and helps you budget',
+    };
     if (proj && !/(price|cost|how much)/.test(t)) {
-      return { text: `${proj[1]} is one of Manpreet’s case studies. You can explore it interactively or read it through, with the problem, the process and the final screens.`, links: [P(proj[1], proj[2]), L.work], source: 'Work' };
+      const d = DESC[proj[0]];
+      return { text: d ? `${proj[1]} is ${d}. It’s one of Manpreet’s favourite projects, and you can explore it interactively or read it through.` : `${proj[1]} is one of Manpreet’s case studies. You can explore it interactively or read it through, with the problem, the process and the final screens.`, links: [P(proj[1], proj[2]), L.work], source: 'Work' };
     }
 
     let best = null, bestScore = 0;
