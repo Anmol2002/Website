@@ -1,5 +1,5 @@
 /* ---------- Home: Manpreet's AI (ask anything, answers with links) ---------- */
-.mai{padding-top:10rem;padding-bottom:14rem}
+.mai{padding-top:22rem;padding-bottom:0} /* Contact page: ~120px from the form above and to the FAQ below (at 1440) */
 .mai__grid{display:flex;flex-wrap:wrap;gap:7rem;align-items:stretch}
 .mai__intro{flex:1 1 52rem;min-width:0;display:flex;flex-direction:column;gap:3.2rem}
 .mai__k{margin:0;font-size:max(1.5rem,12px);letter-spacing:.2em;color:var(--or);font-weight:600}
@@ -60,7 +60,7 @@
 @media (prefers-reduced-motion:reduce){.mai__orb,.mai__live i:first-child,.mai__m{animation:none}}
 
 @media (max-width:1023px){
-  .mai{padding-top:max(8rem,48px);padding-bottom:max(10rem,64px)}
+  .mai{padding-top:16rem;padding-bottom:0}
   .mai__grid{gap:max(5rem,32px)}
   .mai__intro{gap:max(2.8rem,18px)}
   .mai__h{font-size:clamp(50px,15vw,84px)}
