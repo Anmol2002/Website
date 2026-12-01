@@ -189,6 +189,12 @@ gsap.from('.proj', { y: 80, opacity: 0, duration: 0.9, ease: EASE_OUT, stagger: 
   });
   fts.forEach((ft) => { gsap.set(ft.querySelectorAll('.ft__t1'), { yPercent: 110 }); gsap.set(ft.querySelectorAll('.ft__t2'), { yPercent: 120 }); });
   let active = -1;
+  // phones/tablets: the stage is cropped to the image, so show the button + one caption under it
+  const sec3d = document.querySelector('.work3d'), stage3d = document.querySelector('.work3d__stage'), vcBtn = document.getElementById('viewcase');
+  const mcap = document.createElement('p'); mcap.className = 'ft__mcap'; mcap.setAttribute('aria-live', 'polite'); sec3d.appendChild(mcap);
+  const small3d = matchMedia('(max-width: 1023px)');
+  const placeVc = () => (small3d.matches ? sec3d : stage3d).appendChild(vcBtn);
+  placeVc(); small3d.addEventListener('change', placeVc);
   const showTitle = (n) => {
     if (n === active) return;
     const prev = fts[active], next = fts[n];
@@ -203,6 +209,8 @@ gsap.from('.proj', { y: 80, opacity: 0, duration: 0.9, ease: EASE_OUT, stagger: 
       gsap.to(next.querySelectorAll('.ft__meta, .ft__num'), { opacity: 1, duration: 0.5, delay: 0.3, overwrite: true });
     }
     gsap.to('.viewcase', { opacity: n >= 0 ? 1 : 0, duration: 0.4, overwrite: true });
+    if (next) mcap.textContent = next.querySelector('.ft__meta')?.textContent || '';
+    gsap.to(mcap, { opacity: n >= 0 ? 1 : 0, duration: 0.4, delay: n >= 0 ? 0.3 : 0, overwrite: true });
     if (n >= 0) document.getElementById('viewcase').href = pageOf(['halcyon', 'kora', 'vekta', 'vela'][n]);
     active = n;
   };

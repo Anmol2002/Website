@@ -256,9 +256,9 @@ html.pt-in::after{content:"MANPREET KAUR";position:fixed;inset:0;z-index:10000;d
 }
 /* QA #9: bigger tap areas on phones (at least 44x44) without changing how anything looks */
 @media (max-width:1023px){
-  .nav__talk,.nav__menu,.nav__logo{position:relative}
-  .nav__talk::before,.nav__menu::before,.nav__logo::before{content:"";position:absolute;left:50%;top:50%;width:max(100%,48px);height:max(100%,48px);transform:translate(-50%,-50%)}
-  .nav__logo::before{width:100%}
+  .nav__talk,.nav__menu{position:relative}
+  .nav__talk::before,.nav__menu::before{content:"";position:absolute;left:50%;top:50%;width:max(100%,48px);height:max(100%,48px);transform:translate(-50%,-50%)}
+  .nav__logo{display:inline-block;padding:11px 0;margin:-11px 0}
   .footer__soc a,.footer__legal a{display:inline-block;padding:13px 6px;margin:-13px -6px}
   .footer__legal a{padding:15px 6px;margin:-15px -6px}
 }
@@ -266,3 +266,11 @@ html.pt-in::after{content:"MANPREET KAUR";position:fixed;inset:0;z-index:10000;d
 .field__msg{display:block;color:#D93A0B;font-size:max(1.5rem,13px);line-height:1.4;font-weight:500}
 .cdark .field__msg{color:#FF7A4D}
 .cform__err{font-size:max(1.6rem,14px);font-weight:500}
+/* QA re-test: on phones/tablets the featured-work stage is cropped to the image, which hid the
+   caption and the "View case study" button. On those screens main.js moves the button into the
+   section and adds one caption line, both placed just under the image. Desktop is unchanged. */
+.ft__mcap{display:none}
+@media (max-width:1023px){
+  .work3d > .viewcase{right:auto;left:20px;top:calc(50vh + 540 * var(--su) + 18px);height:44px;padding:0 18px;font-size:13px}
+  .ft__mcap{display:block;position:absolute;left:20px;right:20px;top:calc(50vh + 540 * var(--su) + 76px);margin:0;color:rgba(255,255,255,.75);font-size:13px;line-height:1.4;opacity:0}
+}
