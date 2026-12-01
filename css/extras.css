@@ -254,3 +254,15 @@ html.pt-in::after{content:"MANPREET KAUR";position:fixed;inset:0;z-index:10000;d
   .pc__list{align-content:start}
   @media (max-width:1023px){.price__grid{grid-template-rows:none;row-gap:max(3.2rem,24px)}.pc{display:flex;grid-row:auto}.pc__cta{align-self:stretch}}
 }
+/* QA #9: bigger tap areas on phones (at least 44x44) without changing how anything looks */
+@media (max-width:1023px){
+  .nav__talk,.nav__menu,.nav__logo{position:relative}
+  .nav__talk::before,.nav__menu::before,.nav__logo::before{content:"";position:absolute;left:50%;top:50%;width:max(100%,48px);height:max(100%,48px);transform:translate(-50%,-50%)}
+  .nav__logo::before{width:100%}
+  .footer__soc a,.footer__legal a{display:inline-block;padding:13px 6px;margin:-13px -6px}
+  .footer__legal a{padding:15px 6px;margin:-15px -6px}
+}
+/* QA #10: clear message under each field that needs fixing */
+.field__msg{display:block;color:#D93A0B;font-size:max(1.5rem,13px);line-height:1.4;font-weight:500}
+.cdark .field__msg{color:#FF7A4D}
+.cform__err{font-size:max(1.6rem,14px);font-weight:500}

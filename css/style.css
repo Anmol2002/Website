@@ -291,6 +291,8 @@ body.nav-dark .nav__talk{background:#fff;color:var(--ink)}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 @media (max-width:1023px){:root{--su:calc(100vw / 1100)}}
+/* mobile: keep featured-work captions and corner labels readable (QA #8) */
+@media (max-width:1023px){.ft__meta{font-size:max(calc(18 * var(--su)),12px)}.work3d .lbl{font-size:max(calc(16 * var(--su)),11px)}}
 
 /* =========================================================
    Mobile menu (all pages) + no sideways scrolling on phones

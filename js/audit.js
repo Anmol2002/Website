@@ -9,7 +9,8 @@
   const btn = form.querySelector('.au__btn');
   const main = pop.querySelector('.au__main');
   const done = pop.querySelector('.au__done');
-  const EMAIL = 'uiuxflow19@gmail.com';
+  const EMAIL = '7d2ffeba7683dd18d69e272672119fe8'; // FormSubmit alias (keeps the inbox address out of the endpoint)
+  const MAILTO = ['uiuxflow19', 'gmail.com'].join('@'); // only shown if sending fails
   let shown = false, lastFocus = null;
 
   const scrolled = () => {
@@ -86,7 +87,7 @@
       if (typeof gtag === 'function') gtag('event', 'generate_lead', { form: 'free_audit_popup' });
       main.hidden = true; done.hidden = false; done.focus({ preventScroll: true });
     } catch (_) {
-      err.innerHTML = `Sorry, that didn’t send. Please email me at <a href="mailto:${EMAIL}">${EMAIL}</a>.`;
+      err.innerHTML = `Sorry, that didn’t send. Please email me at <a href="mailto:${MAILTO}">${MAILTO}</a>.`;
       err.hidden = false;
     } finally {
       btn.disabled = false; btn.querySelector('span').textContent = 'Get my free audit';

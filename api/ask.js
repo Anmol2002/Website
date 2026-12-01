@@ -40,11 +40,20 @@ function cleanHref(href, allowed) {
   return allowed.has(path) || allowed.has(base) ? path : null;
 }
 
+const daily = { day: '', n: 0 };
+
 module.exports = async (req, res) => {
   res.setHeader('Cache-Control', 'no-store');
   if (req.method !== 'POST') return res.status(405).json({ error: 'method' });
   const key = process.env.ANTHROPIC_API_KEY;
   if (!key) return res.status(503).json({ error: 'not_configured' });
+  // only answer requests coming from this website (blocks other sites / scripts using the endpoint)
+  const origin = String(req.headers.origin || req.headers.referer || '');
+  if (!/^https:\/\/(www\.)?uiuxflow\.co\.in(\/|$)/.test(origin) && !/^https:\/\/[a-z0-9-]+\.vercel\.app(\/|$)/.test(origin)) return res.status(403).json({ error: 'origin' });
+  // overall safety cap per server instance per day (on top of the per-visitor limit)
+  const day = new Date().toISOString().slice(0, 10);
+  if (daily.day !== day) { daily.day = day; daily.n = 0; }
+  if (++daily.n > 400) return res.status(429).json({ error: 'busy' });
 
   const ip = String(req.headers['x-forwarded-for'] || '').split(',')[0].trim() || 'x';
   const now = Date.now();

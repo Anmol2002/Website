@@ -289,7 +289,7 @@ gsap.utils.toArray('.q').forEach((q, i) => {
 });
 gsap.from('.reviews .kicker, .reviews .h2, .badge', { y: 50, opacity: 0, duration: 0.8, ease: EASE_OUT, stagger: 0.1, scrollTrigger: { trigger: '.reviews', start: 'top 75%' } });
 
-gsap.from('.tool', { scale: 0.3, opacity: 0, duration: 0.6, ease: EASE_POP, stagger: 0.07, scrollTrigger: { trigger: '.tools__row', start: 'top 85%' } });
+if (document.querySelector('.tools__row .tool')) gsap.from('.tool', { scale: 0.3, opacity: 0, duration: 0.6, ease: EASE_POP, stagger: 0.07, scrollTrigger: { trigger: '.tools__row', start: 'top 85%' } });
 
 gsap.from('.cta__l', { yPercent: 110, duration: 1, ease: EASE_OUT, stagger: 0.2, scrollTrigger: { trigger: '.cta', start: 'top 60%' } });
 gsap.from('.cta__sub, .cta__btns', { y: 40, opacity: 0, duration: 0.8, ease: EASE_OUT, stagger: 0.1, scrollTrigger: { trigger: '.cta', start: 'top 45%' } });

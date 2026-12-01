@@ -225,7 +225,8 @@
     updLock(); refresh();
   }
   const anim = () => { card.classList.remove('is-in', 'is-done'); void card.offsetWidth; card.classList.add('is-in'); };
-  const updLock = () => { const left = N - i; lockT.textContent = left <= 0 ? 'Unlocked!' : left === 1 ? 'Unlocks after this decision' : `Unlocks in ${left} decisions`; $('[data-lock]').classList.toggle('is-near', left <= 3); };
+  // left = decisions still to make (counts the current one until it is answered), so it always matches the 'Only N to go' nudge
+  const updLock = (left = N - i) => { lockT.textContent = left <= 0 ? 'Ready to unlock!' : left === 1 ? 'Unlocks after 1 more decision' : `Unlocks in ${left} decisions`; $('[data-lock]').classList.toggle('is-near', left <= 3); };
 
   hintBtn.addEventListener('click', () => {
     if (hints < 1 || !playing || card.classList.contains('is-done') || !card.querySelector('[data-hx]')) return;
@@ -251,6 +252,7 @@
     hintBtn.disabled = true;
     const yes = ['Great call!', 'Spot on!', 'Exactly right!', 'Nailed it!'][right % 4];
     const left = N - i - 1;
+    updLock(left);
     const nudge = left === 0 ? 'Your report card is ready' : left <= 2 ? `Only ${left} to go — your report is almost unlocked` : '';
     const fb = card.querySelector('[data-fb]');
     fb.innerHTML = `<p class="qz__verdict ${ok ? 'ok' : 'no'}">${ok ? `✓ ${yes}` : '✕ Costly choice'} <small>${ok ? `+${d}% ${P.meter.toLowerCase()}` : `no ${P.meter.toLowerCase()} gained`}${streak >= 2 ? ` · 🔥 ${streak} in a row` : ''}</small></p><p class="qz__note"><b>Why</b>${q.note}</p><div class="qz__fbend">${nudge ? `<span class="qz__nudge">${nudge}</span>` : ''}<button type="button" class="qz__next">${left === 0 ? 'Unlock my report card 🔓' : `Next decision ${ARW}`}</button></div>`;

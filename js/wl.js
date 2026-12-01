@@ -83,19 +83,38 @@
   const btn = form.querySelector('.cform__btn');
   const endpoint = form.getAttribute('action').replace('formsubmit.co/', 'formsubmit.co/ajax/');
   const mail = form.getAttribute('action').split('/').pop();
-  form.addEventListener('input', (e) => { const f = e.target.closest('.field'); if (f) f.classList.remove('bad'); });
+  /* per-field error messages (QA #10): tell people exactly what to fix */
+  const MSG = { name: 'Please enter your name.', company: 'Please enter your company or studio name.', service: 'Please choose what you need help with.', need: 'Please choose what you need.', message: 'Please tell me a little about your project.' };
+  const fieldMsg = (el) => {
+    const v = el.value.trim();
+    if (el.type === 'email') return v ? 'Please enter a valid email address, like name@company.com.' : 'Please enter your email address.';
+    if (el.type === 'url') return 'Please enter a full link, starting with https://';
+    return MSG[el.name] || 'Please fill in this field.';
+  };
+  const setBad = (el, bad) => {
+    const f = el.closest('.field'); f.classList.toggle('bad', bad);
+    el.toggleAttribute('aria-invalid', bad);
+    let m = f.querySelector('.field__msg');
+    if (bad) { if (!m) { m = document.createElement('small'); m.className = 'field__msg'; m.id = 'm-' + el.name; f.appendChild(m); } m.textContent = fieldMsg(el); el.setAttribute('aria-describedby', m.id); }
+    else if (m) { m.remove(); el.removeAttribute('aria-describedby'); }
+  };
+  // clear a field's message as soon as it is valid (not just because focus moved away)
+  const recheck = (e) => { const el = e.target, f = el.closest('.field'); if (!f || !f.classList.contains('bad')) return; if (el.checkValidity() && (!el.required || el.value.trim())) setBad(el, false); };
+  form.addEventListener('input', recheck);
+  form.addEventListener('change', recheck);
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
     err.hidden = true;
-    let first = null;
+    let first = null, n = 0;
     form.querySelectorAll('[required]').forEach((el) => {
       const ok = el.checkValidity() && el.value.trim() !== '';
-      el.closest('.field').classList.toggle('bad', !ok);
-      if (!ok && !first) first = el;
+      setBad(el, !ok);
+      if (!ok) { n++; if (!first) first = el; }
     });
     const site = form.querySelector('[name="website"]');
-    if (site.value.trim() && !site.checkValidity()) { site.closest('.field').classList.add('bad'); first = first || site; }
-    if (first) { err.textContent = 'Please fill in the highlighted fields.'; err.hidden = false; first.focus(); return; }
+    const siteBad = !!site.value.trim() && !site.checkValidity();
+    setBad(site, siteBad); if (siteBad) { n++; first = first || site; }
+    if (first) { err.textContent = n === 1 ? fieldMsg(first) : `Please fix the ${n} highlighted fields below.`; err.hidden = false; first.focus(); return; }
     if (form.querySelector('[name="_honey"]').value) return;
     btn.disabled = true; btn.firstChild.textContent = 'Sending… ';
     try {

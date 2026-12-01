@@ -188,3 +188,7 @@ html body .au .au__btn{font-size:max(1.9rem,15px)}
 /* v6 photo: woman at desk */
 @media (min-width:1024px){.au__vis--photo .au__photo{object-position:42% 50%}}
 @media (max-width:1023px){.au__vis--photo .au__photo{object-position:40% 28%}}
+/* QA #11: on short screens keep the form in view (smaller photo, or none) */
+@media (max-width:1023px) and (max-height:740px){.au__vis--photo{height:min(36rem,20vh)}}
+@media (max-width:1023px) and (max-height:500px){.au__vis--photo{display:none}.au__box{border-radius:1.6rem 1.6rem 0 0}}
+@media (min-width:1024px) and (max-height:860px){.au__vis{min-height:0}.au__box{max-height:calc(100vh - 4rem);overflow:auto}}

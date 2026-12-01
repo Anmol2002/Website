@@ -150,6 +150,11 @@ if (wh) {
   const grid = document.getElementById('wgrid');
   const all = gsap.utils.toArray('.wc');
   const count = document.querySelector('.wk__count');
+  // keep the filter numbers in sync with the cards actually on the page
+  document.querySelectorAll('.filters button').forEach((b) => {
+    const sup = b.querySelector('sup'), f = b.dataset.f;
+    if (sup) sup.textContent = f === 'all' ? all.length : all.filter((c) => (c.dataset.f || '').split(' ').includes(f)).length;
+  });
   document.querySelectorAll('.filters button').forEach((b) => b.addEventListener('click', () => {
     if (b.classList.contains('on')) return;
     document.querySelectorAll('.filters button').forEach((x) => x.classList.toggle('on', x === b));
