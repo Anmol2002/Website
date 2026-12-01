@@ -274,3 +274,6 @@ html.pt-in::after{content:"MANPREET KAUR";position:fixed;inset:0;z-index:10000;d
   .work3d > .viewcase{right:auto;left:20px;top:calc(50vh + 540 * var(--su) + 18px);height:44px;padding:0 18px;font-size:13px}
   .ft__mcap{display:block;position:absolute;left:20px;right:20px;top:calc(50vh + 540 * var(--su) + 76px);margin:0;color:rgba(255,255,255,.75);font-size:13px;line-height:1.4;opacity:0}
 }
+/* SEO mobile-friendliness: on phones the wheel cards' small print renders at 4-6px; the same text
+   is shown readably under the wheel, so hide the unreadable duplicate on the cards */
+@media (max-width:1023px){.sv__card .k,.sv__card .d{display:none}}
