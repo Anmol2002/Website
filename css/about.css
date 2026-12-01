@@ -312,6 +312,9 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .abx-loc__steps{position:absolute;left:2.4rem;top:2.4rem;z-index:3;display:flex;gap:.6rem;list-style:none;margin:0;padding:.5rem;border-radius:10rem;background:rgba(20,18,16,.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.08)}
 .abx-loc__steps li{font-size:max(1.3rem,11px);font-weight:600;letter-spacing:.06em;color:rgba(255,255,255,.55);padding:.7rem 1.4rem;border-radius:10rem;transition:background .35s,color .35s}
 .abx-loc__steps li.is-on{background:var(--or);color:#fff}
+.abx-loc__steps button{all:unset;cursor:pointer;display:block;margin:-.7rem -1.4rem;padding:.7rem 1.4rem;border-radius:10rem;color:inherit}
+.abx-loc__steps li:not(.is-on):hover{color:#fff;background:rgba(255,255,255,.1)}
+.abx-loc__steps button:focus-visible{outline:2px solid #fff;outline-offset:2px}
 .abx-loc__hint{position:absolute;right:2.4rem;top:2.4rem;z-index:3;font-size:max(1.3rem,11px);color:rgba(255,255,255,.55);letter-spacing:.08em;display:flex;align-items:center;gap:.8rem;transition:opacity .4s}
 .abx-loc__hint::before{content:"";width:1.4rem;height:2.2rem;min-width:10px;min-height:16px;border:1.5px solid currentColor;border-radius:1rem;background:linear-gradient(currentColor,currentColor) 50% 25%/2px 5px no-repeat;animation:abxhint 1.6s ease-in-out infinite}
 @keyframes abxhint{50%{background-position:50% 60%}}
@@ -333,6 +336,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   .abx-loc__map{min-height:0;aspect-ratio:1/1.12}
   .abx-loc__steps{left:1.4rem;top:1.4rem}
   .abx-loc__steps li{padding:6px 11px}
+  .abx-loc__steps button{margin:-6px -11px;padding:6px 11px}
   .abx-loc__hint{display:none}
   .abx-loc__tag{left:1.4rem;bottom:1.4rem;padding:10px 13px}
 }

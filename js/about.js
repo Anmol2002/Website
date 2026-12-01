@@ -111,6 +111,10 @@
     if (typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined' || matchMedia('(prefers-reduced-motion: reduce)').matches) {
       map.style.setProperty('--fog', 0); svg.setAttribute('viewBox', vbPunjab()); top.style.fill = '#FF5A1F'; side.style.fill = '#9c3510';
       map.classList.add('is-static'); steps.forEach((s, i) => s.classList.toggle('is-on', i === 2));
+      const vbs = [vbIndia, vbPunjab, vbMohali];
+      steps.forEach((s, i) => s.querySelector('button')?.addEventListener('click', () => {
+        svg.setAttribute('viewBox', vbs[i]()); steps.forEach((x, k) => x.classList.toggle('is-on', k === i)); pin.style.opacity = i === 2 ? 1 : 0; placePin();
+      }));
       requestAnimationFrame(placePin); addEventListener('resize', () => { svg.setAttribute('viewBox', vbPunjab()); placePin(); });
       return;
     }
@@ -120,7 +124,7 @@
 
     const setStep = (p) => {
       const i = p < 0.36 ? 0 : p < 0.72 ? 1 : 2;
-      steps.forEach((s, k) => s.classList.toggle('is-on', k === i));
+      steps.forEach((s, k) => { s.classList.toggle('is-on', k === i); const b = s.querySelector('button'); if (b) b.toggleAttribute('aria-current', k === i); });
       map.classList.toggle('is-moved', p > 0.03);
     };
     // desktop: hold map + text column in the middle of the screen; mobile: hold the whole block with its bottom
@@ -153,6 +157,12 @@
       .fromTo(pin.querySelector('b'), { autoAlpha: 0, x: -10 }, { autoAlpha: 1, x: 0, duration: 0.25 }, 1.65)
       .fromTo(tag, { autoAlpha: 0, y: 24 }, { autoAlpha: 1, y: 0, duration: 0.3, ease: 'power2.out' }, 1.6);
     tl.eventCallback('onUpdate', placePin); // follows the smoothed zoom, frame by frame
+    // tabs: clicking India / Punjab / Mohali scrolls to that point of the zoom
+    const stepAt = [0, 1 / tl.duration(), 1]; // India = start, Punjab = first zoom done, Mohali = end
+    steps.forEach((s, i) => s.querySelector('button')?.addEventListener('click', () => {
+      const st = tl.scrollTrigger, y = Math.round(st.start + (st.end - st.start) * stepAt[i]) + (i === 0 ? 2 : 0);
+      if (typeof lenis !== 'undefined' && lenis) lenis.scrollTo(y, { duration: 1.4 }); else scrollTo({ top: y, behavior: 'smooth' });
+    }));
     ScrollTrigger.refresh();
     placePin();
   }
