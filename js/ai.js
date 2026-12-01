@@ -188,7 +188,7 @@
     { id: 'international', keys: ['international', 'worldwide', 'global', 'abroad', 'foreign', 'overseas', 'other countries', 'outside india', 'uae', 'dubai', 'gcc', 'saudi', 'remote'],
       text: 'Yes, she works with clients worldwide, on Upwork and directly, from Mohali, India, with call overlap in most time zones and async updates in between.', links: [L.contact, L.reviews], source: 'Home FAQ' },
     { id: 'experience', keys: ['experience', 'experienced', 'years?', 'since', 'how long have', 'background', 'career', 'journey', 'freelancing', 'senior', 'hours'],
-      text: 'Manpreet has been freelancing since 2021, with 1,200+ hours delivered, Top Rated on Upwork, 100% Job Success and a 5.0 average rating.', links: [L.journey, L.upwork], source: 'About' },
+      text: 'Manpreet has been freelancing since 2021, with 1,300+ hours delivered, Top Rated on Upwork, 100% Job Success and a 5.0 average rating.', links: [L.journey, L.upwork], source: 'About' },
     { id: 'credentials', keys: ['education', 'degree', 'certificat', 'certifi', 'qualif', 'google ux', 'university', 'study', 'studied', 'course', 'college', 'graduat', 'bachelor'],
       text: 'She holds the Google UX Design Professional Certificate and a Bachelor’s in Graphics & Web Designing from Guru Nanak Dev University, plus Advanced UI/UX Design & Product Experience (2026).', links: [L.about, L.journey], source: 'About · Credentials' },
     { id: 'reviews', keys: ['reviews?', 'rating', 'ratings', 'testimonials?', 'feedback', 'top rated', 'job success', 'trust', 'reliable', 'legit', 'trustworthy', 'good (designer|at)', 'clients say'],
