@@ -36,13 +36,22 @@ WALL.forEach((n, i) => {
   const c = i % 6, r = Math.floor(i / 6);
   const t = document.createElement('div');
   t.className = 'tile';
-  t.style.backgroundImage = `url(images/${n}.webp)`;
+  t.dataset.bg = `images/${n}.webp`; // loaded when the section gets close (see below)
   t.style.left = `calc(${X0 + c * (TL + G)} * var(--su))`;
   t.style.top = `calc(${Y0 + r * (TH + G)} * var(--su))`;
   if (i === TARGET) t.style.borderRadius = '0';
   t.dataset.r = r; t.dataset.c = c; t.dataset.z = Z[i];
   wall.appendChild(t);
 });
+// load the 30 wall images only when the work section is half a screen away (saves ~870 KB on first load)
+const loadWall = () => {
+  wall.querySelectorAll('.tile[data-bg]').forEach((t) => { t.style.backgroundImage = `url(${t.dataset.bg})`; t.removeAttribute('data-bg'); });
+  document.querySelectorAll('#work img[data-src]').forEach((im) => { if (im.dataset.srcset) im.srcset = im.dataset.srcset; im.src = im.dataset.src; im.removeAttribute('data-src'); im.removeAttribute('data-srcset'); });
+};
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { loadWall(); io.disconnect(); } }, { rootMargin: '50% 0px' });
+  io.observe(document.getElementById('work'));
+} else loadWall();
 
 /* --- featured project titles --- */
 const FEAT = [
