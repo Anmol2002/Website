@@ -7,7 +7,7 @@ const UPWORK = 'https://www.upwork.com/freelancers/~0199f7520e8c05b6f7';
 const OUTSIDE = [
   UPWORK,
   'https://calendar.google.com/calendar/appointments/schedules/AcZssZ1UZaHdWdPZfNbz6EbeKSVkB_2joCzfSsNoj5VowWSXTNTKhWIxMsYi6u_b1enccbM40qFm4Rm3',
-  'https://www.instagram.com/uiuxflow.design19/',
+  'https://www.instagram.com/uiuxflow19/',
   'https://www.youtube.com/@UIUXFlow19',
   'https://www.linkedin.com/in/manpreet-kaur-uiux/',
   'https://www.behance.net/uiuxflow19',

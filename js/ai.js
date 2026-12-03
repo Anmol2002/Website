@@ -14,7 +14,7 @@
   const UP = 'https://www.upwork.com/freelancers/~0199f7520e8c05b6f7';
   const CAL = 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ1UZaHdWdPZfNbz6EbeKSVkB_2joCzfSsNoj5VowWSXTNTKhWIxMsYi6u_b1enccbM40qFm4Rm3';
   const SOCIAL = {
-    instagram: 'https://www.instagram.com/uiuxflow.design19/',
+    instagram: 'https://www.instagram.com/uiuxflow19/',
     youtube: 'https://www.youtube.com/@UIUXFlow19',
     linkedin: 'https://www.linkedin.com/in/manpreet-kaur-uiux/',
     behance: 'https://www.behance.net/uiuxflow19',
