@@ -41,6 +41,81 @@
       "permanent": true
     },
     {
+      "source": "/metapixel",
+      "destination": "/work/metapixel-crypto-banking-app",
+      "permanent": true
+    },
+    {
+      "source": "/metapixel.html",
+      "destination": "/work/metapixel-crypto-banking-app",
+      "permanent": true
+    },
+    {
+      "source": "/nexusflow",
+      "destination": "/work/nexusflow-workflow-saas-dashboard",
+      "permanent": true
+    },
+    {
+      "source": "/nexusflow.html",
+      "destination": "/work/nexusflow-workflow-saas-dashboard",
+      "permanent": true
+    },
+    {
+      "source": "/sihara",
+      "destination": "/work/sihara-ai-saas-landing-page",
+      "permanent": true
+    },
+    {
+      "source": "/sihara.html",
+      "destination": "/work/sihara-ai-saas-landing-page",
+      "permanent": true
+    },
+    {
+      "source": "/process",
+      "destination": "/#process",
+      "permanent": true
+    },
+    {
+      "source": "/process.html",
+      "destination": "/#process",
+      "permanent": true
+    },
+    {
+      "source": "/case-study.html",
+      "destination": "/work",
+      "permanent": true
+    },
+    {
+      "source": "/impact",
+      "destination": "/work",
+      "permanent": true
+    },
+    {
+      "source": "/impact.html",
+      "destination": "/work",
+      "permanent": true
+    },
+    {
+      "source": "/journal",
+      "destination": "/work",
+      "permanent": true
+    },
+    {
+      "source": "/journal.html",
+      "destination": "/work",
+      "permanent": true
+    },
+    {
+      "source": "/uiflow",
+      "destination": "/work",
+      "permanent": true
+    },
+    {
+      "source": "/uiflow.html",
+      "destination": "/work",
+      "permanent": true
+    },
+    {
       "source": "/index.html",
       "destination": "/",
       "permanent": true
