@@ -3,12 +3,7 @@
 <head>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-4D47KGGFRD"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-4D47KGGFRD');
-</script>
+<script src="/js/ga-config.js?v=20261205a"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contact | Hire a Freelance UI/UX Designer in India</title>
@@ -184,7 +179,7 @@
 <link rel="stylesheet" href="vendor/lenis.css">
 <link rel="stylesheet" href="css/style.css?v=20261201a">
 <link rel="stylesheet" href="css/contact.css?v=20261123a">
-<script>(function(){var d=document.documentElement;if(!matchMedia("(prefers-reduced-motion: reduce)").matches){d.classList.add("pt-in");setTimeout(function(){d.classList.remove("pt-in")},4000)}})();</script>
+<script src="/js/motion-flag.js?v=20261205a"></script>
 <link rel="stylesheet" href="css/extras.css?v=20261201c">
 <link rel="stylesheet" href="css/readable.css?v=20261124p">
 </head>
@@ -461,12 +456,6 @@
 <script src="js/menu.js?v=20261123a"></script>
 <script src="js/nav.js?v=20261123a"></script>
 <script src="js/extras.js?v=20261126p"></script>
-<script>
-/* pricing buttons on /services open the form with the plan already chosen (?plan=landing|website|saas) */
-(function(){var P={landing:['Landing Page & CRO','Under $500'],website:['Website Design','$500 – $1,500'],saas:['SaaS Product Design','$1,500 – $5,000']};
-var k=new URLSearchParams(location.search).get('plan'),v=P[k];if(!v)return;
-function pick(name,text){var sel=document.querySelector('select[name="'+name+'"]');if(!sel)return;for(var i=0;i<sel.options.length;i++){if(sel.options[i].text===text){sel.selectedIndex=i;sel.dispatchEvent(new Event('change',{bubbles:true}));break}}}
-pick('service',v[0]);pick('budget',v[1]);})();
-</script>
+<script src="/js/contact-plan.js?v=20261205a"></script>
 </body>
 </html>

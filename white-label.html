@@ -3,12 +3,7 @@
 <head>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-4D47KGGFRD"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-4D47KGGFRD');
-</script>
+<script src="/js/ga-config.js?v=20261205a"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>White-Label UI/UX Design for Agencies | Manpreet Kaur</title>
@@ -207,7 +202,7 @@
 <link rel="stylesheet" href="vendor/lenis.css">
 <link rel="stylesheet" href="css/style.css?v=20261201a">
 <link rel="stylesheet" href="css/pages.css?v=20261124b">
-<script>(function(){var d=document.documentElement;if(!matchMedia("(prefers-reduced-motion: reduce)").matches){d.classList.add("pt-in");setTimeout(function(){d.classList.remove("pt-in")},4000)}})();</script>
+<script src="/js/motion-flag.js?v=20261205a"></script>
 <link rel="stylesheet" href="css/extras.css?v=20261201c">
 <link rel="stylesheet" href="css/contact.css?v=20261123a">
 <link rel="stylesheet" href="css/states.css?v=20261123a">
@@ -454,12 +449,6 @@
 <script src="js/nav.js?v=20261123a"></script>
 <script src="js/extras.js?v=20261126p"></script>
 <script src="js/wl.js?v=20261201a"></script>
-<script>
-/* partnership cards pre-fill the partner form */
-document.addEventListener('click',function(e){var a=e.target.closest('.wlmodels .pc__cta[data-plan]');if(!a)return;
-var M={overflow:['Overflow design support','Under 20 hours'],retainer:['Ongoing white-label partnership','40–80 hours'],project:['One-off client project','Not sure yet']}[a.dataset.plan];if(!M)return;
-function pick(n,t){var s=document.querySelector('select[name="'+n+'"]');if(!s||!t)return;for(var i=0;i<s.options.length;i++){if(s.options[i].text===t){s.selectedIndex=i;s.dispatchEvent(new Event('change',{bubbles:true}));break}}}
-pick('need',M[0]);pick('hours',M[1]);});
-</script>
+<script src="/js/wl-plan.js?v=20261205a"></script>
 </body>
 </html>
