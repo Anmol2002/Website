@@ -816,6 +816,16 @@
       "permanent": true
     },
     {
+      "source": "/work/voyage",
+      "destination": "/work/voyage-travel-planner-app",
+      "permanent": true
+    },
+    {
+      "source": "/work/voyage.html",
+      "destination": "/work/voyage-travel-planner-app",
+      "permanent": true
+    },
+    {
       "source": "/work/moneo",
       "destination": "/work/moneo-ai-finance-app",
       "permanent": true
