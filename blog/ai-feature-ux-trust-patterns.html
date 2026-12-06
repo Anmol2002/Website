@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4D47KGGFRD"></script>
+<script src="/js/ga-config.js?v=20261205a"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Feature UX: 7 Patterns That Build Trust | Manpreet Kaur</title>
+<meta name="description" content="Users don’t abandon AI features because the model is weak. They leave when they can’t check it. 7 UX patterns I use to design AI features people trust.">
+<meta name="author" content="Manpreet Kaur">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="theme-color" content="#FF5A1F">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="../android-chrome-192x192.png">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<link rel="canonical" href="https://uiuxflow.co.in/blog/ai-feature-ux-trust-patterns">
+<link rel="alternate" hreflang="en" href="https://uiuxflow.co.in/blog/ai-feature-ux-trust-patterns">
+<link rel="alternate" hreflang="x-default" href="https://uiuxflow.co.in/blog/ai-feature-ux-trust-patterns">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Manpreet Kaur — UI/UX Designer">
+<meta property="og:locale" content="en_IN">
+<meta property="og:title" content="Designing AI Features Users Trust: 7 UX Patterns That Work">
+<meta property="og:description" content="Users don’t abandon AI features because the model is weak. They leave when they can’t check it. 7 UX patterns I use to design AI features people trust.">
+<meta property="og:url" content="https://uiuxflow.co.in/blog/ai-feature-ux-trust-patterns">
+<meta property="og:image" content="https://uiuxflow.co.in/images/blog/cover-ai-feature-ux-trust-patterns.jpg">
+<meta property="og:image:alt" content="AI draft card with a confidence meter, sources, undo and approve buttons">
+<meta property="article:published_time" content="2026-12-06T09:00:00+05:30">
+<meta property="article:author" content="Manpreet Kaur">
+<meta property="article:section" content="SaaS">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Designing AI Features Users Trust: 7 UX Patterns That Work">
+<meta name="twitter:description" content="Users don’t abandon AI features because the model is weak. They leave when they can’t check it. 7 UX patterns I use to design AI features people trust.">
+<meta name="twitter:image" content="https://uiuxflow.co.in/images/blog/cover-ai-feature-ux-trust-patterns.jpg">
+<link rel="preload" href="../fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://uiuxflow.co.in/blog/ai-feature-ux-trust-patterns#page",
+      "url": "https://uiuxflow.co.in/blog/ai-feature-ux-trust-patterns",
+      "name": "Designing AI Features Users Trust: 7 UX Patterns That Work | Manpreet Kaur",
+      "description": "Users don’t abandon AI features because the model is weak. They leave when they can’t check it. 7 UX patterns I use to design AI features people trust.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://uiuxflow.co.in/#website"
+      },
+      "about": {
+        "@id": "https://uiuxflow.co.in/#manpreet"
+      },
+      "breadcrumb": {
+        "@id": "https://uiuxflow.co.in/blog/ai-feature-ux-trust-patterns#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://uiuxflow.co.in/blog/ai-feature-ux-trust-patterns#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://uiuxflow.co.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://uiuxflow.co.in/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Designing AI Features Users Trust: 7 UX Patterns That Work",
+          "item": "https://uiuxflow.co.in/blog/ai-feature-ux-trust-patterns"
+        }
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "abstract": "AI features earn trust when people can see what the AI can do, check how it reached an answer, judge how sure it is and stay in control. Set expectations up front, show sources and reasoning, be honest about confidence, let AI draft instead of act, ask before risky actions, make editing and undo easy, and design for the moments it gets things wrong.",
+      "@id": "https://uiuxflow.co.in/blog/ai-feature-ux-trust-patterns#post",
+      "headline": "Designing AI Features Users Trust: 7 UX Patterns That Work",
+      "url": "https://uiuxflow.co.in/blog/ai-feature-ux-trust-patterns",
+      "datePublished": "2026-12-06",
+      "dateModified": "2026-12-06",
+      "image": "https://uiuxflow.co.in/images/blog/cover-ai-feature-ux-trust-patterns.jpg",
+      "author": {
+        "@id": "https://uiuxflow.co.in/#manpreet"
+      },
+      "description": "Users don’t abandon AI features because the model is weak. They leave when they can’t check it. 7 UX patterns I use to design AI features people trust.",
+      "publisher": {
+        "@id": "https://uiuxflow.co.in/#manpreet"
+      },
+      "inLanguage": "en",
+      "mainEntityOfPage": {
+        "@id": "https://uiuxflow.co.in/blog/ai-feature-ux-trust-patterns#page"
+      },
+      "keywords": "AI UX design, designing AI features, AI trust patterns, human in the loop design, AI product design, SaaS AI UX",
+      "articleSection": "SaaS",
+      "wordCount": 1077,
+      "isPartOf": {
+        "@id": "https://uiuxflow.co.in/blog#blog"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do you design AI features that users trust?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Make clear what the AI can do, show the sources or reasoning behind its answers, show how confident it is, let people review drafts before anything is sent, ask before risky actions, make editing and undo easy, and design honest failure states."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should AI features show confidence scores?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Show confidence when it helps people decide what to do next. Simple levels such as high, medium and low work better than percentages for most users, and low confidence should change the interface, for example asking for review instead of acting."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is human-in-the-loop design?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It’s an approach where the AI suggests or drafts and a person reviews, edits or approves before anything important happens. People stay in control while the AI still does most of the work."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://uiuxflow.co.in/#manpreet",
+      "name": "Manpreet Kaur",
+      "jobTitle": "Senior UI/UX Designer",
+      "url": "https://uiuxflow.co.in/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://uiuxflow.co.in/#website",
+      "url": "https://uiuxflow.co.in/",
+      "name": "Manpreet Kaur — Freelance UI/UX Designer",
+      "publisher": {
+        "@id": "https://uiuxflow.co.in/#manpreet"
+      },
+      "inLanguage": "en"
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="../vendor/lenis.css">
+<link rel="stylesheet" href="../css/style.css?v=20261201a">
+<link rel="stylesheet" href="../css/pages.css?v=20261124b">
+<script src="/js/motion-flag.js?v=20261205a"></script>
+<link rel="stylesheet" href="../css/extras.css?v=20261201c">
+<link rel="stylesheet" href="../css/blog.css?v=20261127a">
+<link rel="stylesheet" href="../css/readable.css?v=20261124p">
+</head>
+<body class="pg-blog pg-post">
+<header class="nav" id="nav">
+  <nav class="nav__left" aria-label="Main">
+    <a href="../work" class="nav__pill">Work</a>
+    <a href="../services" class="nav__pill">Services</a>
+    <a href="../white-label" class="nav__pill">Agencies</a>
+    <div class="nav__dd" data-dd>
+      <button type="button" class="nav__pill nav__ddbtn is-active" aria-haspopup="true" aria-expanded="false" aria-controls="dd-more">Explore <svg class="nav__chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <div class="nav__panel" id="dd-more" role="menu">
+        <a href="../about" class="nav__item nav__item--big" role="menuitem">
+          <span class="nav__thumb"><img aria-hidden="true" src="../images/nav/about-sm.webp" alt="About Manpreet Kaur, freelance UI/UX designer" width="120" height="90" decoding="async"></span>
+          <span class="nav__txt"><b>About</b><small>Who I am and how I work</small></span><svg class="nav__ar" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="../blog" class="nav__item nav__item--big" role="menuitem">
+          <span class="nav__thumb"><img aria-hidden="true" src="../images/nav/blog-sm.webp" alt="UI/UX design blog" width="120" height="90" decoding="async"></span>
+          <span class="nav__txt"><b>Blog</b><small>Practical UI/UX guides</small></span><svg class="nav__ar" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="../quiz" class="nav__item nav__item--big" role="menuitem">
+          <span class="nav__thumb"><img aria-hidden="true" src="../images/nav/quiz-sm.webp" alt="UX quiz game" width="120" height="90" decoding="async"></span>
+          <span class="nav__txt"><b>UX Quiz</b><small>How UX are you? 3-minute game</small></span><svg class="nav__ar" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="../blog/shopify-ai-shopping-agents" class="nav__latest" role="menuitem"><i>NEW</i><span>Is Your Shopify Store Ready for AI Shopping?</span></a>
+        <a href="../contact" class="nav__foot" role="menuitem">Need a hand? <span>Let's talk <span class="tarr" aria-hidden="true">→</span></span></a>
+      </div>
+    </div>
+  </nav>
+  <a href="../" class="nav__logo">MANPREET KAUR</a>
+  <div class="nav__right">
+    <p class="nav__hours">Top Rated on Upwork<br>100% Job Success</p>
+    <a href="../contact" class="nav__talk">Let’s talk <span class="nav__dot"></span></a>
+    <button class="nav__menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mmenu"><i></i><i></i></button>
+  </div>
+</header>
+<div class="mmenu" id="mmenu" aria-hidden="true">
+  <ul class="mmenu__links"><li><a href="../" style="--i:0"><small>01</small>Home</a></li><li><a href="../work" style="--i:1"><small>02</small>Work</a></li><li><a href="../services" style="--i:2"><small>03</small>Services</a></li><li><a href="../white-label" style="--i:3"><small>04</small>Agencies</a></li><li><a href="../about" style="--i:4"><small>05</small>About</a></li><li><a href="../blog" style="--i:5" class="is-on" aria-current="page"><small>06</small>Blog</a></li><li><a href="../quiz" style="--i:6"><small>07</small>Quiz</a></li><li><a href="../contact" style="--i:7"><small>08</small>Contact</a></li></ul>
+  <div class="mmenu__foot"><p class="mmenu__badge">Top Rated on Upwork · 100% Job Success</p>
+    <p class="mmenu__soc"><a href="https://www.upwork.com/freelancers/~0199f7520e8c05b6f7?mp_source=share" target="_blank" rel="noopener">Upwork</a><a href="https://www.behance.net/uiuxflow19" target="_blank" rel="noopener">Behance</a><a href="https://www.linkedin.com/in/manpreet-kaur-uiux/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/uiuxflow19/" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@UIUXFlow19" target="_blank" rel="noopener">YouTube</a></p></div>
+</div>
+<main>
+<i class="bprog" aria-hidden="true"></i>
+<article class="bp">
+  <header class="bp__hero wrap">
+    <nav class="bp__crumbs" aria-label="Breadcrumb"><a href="../">Home</a><span>/</span><a href="../blog">Blog</a><span>/</span><span>SaaS</span></nav>
+    <span class="bchip">SaaS</span>
+    <h1 class="bp__t">Designing AI Features Users Trust: 7 UX Patterns That Work</h1>
+    <p class="bp__lead">People rarely give up on an AI feature because the model isn’t clever enough. They give up when they can’t tell what it did or how to fix it. These are the patterns I design with.</p>
+    <div class="bp__by"><span class="bp__av" aria-hidden="true">MK</span><div><b>Manpreet Kaur</b><div class="bmeta"><span>Senior UI/UX Designer</span><i></i><span>5 min read</span></div></div></div>
+  </header>
+  <figure class="bp__cover wrap"><img src="../images/blog/cover-ai-feature-ux-trust-patterns.webp" alt="AI draft card with a confidence meter, sources, undo and approve buttons"></figure>
+  <div class="bp__grid wrap">
+    <aside class="bp__side">
+      <nav class="btoc" aria-label="On this page"><p>ON THIS PAGE</p><ol><li><a href="#say-what-the-ai-can-and-cant-do">1. Say what the AI can (and can’t) do</a></li><li><a href="#show-how-it-got-there">2. Show how it got there</a></li><li><a href="#be-honest-about-confidence">3. Be honest about confidence</a></li><li><a href="#let-ai-draft-not-decide">4. Let AI draft, not decide</a></li><li><a href="#ask-before-anything-risky">5. Ask before anything risky</a></li><li><a href="#make-fixing-it-easy">6. Make fixing it easy</a></li><li><a href="#design-the-moments-it-fails">7. Design the moments it fails</a></li><li><a href="#a-quick-trust-check-for-your-ai-feature">A quick trust check for your AI feature</a></li><li><a href="#putting-it-together">Putting it together</a></li><li><a href="#quick-answers">Quick answers</a></li></ol></nav>
+      <div class="bside-cta"><b>NEED A HAND?</b><p>I design SaaS products, stores and apps that convert. Free intro call, reply within 3–4 hours.</p><a href="../contact">Let’s talk <span class="tarr" aria-hidden="true">→</span></a></div>
+      <div class="bshare"><span>Share</span><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fuiuxflow.co.in%2Fblog%2Fai-feature-ux-trust-patterns" target="_blank" rel="noopener" aria-label="Share on LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5A2.5 2.5 0 1 1 5 8.5a2.5 2.5 0 0 1-.02-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.84-2.05 3.79-2.05 4.05 0 4.8 2.66 4.8 6.12V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.95 1.32-1.95 2.69V21h-4z"/></svg><span class="vh">Share on LinkedIn</span></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fuiuxflow.co.in%2Fblog%2Fai-feature-ux-trust-patterns&amp;text=Designing%20AI%20Features%20Users%20Trust%3A%207%20UX%20Patterns%20That%20Work" target="_blank" rel="noopener" aria-label="Share on X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.8 3h3.1l-6.8 7.8L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L2 3h6.3l4.4 5.9zm-1.1 16.2h1.7L7.4 4.7H5.6z"/></svg><span class="vh">Share on X</span></a><button class="bshare__copy" type="button" aria-label="Copy link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg></button></div>
+    </aside>
+    <div class="bp__body">
+<aside class="bqa" aria-label="Quick answer"><p class="bqa__k">Quick answer</p><p class="bqa__a">AI features earn trust when people can see what the AI can do, check how it reached an answer, judge how sure it is and stay in control. Set expectations up front, show sources and reasoning, be honest about confidence, let AI draft instead of act, ask before risky actions, make editing and undo easy, and design for the moments it gets things wrong.</p></aside>
+<p>Almost every SaaS roadmap I’ve seen this year has an AI line on it. <a href="https://www.gartner.com/en/newsroom/press-releases/2025-08-26-gartner-predicts-40-percent-of-enterprise-apps-will-feature-task-specific-ai-agents-by-2026-up-from-less-than-5-percent-in-2025" target="_blank" rel="noopener">Gartner predicts</a> that 40% of enterprise apps will include task-specific AI agents by the end of 2026, up from less than 5% in 2025. The models keep getting better. The screens around them often don’t.</p>
+<p>Most of my recent projects have an AI layer: an inbox that routes support requests, a money coach that explains your spending, a career coach that reviews your CV. The same lesson comes up every time. Users don’t need the AI to be perfect. They need to know when to rely on it and how to put it right when it’s wrong. These seven patterns do exactly that.</p>
+<h2 id="say-what-the-ai-can-and-cant-do">1. Say what the AI can (and can’t) do</h2>
+<p>The first screen of an AI feature sets expectations for everything that follows. If the prompt box just says “Ask me anything”, people either ask for too little or expect magic. Neither ends well.</p>
+<ul><li>Show three or four example prompts that you know work well</li><li>Say what it can see, such as “your last 90 days of transactions”</li><li>Name the limits plainly: “It can draft replies. It can’t issue refunds without you.”</li></ul>
+<p>In the <a href="../work/careerpilot-ai-career-coach-app">CareerPilot</a> app, the onboarding screens explain what the AI coach will do before anyone sees a single suggestion, so the first piece of advice lands as help rather than a surprise.</p>
+<h2 id="show-how-it-got-there">2. Show how it got there</h2>
+<p>An answer without a reason is a guess the user has to take on faith. Give them something to check: the source document, the numbers behind the advice or the steps the AI took.</p>
+<p>In MONEO, an AI money coach I designed, the assistant doesn’t just say “spend less on food delivery”. It shows the spending split first, then the suggestion, with a Show details button for anyone who wants the full picture. The advice feels earned because the evidence is right there.</p>
+<figure class="bfig"><a href="../work/moneo-ai-finance-app"><img src="../images/blog/fig-ai-trust-moneo.jpg" alt="MONEO AI coach screen annotated: evidence first, plain advice, show details and example questions" loading="lazy"></a><figcaption><span>MONEO shows the numbers before the advice, so people can check it in a glance.</span><a href="../work/moneo-ai-finance-app">View project <span class="tarr" aria-hidden="true">→</span></a></figcaption></figure>
+<h2 id="be-honest-about-confidence">3. Be honest about confidence</h2>
+<p>Not every answer deserves the same weight, so don’t present them all the same way. When the AI is sure, say so. When it isn’t, say that too and bring a person in.</p>
+<p>In FlowDeck, an AI workspace for operations teams, every incoming request shows the AI’s reading of the intent with a confidence score right beside it. A 96% match on “duplicate charge, refund” is easy to trust. Requests it’s less sure about can go to a teammate for review instead of an agent.</p>
+<ul><li>Use plain levels (high, medium, low) unless your users already think in percentages</li><li>Let confidence change the interface: when it’s low, ask rather than act</li><li>Never show a number you can’t stand behind</li></ul>
+<h2 id="let-ai-draft-not-decide">4. Let AI draft, not decide</h2>
+<p>For most AI features, the safest default is a draft. The AI writes the reply, fills in the form or builds the plan, and a person sends, saves or approves it. People adopt drafts quickly because nothing happens without them.</p>
+<p>Make the draft look like a draft. A dashed border, a clear “AI draft” label and Edit and Send buttons side by side mean nobody mistakes it for a message that has already gone out.</p>
+<figure class="bfig"><a href="../work/flowdeck-ai-workspace-saas"><img src="../images/blog/fig-ai-trust-flowdeck.jpg" alt="FlowDeck AI inbox annotated: intent and confidence, labelled AI draft, edit or send, approve and run" loading="lazy"></a><figcaption><span>In FlowDeck the AI reads, drafts and suggests, but a person sends and approves.</span><a href="../work/flowdeck-ai-workspace-saas">View project <span class="tarr" aria-hidden="true">→</span></a></figcaption></figure>
+<h2 id="ask-before-anything-risky">5. Ask before anything risky</h2>
+<p>Agents that take actions, not just write text, need one more step: a preview of what’s about to happen. List the actions, let people untick anything they don’t want, then give them one clear button to run the rest.</p>
+<p>Save confirmations for actions that cost money, reach customers or can’t be undone. Asking for approval on everything trains people to click Yes without reading, which is worse than not asking at all.</p>
+<aside class="btip"><b>Worth bookmarking</b><p>Microsoft’s <a href="https://www.microsoft.com/en-us/haxtoolkit/ai-guidelines/" target="_blank" rel="noopener">Guidelines for Human-AI Interaction</a> cover these ideas in depth, with real examples for each. They’re a good checklist before you build.</p></aside>
+<h2 id="make-fixing-it-easy">6. Make fixing it easy</h2>
+<p>AI will be wrong sometimes. What matters is how long it takes to put right. If fixing a bad answer takes longer than doing the task by hand, people stop using the feature.</p>
+<ul><li>Edit the output in place instead of starting over</li><li>Try again with a nudge, such as “shorter” or “more formal”</li><li>Undo every agent action, with a visible history of what it did</li><li>Quick feedback: thumbs up or down, plus an optional reason</li></ul>
+<h2 id="design-the-moments-it-fails">7. Design the moments it fails</h2>
+<p>Most AI designs only show the happy path. People trust a product more when its failures are honest. “I couldn’t find that in your documents” beats a confident wrong answer every time.</p>
+<ul><li>A clear “I’m not sure” answer, with a next step</li><li>Progress for long tasks, so people know it’s still working</li><li>A route to a real person when the AI gets stuck</li><li>Saved work when something breaks</li></ul>
+<p>These are the same empty, loading and error states I cover in <a href="saas-dashboard-design-principles">SaaS dashboard design principles</a>, just with higher stakes.</p>
+<h2 id="a-quick-trust-check-for-your-ai-feature">A quick trust check for your AI feature</h2>
+<ol><li>Can a new user tell what the AI can do within five seconds?</li><li>Can they see why it gave this answer?</li><li>Does it look different when it’s unsure?</li><li>Does anything important happen without a person approving it?</li><li>Can they edit or undo in one click?</li><li>What do they see when it fails?</li></ol>
+<p>If you answer “no” to two or more, users are probably double-checking everything the AI does, or ignoring it. Either way, the feature isn’t paying for itself yet.</p>
+<h2 id="putting-it-together">Putting it together</h2>
+<p>Trust in AI isn’t only a model problem you can hand to engineers. It’s built screen by screen: clear expectations, visible reasoning, honest confidence and easy control. Get those right and people stop babysitting the AI and start relying on it.</p>
+<p>If you’re adding AI to an existing product, start with <a href="saas-onboarding-first-win">onboarding that gets users to a first win</a>, then <a href="confusing-dashboard-signs">check your dashboard for signs it’s confusing people</a>. Want an outside view on your AI feature? That’s part of my <a href="../services">SaaS UI/UX design work</a>.</p>
+<div class="bcta"><div><b>WANT A SECOND PAIR OF EYES?</b><p>Send me your screens and I’ll show you where users drop off and what to fix first.</p></div><div class="bcta__btns"><a href="../contact">Let’s talk <span class="tarr" aria-hidden="true">→</span></a><a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1UZaHdWdPZfNbz6EbeKSVkB_2joCzfSsNoj5VowWSXTNTKhWIxMsYi6u_b1enccbM40qFm4Rm3" target="_blank" rel="noopener">Book a free call</a></div></div>
+<section class="bfaq"><h2 id="quick-answers">Quick answers</h2><details open><summary>How do you design AI features that users trust?</summary><p>Make clear what the AI can do, show the sources or reasoning behind its answers, show how confident it is, let people review drafts before anything is sent, ask before risky actions, make editing and undo easy, and design honest failure states.</p></details><details><summary>Should AI features show confidence scores?</summary><p>Show confidence when it helps people decide what to do next. Simple levels such as high, medium and low work better than percentages for most users, and low confidence should change the interface, for example asking for review instead of acting.</p></details><details><summary>What is human-in-the-loop design?</summary><p>It’s an approach where the AI suggests or drafts and a person reviews, edits or approves before anything important happens. People stay in control while the AI still does most of the work.</p></details></section>
+<div class="bauthor"><span class="bp__av" aria-hidden="true">MK</span><div><b>Written by Manpreet Kaur</b><p>Senior freelance UI/UX designer in Mohali, India. Top Rated on Upwork with 100% Job Success, designing SaaS products, e-commerce stores and mobile apps since 2021.</p><div class="bauthor__links"><a href="../about">About me</a><a href="https://www.linkedin.com/in/manpreet-kaur-uiux/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.upwork.com/freelancers/~0199f7520e8c05b6f7" target="_blank" rel="noopener">Upwork</a><a href="../work">Case studies</a></div></div></div>
+    </div>
+  </div>
+</article>
+
+<section class="brel wrap">
+  <p class="kicker reveal">KEEP READING</p><h2 class="h2 reveal">MORE DESIGN READS</h2>
+  <div class="bgrid"><a class="bcard reveal" data-cat="SaaS" href="../blog/saas-onboarding-first-win"><div class="bcard__img"><img src="../images/blog/cover-saas-onboarding-first-win.webp" alt="Illustration of an onboarding path leading to a first win" loading="lazy"></div><div class="bcard__txt"><span class="bchip">SaaS</span><h3>SaaS Onboarding: How to Get Users to Their First Win Faster</h3><p>Users don’t sign up for your product. They sign up for a result. The faster they get their first win, the more likely they are to stay.</p><div class="bcard__foot"><span class="bmeta">4 min read</span><span class="bread">Read article <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div></a><a class="bcard reveal" data-cat="SaaS" href="../blog/saas-dashboard-design-principles"><div class="bcard__img"><img src="../images/blog/cover-saas-dashboard-design-principles.webp" alt="Flowdeck SaaS dashboard annotated with dashboard design principles" loading="lazy"></div><div class="bcard__txt"><span class="bchip">SaaS</span><h3>SaaS Dashboard Design: 9 Principles That Make Complex Data Simple</h3><p>A dashboard isn’t a wall of charts. Here are the principles I use to design SaaS dashboards people open every morning.</p><div class="bcard__foot"><span class="bmeta">4 min read</span><span class="bread">Read article <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div></a><a class="bcard reveal" data-cat="SaaS" href="../blog/confusing-dashboard-signs"><div class="bcard__img"><img src="../images/blog/cover-confusing-dashboard-signs.webp" alt="Analytics dashboard marked up with questions where users get confused" loading="lazy"></div><div class="bcard__txt"><span class="bchip">SaaS</span><h3>5 Signs Your SaaS Dashboard Is Confusing Users (and How to Fix Them)</h3><p>Your dashboard can be full of useful data and still leave people lost. These five signs tell you it’s time to simplify, with a fix for each one.</p><div class="bcard__foot"><span class="bmeta">1 min read</span><span class="bread">Read article <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div></a></div>
+</section>
+
+<section class="abcta wrap">
+  <div class="abcta__box reveal">
+    <h2 class="abcta__h">LET’S MAKE YOUR<br>PRODUCT EASIER.</h2>
+    <div class="abcta__btns"><a class="abcta__b" href="../contact">Let’s talk <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="abcta__g" href="../blog">All articles</a></div>
+  </div>
+</section>
+<footer class="footer">
+  <p class="footer__big">MANPREET KAUR</p>
+  <div class="footer__row">
+    <p>Freelance UI/UX Designer - Mohali, India · Working worldwide</p>
+    <p class="footer__soc"><a href="https://www.upwork.com/freelancers/~0199f7520e8c05b6f7?mp_source=share" target="_blank" rel="noopener">Upwork</a><a href="https://www.behance.net/uiuxflow19" target="_blank" rel="noopener">Behance</a><a href="https://www.linkedin.com/in/manpreet-kaur-uiux/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/uiuxflow19/" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@UIUXFlow19" target="_blank" rel="noopener">YouTube</a><a href="/quiz">Quiz</a></p>
+  </div>
+  <div class="footer__bot"><p class="footer__c">© 2026 Manpreet Kaur<span class="footer__legal"><a href="/manpreet-kaur-ui-ux-brochure.pdf" download="Manpreet-Kaur-UI-UX-Brochure.pdf">Brochure (PDF)</a><a href="../privacy-policy">Privacy Policy</a><a href="../terms">Terms of Use</a></span></p></div>
+</footer>
+
+</main>
+<script src="../vendor/gsap.min.js"></script>
+<script src="../vendor/ScrollTrigger.min.js"></script>
+<script src="../vendor/lenis.min.js"></script>
+<script src="../js/pages.js?v=20261201a"></script>
+<script src="../js/menu.js?v=20261123a"></script>
+<script src="../js/nav.js?v=20261123a"></script>
+<script src="../js/extras.js?v=20261126p"></script>
+<script src="../js/blog.js?v=20261123a"></script>
+</body>
+</html>

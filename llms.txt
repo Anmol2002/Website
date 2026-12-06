@@ -90,6 +90,8 @@ Key facts:
 ## Blog: UI/UX guides
 
 - [Website Redesign Checklist: 4 Things to Check First](https://uiuxflow.co.in/blog/before-website-redesign-checklist): Planning a website or app redesign? Check 4 things first: your data, users, goal and content. A short pre-redesign checklist that saves months.
+- [Designing AI Features Users Trust: 7 UX Patterns That Work](https://uiuxflow.co.in/blog/ai-feature-ux-trust-patterns): Users don’t abandon AI features because the model is weak. They leave when they can’t check it. 7 UX patterns I use to design AI features people trust.
+- [Is Your Shopify Store Ready for AI Shopping Agents? 7 Fixes](https://uiuxflow.co.in/blog/shopify-ai-shopping-agents): Shoppers now find and buy products inside ChatGPT, Gemini and Copilot. 7 practical fixes that help AI agents recommend your Shopify products and close the sale.
 - [4 Small Checkout UX Details That Cost You Sales](https://uiuxflow.co.in/blog/checkout-ux-details): Cart abandonment often comes down to small details. Fix 4 checkout UX issues: surprise costs, forced accounts, unclear errors and missing trust signals.
 - [5 Signs Your Dashboard Is Confusing Users](https://uiuxflow.co.in/blog/confusing-dashboard-signs): Low usage, support tickets and data exports are clues your SaaS dashboard confuses users. Here are 5 warning signs and practical UX fixes for each.
 - [Why Startups Need a Design System Early](https://uiuxflow.co.in/blog/design-system-early-startups): Design debt grows with every new screen. Why startups should start a lightweight design system early, what it costs and the smallest version worth building.
