@@ -513,3 +513,5 @@ html body .ix-next__a img{position:static;grid-column:2;grid-row:1 / span 3;alig
 /* breadcrumb in the interactive hero (matches the blog / read-mode trail) */
 .ix .ix-crumbs{color:rgba(255,255,255,.85);font-family:Sora,sans-serif;font-size:13px;margin-bottom:22px}
 .ix .ix-crumbs a:hover{color:#fff;opacity:1}
+/* interactive mode: brief/statement paragraphs run the full content width */
+.ix-say,.ix-say--sm{max-width:none}
