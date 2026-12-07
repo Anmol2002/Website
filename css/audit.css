@@ -194,3 +194,10 @@ html body .au .au__btn{font-size:max(1.9rem,15px)}
 @media (min-width:1024px) and (max-height:860px){.au__vis{min-height:0}.au__box{max-height:calc(100vh - 4rem);overflow:auto}}
 /* phones/tablets: popup without the image */
 @media (max-width:1023px){.au__vis--photo{display:none}}
+/* phones/tablets: more side space, full-width paragraph, smaller heading */
+@media (max-width:1023px){
+  .au__form{padding-left:6.8rem;padding-right:6.8rem}
+  html body .au .au__h{font-size:6.6rem}
+  .au__p{max-width:none}
+  .au__x{right:3.2rem}
+}
