@@ -303,8 +303,21 @@ gsap.from('.proj', { y: 80, opacity: 0, duration: 0.9, ease: EASE_OUT, stagger: 
 /* =========================================================
    OTHER SECTIONS
    ========================================================= */
-gsap.from('.steps__line', { scaleX: 0, duration: 1.4, ease: EASE_INOUT, scrollTrigger: { trigger: '.steps', start: 'top 80%' } });
 gsap.from('.step__dot', { scale: 0, duration: 0.6, ease: EASE_POP, stagger: 0.2, scrollTrigger: { trigger: '.steps', start: 'top 80%' } });
+gsap.matchMedia()
+  .add('(min-width: 1024px)', () => {
+    gsap.from('.steps__line', { scaleX: 0, duration: 1.4, ease: EASE_INOUT, scrollTrigger: { trigger: '.steps', start: 'top 80%' } });
+  })
+  .add('(max-width: 1023px)', () => {
+    /* phones/tablets: vertical timeline that fills as you scroll; each dot fills when the line reaches it */
+    const steps = document.querySelector('.steps'), dots = gsap.utils.toArray('.step__dot');
+    if (!steps || dots.length < 2) return;
+    const size = () => { const a = dots[0].getBoundingClientRect(), b = dots[dots.length - 1].getBoundingClientRect(); steps.style.setProperty('--tl-h', `${b.top - a.top}px`); };
+    size(); ScrollTrigger.addEventListener('refreshInit', size);
+    gsap.fromTo('.steps__line', { scaleY: 0 }, { scaleY: 1, ease: 'none', scrollTrigger: { trigger: dots[0], endTrigger: dots[dots.length - 1], start: 'center 65%', end: 'center 65%', scrub: 0.6 } });
+    dots.forEach((d) => ScrollTrigger.create({ trigger: d, start: 'center 65%', onEnter: () => d.classList.add('on'), onLeaveBack: () => d !== dots[0] && d.classList.remove('on') }));
+    return () => { ScrollTrigger.removeEventListener('refreshInit', size); dots.forEach((d, i) => d.classList.toggle('on', i === 0)); };
+  });
 
 gsap.utils.toArray('.q').forEach((q, i) => {
   gsap.from(q, { scale: 0.6, opacity: 0, duration: 0.8, ease: EASE_POP, delay: i * 0.12, scrollTrigger: { trigger: '.reviews', start: 'top 55%' } });
