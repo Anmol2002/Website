@@ -316,3 +316,15 @@ html.pt-in::after{content:"MANPREET KAUR";position:fixed;inset:0;z-index:10000;d
 .more-btn:hover .more-btn__i,.more-btn:focus-visible .more-btn__i{background:var(--or);transform:rotate(45deg)}
 .more-btn:focus-visible{outline:3px solid var(--or);outline-offset:4px}
 @media (max-width:1023px){.more-btn{height:8.8rem;font-size:2.6rem;padding:0 1rem 0 4rem;gap:2rem}.more-btn__i{width:6.8rem;height:6.8rem}.more-btn__i svg{width:3rem;height:3rem}}
+/* hero CTA buttons: phones/tablets only */
+.hero__cta{display:none}
+@media (max-width:1023px){
+  .hero{height:150rem}
+  html body .hero__sub{bottom:21rem}
+  .hero__cta{position:absolute;left:var(--gut,2.4rem);right:var(--gut,2.4rem);bottom:6rem;display:flex;gap:1.2rem;justify-content:center;opacity:0;animation:heroCta .8s cubic-bezier(.16,1,.3,1) 1.2s forwards}
+  .hero__btn{flex:1;max-width:220px;display:flex;align-items:center;justify-content:center;gap:.8rem;min-height:50px;padding:0 18px;border-radius:999px;border:2px solid var(--ink);color:var(--ink);background:transparent;font-size:max(2.9rem,15px);font-weight:600;text-decoration:none}
+  .hero__btn--hot{background:var(--or);border-color:var(--or);color:#fff;box-shadow:0 10px 22px -10px rgba(255,90,31,.7)}
+  .hero__btn:active{transform:scale(.97)}
+}
+@keyframes heroCta{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.hero__cta{animation:none!important;opacity:1!important}}
