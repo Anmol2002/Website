@@ -277,3 +277,5 @@ html.pt-in::after{content:"MANPREET KAUR";position:fixed;inset:0;z-index:10000;d
 /* SEO mobile-friendliness: on phones the wheel cards' small print renders at 4-6px; the same text
    is shown readably under the wheel, so hide the unreadable duplicate on the cards */
 @media (max-width:1023px){.sv__card .k,.sv__card .d{display:none}}
+/* phones/tablets: no 3D Selected Work section and no "Let's make it noticeable" strip */
+@media (max-width:1023px){.work3d{display:none}#edge{display:none}}

@@ -164,6 +164,7 @@ gsap.from('.proj', { y: 80, opacity: 0, duration: 0.9, ease: EASE_OUT, stagger: 
    SELECTED WORK - 3D wall → camera push → project wipes (pinned + scrubbed)
    ========================================================= */
 (() => {
+  if (matchMedia('(max-width: 1023px)').matches) return; // phones/tablets: section is hidden, no pinned animation
   const tiles = gsap.utils.toArray('.tile');
   const feats = gsap.utils.toArray('.feature');
   const fts = gsap.utils.toArray('.ft');
@@ -252,7 +253,8 @@ gsap.from('.proj', { y: 80, opacity: 0, duration: 0.9, ease: EASE_OUT, stagger: 
   t += 0.9;
   tl.to(ring, { rotationX: 380, duration: 1.2, ease: EASE_INOUT }, t)
     .to('#svStage', { y: () => -window.innerHeight * 1.35, duration: 1.2, ease: EASE_INOUT }, t + 0.3)
-    .to('.services3d .lbl, .sv__ctrl', { opacity: 0, duration: 0.4 }, t + 0.3)
+    .to('.services3d .lbl, .sv__ctrl', { opacity: 0, duration: 0.4 }, t + 0.3);
+  if (!matchMedia('(max-width: 1023px)').matches) tl // phones/tablets: no "Let's make it noticeable" strip
     .to('#edge', { y: () => -(window.innerHeight * 0.5 + document.getElementById('edge').offsetHeight * 0.5), duration: 1.2, ease: EASE_INOUT }, t + 0.5)
     .to('#edge', { x: () => -(document.getElementById('edge').scrollWidth - window.innerWidth * 0.55), duration: 3.2, ease: 'power1.inOut' }, t + 1.1);
 
