@@ -279,3 +279,12 @@ html.pt-in::after{content:"MANPREET KAUR";position:fixed;inset:0;z-index:10000;d
 @media (max-width:1023px){.sv__card .k,.sv__card .d{display:none}}
 /* phones/tablets: no 3D Selected Work section and no "Let's make it noticeable" strip */
 @media (max-width:1023px){.work3d{display:none}#edge{display:none}}
+/* floating WhatsApp button */
+.wa-float{position:fixed;right:24px;bottom:24px;z-index:45;display:flex;align-items:center;gap:10px;height:56px;padding:0 16px;border-radius:999px;background:#25D366;color:#fff;text-decoration:none;font:600 15px/1 Sora,sans-serif;box-shadow:0 10px 24px -6px rgba(0,0,0,.35);transition:transform .25s ease,box-shadow .25s ease}
+.wa-float svg{width:26px;height:26px;flex:none}
+.wa-float__t{max-width:0;overflow:hidden;white-space:nowrap;transition:max-width .35s ease}
+.wa-float:hover,.wa-float:focus-visible{transform:translateY(-2px);box-shadow:0 14px 30px -6px rgba(0,0,0,.4);color:#fff}
+.wa-float:hover .wa-float__t,.wa-float:focus-visible .wa-float__t{max-width:200px}
+.wa-float:focus-visible{outline:3px solid #141414;outline-offset:3px}
+@media (max-width:1023px){.wa-float{right:16px;bottom:16px;height:52px;padding:0 13px}.wa-float svg{width:26px;height:26px}.wa-float__t{display:none}}
+@media print{.wa-float{display:none}}
