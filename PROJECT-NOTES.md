@@ -96,7 +96,7 @@ The client prefers low corner radii, orange and cream, and no purple backgrounds
   - Product / SaaS
 - **Socials:**
   - Instagram @manpreetdesign
-  - YouTube @UIUXFlow19
+  - YouTube @manpreet.uiuxflow
 
 ## 5. Still to do (next sessions)
 
