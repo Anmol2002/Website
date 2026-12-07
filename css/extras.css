@@ -316,35 +316,3 @@ html.pt-in::after{content:"MANPREET KAUR";position:fixed;inset:0;z-index:10000;d
 .more-btn:hover .more-btn__i,.more-btn:focus-visible .more-btn__i{background:var(--or);transform:rotate(45deg)}
 .more-btn:focus-visible{outline:3px solid var(--or);outline-offset:4px}
 @media (max-width:1023px){.more-btn{height:8.8rem;font-size:2.6rem;padding:0 1rem 0 4rem;gap:2rem}.more-btn__i{width:6.8rem;height:6.8rem}.more-btn__i svg{width:3rem;height:3rem}}
-/* Testimonials: clean, Upwork-style review cards */
-.reviews{height:auto!important;padding-bottom:14rem!important}
-.rqs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3rem;margin-top:8rem;align-items:stretch}
-.rq{display:flex;flex-direction:column;background:#fff;border-radius:1.6rem;padding:3.6rem;color:var(--ink);box-shadow:0 2rem 4rem -2.4rem rgba(80,20,0,.45);margin:0}
-.rq__top{display:flex;align-items:center;gap:1rem}
-.rq__stars{display:flex;gap:.3rem}
-.rq__stars svg{width:2rem;height:2rem;fill:#F5A524}
-.rq__score{font-size:1.7rem;font-weight:600}
-.rq__proj{margin-top:1.6rem;font-size:1.6rem;font-weight:600;color:var(--ink)}
-.rq blockquote{margin:1.2rem 0 0;flex:1;font-size:1.9rem;line-height:3rem;color:#3A2E2A}
-.rq figcaption{display:flex;align-items:center;gap:1.4rem;margin-top:2.8rem;padding-top:2.4rem;border-top:1px solid rgba(20,20,20,.1)}
-.rq__av{flex:none;display:grid;place-items:center;width:4.6rem;height:4.6rem;border-radius:50%;background:#F1E4DF;color:var(--ink);font-weight:600;font-size:1.6rem}
-.rq__who b{display:block;font-size:1.6rem}
-.rq__who span{display:flex;align-items:center;gap:.6rem;margin-top:.4rem;font-size:1.4rem;color:var(--mute)}
-.rq__who svg{width:1.6rem;height:1.6rem;flex:none}
-.rq--cta{background:var(--ink);color:#fff;text-decoration:none;justify-content:center;gap:.6rem;transition:transform .3s}
-.rq--cta:hover{transform:translateY(-.4rem);color:#fff}
-.rq__badge{align-self:flex-start;padding:.6rem 1.4rem;border-radius:10rem;background:#14A800;color:#fff;font-size:1.4rem;font-weight:600}
-.rq__big{margin-top:2rem;font-family:"Anton";font-weight:400;font-size:9rem;line-height:1}
-.rq__lbl{font-size:1.8rem;color:#CDBFB9}
-.rq__link{margin-top:auto;padding-top:3rem;font-size:1.7rem;font-weight:600;color:var(--or)}
-@media (max-width:1023px){
-  .rqs{grid-template-columns:1fr;gap:2.4rem;margin-top:6rem}
-  .rq{padding:4.4rem 4rem}
-  .rq__stars svg{width:2.8rem;height:2.8rem}
-  .rq__score,.rq__proj{font-size:max(2.4rem,14px)}
-  .rq blockquote{font-size:max(2.8rem,15px);line-height:1.5}
-  .rq__av{width:6.4rem;height:6.4rem;font-size:2.2rem}
-  .rq__who b{font-size:max(2.6rem,14px)}.rq__who span{font-size:max(2.2rem,12.5px)}
-  .rq__who svg{width:2.4rem;height:2.4rem}
-  .rq__badge{font-size:max(2.2rem,12.5px)}.rq__big{font-size:14rem}.rq__lbl,.rq__link{font-size:max(2.6rem,14px)}
-}
