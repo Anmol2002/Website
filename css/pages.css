@@ -634,3 +634,6 @@ body.pg-thanks:not(.nav-solid) .nav__logo{color:#fff}
   .wh{padding-bottom:max(4rem,20px)}
 }
 
+/* About reviews: the "dark" card is light here, so its reviewer name must be dark */
+.rv.q--dark{color:var(--ink)}
+.rv.q--dark .rv-who b{color:var(--ink)}
