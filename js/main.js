@@ -319,8 +319,8 @@ gsap.matchMedia()
     return () => { ScrollTrigger.removeEventListener('refreshInit', size); dots.forEach((d, i) => d.classList.toggle('on', i === 0)); };
   });
 
-gsap.utils.toArray('.q').forEach((q, i) => {
-  gsap.from(q, { scale: 0.6, opacity: 0, duration: 0.8, ease: EASE_POP, delay: i * 0.12, scrollTrigger: { trigger: '.reviews', start: 'top 55%' } });
+gsap.utils.toArray('.rq').forEach((q, i) => {
+  gsap.from(q, { y: 40, opacity: 0, duration: 0.8, ease: EASE_OUT, delay: (i % 3) * 0.1, scrollTrigger: { trigger: q, start: 'top 90%' } });
 });
 gsap.from('.reviews .kicker, .reviews .h2, .badge', { y: 50, opacity: 0, duration: 0.8, ease: EASE_OUT, stagger: 0.1, scrollTrigger: { trigger: '.reviews', start: 'top 75%' } });
 
