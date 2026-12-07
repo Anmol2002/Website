@@ -273,3 +273,4 @@ html body .au .au__btn{font-size:max(1.9rem,15px)}
   .au__get{flex-wrap:wrap;gap:5px}
   html body .au .au__get span{font-size:11px;padding:5px 8px}
 }
+@media (max-width:1023px){.au__h span{background:none;padding-bottom:0}}
