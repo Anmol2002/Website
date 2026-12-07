@@ -299,3 +299,6 @@ html.pt-in::after{content:"MANPREET KAUR";position:fixed;inset:0;z-index:10000;d
   .steps::before{background:rgba(255,90,31,.22);border-radius:.3rem}
   .steps__line{background:var(--or);transform-origin:top;border-radius:.3rem}
 }
+/* "View all projects" under the home project grid */
+.projects__more{display:flex;justify-content:center;margin-top:6rem}
+@media (max-width:1023px){.projects__more{margin-top:5rem}.projects__more .pill-outline{min-height:48px}}
