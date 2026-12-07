@@ -238,7 +238,7 @@ gsap.from('.proj', { y: 80, opacity: 0, duration: 0.9, ease: EASE_OUT, stagger: 
 (() => {
   const tl = gsap.timeline({
     defaults: { ease: 'none' },
-    scrollTrigger: { trigger: '.services3d', start: 'top top', end: '+=480%', pin: true, scrub: 1, anticipatePin: 1, invalidateOnRefresh: true, onUpdate: () => svSync() },
+    scrollTrigger: { trigger: '.services3d', start: 'top top', end: () => matchMedia('(max-width: 1023px)').matches ? '+=360%' : '+=480%', pin: true, scrub: 1, anticipatePin: 1, invalidateOnRefresh: true, onUpdate: () => svSync() },
   });
   gsap.set(ring, { rotationX: 0 }); // card 01 faces the viewer first // card 01 faces the viewer first
   tl.to(ring, { rotationX: 0, duration: 0.95, ease: EASE_INOUT }, 0.4)
@@ -251,12 +251,15 @@ gsap.from('.proj', { y: 80, opacity: 0, duration: 0.9, ease: EASE_OUT, stagger: 
     t += 0.95;
   }
   t += 0.9;
+  if (matchMedia('(max-width: 1023px)').matches) {
+    tl.to({}, { duration: 0.1 }, t); // phones/tablets: stay on card 06, then the section scrolls away (no empty black exit)
+  } else {
   tl.to(ring, { rotationX: 380, duration: 1.2, ease: EASE_INOUT }, t)
     .to('#svStage', { y: () => -window.innerHeight * 1.35, duration: 1.2, ease: EASE_INOUT }, t + 0.3)
-    .to('.services3d .lbl, .sv__ctrl', { opacity: 0, duration: 0.4 }, t + 0.3);
-  if (!matchMedia('(max-width: 1023px)').matches) tl // phones/tablets: no "Let's make it noticeable" strip
+    .to('.services3d .lbl, .sv__ctrl', { opacity: 0, duration: 0.4 }, t + 0.3)
     .to('#edge', { y: () => -(window.innerHeight * 0.5 + document.getElementById('edge').offsetHeight * 0.5), duration: 1.2, ease: EASE_INOUT }, t + 0.5)
     .to('#edge', { x: () => -(document.getElementById('edge').scrollWidth - window.innerWidth * 0.55), duration: 3.2, ease: 'power1.inOut' }, t + 1.1);
+  }
 
   /* ---------- manual controls: ‹ 01 / 06 › ----------
      The wheel is driven by scroll, so the arrows scroll the page to the exact
