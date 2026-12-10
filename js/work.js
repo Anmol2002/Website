@@ -197,51 +197,6 @@
       if (ph.length && !small) ph.forEach((p, i) => gsap.to(p, { y: (i - 1) * -50, ease: 'none', scrollTrigger: { trigger: sec, start: 'top bottom', end: 'bottom top', scrub: true } }));
     });
 
-    /* ===== v2: engaging image motion ===== */
-    if (!RM && ix.classList.contains('ix--v2')) {
-      /* every-screen track: cover-flow (centre phone big, edges tilt away) */
-      ix.querySelectorAll('.ix-hs__track').forEach((tr) => {
-        const items = [...tr.children]; const cx = () => innerWidth / 2;
-        const flow = () => items.forEach((el) => { const r = el.getBoundingClientRect(); const d = (r.left + r.width / 2 - cx()) / innerWidth;
-          const a = Math.max(-1, Math.min(1, d * 1.6)); gsap.set(el, { rotateY: -a * 28, scale: 1 - Math.abs(a) * .16, z: -Math.abs(a) * 120, transformPerspective: 1200 }); });
-        ScrollTrigger.create({ trigger: tr.closest('.ix-hs'), start: 'top bottom', end: 'bottom top', onUpdate: flow, onRefresh: flow });
-      });
-      /* phone galleries: 3D fly-in, then depth parallax */
-      ix.querySelectorAll('.ix-gal__row').forEach((row) => {
-        const ph = [...row.children], c = (ph.length - 1) / 2;
-        gsap.from(ph, { y: small ? 60 : 220, x: small ? 80 : 0, rotateX: small ? 0 : 35, rotateY: (i) => small ? 0 : (i - c) * -14, rotateZ: (i) => small ? 0 : (i - c) * 3,
-          scale: .82, opacity: 0, duration: 1.4, ease: 'expo.out', stagger: { each: .09, from: 'center' },
-          scrollTrigger: { trigger: row, start: 'top 82%', once: true } });
-        if (!small) ph.forEach((el, i) => {
-          gsap.to(el, { yPercent: (i % 2 ? 1 : -1) * (8 + Math.abs(i - c) * 3), ease: 'none', scrollTrigger: { trigger: row, start: 'top bottom', end: 'bottom top', scrub: 1 } });
-          const im = el.querySelector('img'); if (!im) return;
-          const rx = gsap.quickTo(el, 'rotationX', { duration: .5, ease: 'power3' }), ry = gsap.quickTo(el, 'rotationY', { duration: .5, ease: 'power3' });
-          el.addEventListener('pointermove', (e) => { const r = el.getBoundingClientRect(); ry(((e.clientX - r.left) / r.width - .5) * 18); rx(-((e.clientY - r.top) / r.height - .5) * 14); });
-          el.addEventListener('pointerleave', () => { rx(0); ry(0); });
-        });
-      });
-      /* stacked desktop screens: each new screen slides over, the one below sinks back */
-      ix.querySelectorAll('.ix-stk').forEach((stk) => {
-        const cs = [...stk.children];
-        cs.forEach((el, i) => {
-          gsap.from(el, { y: 160, rotateX: 18, opacity: 0, transformPerspective: 1600, duration: 1.2, ease: 'expo.out', scrollTrigger: { trigger: el, start: 'top 95%', once: true } });
-          const nx = cs[i + 1]; if (!nx) return;
-          gsap.to(el, { scale: .9, '--dim': .45, ease: 'none', scrollTrigger: { trigger: nx, start: 'top bottom', end: 'top 20%', scrub: true } });
-        });
-      });
-      /* single screens: window opens, image settles */
-      ix.querySelectorAll('.ix-rev').forEach((el) => {
-        gsap.fromTo(el, { clipPath: 'inset(14% 18% 14% 18% round 28px)' }, { clipPath: 'inset(0% 0% 0% 0% round 0px)', ease: 'none', scrollTrigger: { trigger: el, start: 'top 95%', end: 'top 35%', scrub: true } });
-        gsap.fromTo(el.querySelector('img'), { scale: 1.25 }, { scale: 1, ease: 'none', scrollTrigger: { trigger: el, start: 'top 95%', end: 'top 30%', scrub: true } });
-      });
-      /* full-length screens and frame grids: staggered rise with a twist */
-      ix.querySelectorAll('.ix-tall__g, .ix-frames').forEach((g) => {
-        gsap.from(g.children, { y: 140, rotate: (i) => (i % 2 ? 4 : -4), scale: .9, opacity: 0, duration: 1.3, ease: 'expo.out', stagger: .1, scrollTrigger: { trigger: g, start: 'top 85%', once: true } });
-      });
-      /* chapter labels slide in */
-      ix.querySelectorAll('.ix-gal > .ix-k, .ix-tall > .ix-k, .ix-shots > .ix-k').forEach((k) => gsap.from(k, { x: -40, opacity: 0, duration: 1, ease: 'expo.out', scrollTrigger: { trigger: k, start: 'top 88%', once: true } }));
-    }
-
     /* cards, swatches, next */
     if (!RM) {
       ix.querySelectorAll('.ix-dec, .ix-sys, .ix-out, .ix-next').forEach((sec) => {
