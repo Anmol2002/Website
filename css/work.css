@@ -578,3 +578,24 @@ html body .wr-meta--one div:first-child{padding-left:0!important;border-left:0!i
 .ix-gal .ix-shots__m{margin-top:clamp(18px,3vw,32px)}
 .ix-seq--v2 .ix-seq__c b,.ix-br--v2 .ix-br__c b{margin:0}
 @media (max-width:700px){.ix-frames{grid-template-columns:1fr}}
+/* ===== v2 motion: stacked screens, reveal, 3D phones ===== */
+.ix-gal{perspective:1400px}
+.ix-gal .ix-gal__row+.ix-stk,.ix-gal .ix-gal__row+.ix-rev{margin-top:clamp(28px,5vh,56px)}
+.ix-stk{display:flex;flex-direction:column;align-items:center;gap:clamp(40px,10vh,110px);padding-bottom:8vh}
+.ix-scr{position:sticky;top:calc(11vh + var(--i) * 14px);margin:0;width:min(100%,1120px,calc(74vh * var(--ar)));border-radius:clamp(10px,1.1vw,16px);overflow:hidden;background:#fff;box-shadow:0 40px 90px -30px rgba(0,0,0,.75),0 0 0 1px rgba(255,255,255,.08);transform-origin:50% 0;will-change:transform}
+.ix-scr__bar{display:flex;gap:6px;align-items:center;height:26px;padding:0 12px;background:#f1f1f1;border-bottom:1px solid #e4e4e4}
+.ix-scr__bar i{width:9px;height:9px;border-radius:50%;background:#d6d6d6}
+.ix-scr__bar i:first-child{background:#ff5f57}.ix-scr__bar i:nth-child(2){background:#febc2e}.ix-scr__bar i:nth-child(3){background:#28c840}
+.ix-scr img{display:block;width:100%;height:auto}
+.ix-scr::after{content:"";position:absolute;inset:0;background:#000;opacity:var(--dim,0);pointer-events:none}
+.ix-rev{margin:0 auto;width:min(100%,1180px,calc(80vh * var(--ar)));border-radius:clamp(12px,1.4vw,20px);overflow:hidden;background:#fff;box-shadow:0 40px 90px -30px rgba(0,0,0,.7)}
+.ix-rev img{display:block;width:100%;height:auto;transform-origin:50% 50%}
+.ix-gal__row .wphone{transform-style:preserve-3d;will-change:transform}
+.ix-frames--g{margin-top:clamp(20px,3vw,32px);grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:1023px){
+  .ix-scr{top:calc(64px + var(--i) * 10px);width:100%}
+  .ix-scr__bar{height:18px;padding:0 8px;gap:4px}.ix-scr__bar i{width:6px;height:6px}
+  .ix-stk{gap:48px;padding-bottom:40px}
+  .ix-rev{width:100%}
+  .ix-frames--g{grid-template-columns:1fr 1fr}
+}
