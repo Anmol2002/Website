@@ -515,3 +515,45 @@ html body .ix-next__a img{position:static;grid-column:2;grid-row:1 / span 3;alig
 .ix .ix-crumbs a:hover{color:#fff;opacity:1}
 /* interactive mode: brief/statement paragraphs run the full content width */
 .ix-say,.ix-say--sm{max-width:none}
+/* ===== v2 case study: facts, image-only chapters, process ===== */
+.ix-facts{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(10px,1.4vw,18px);margin-top:clamp(36px,6vh,64px)}
+.ix-fact{border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:clamp(18px,1.8vw,26px);background:rgba(255,255,255,.04)}
+.ix-fact__k{display:block;font:600 11px/1 Sora,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:color-mix(in srgb,var(--pc) 60%,#fff);margin-bottom:14px}
+.ix-fact p{margin:0;font-size:clamp(14px,1.05vw,16px);line-height:1.5;color:rgba(255,255,255,.82)}
+.ix-fact--big p{font-family:Anton,sans-serif;font-size:clamp(38px,4.4vw,68px);line-height:1;color:#fff}
+.ix-gal,.ix-tall,.ix-shots{min-height:0;justify-content:flex-start}
+.ix-gal .ix-k,.ix-tall .ix-k,.ix-shots .ix-k{display:block;margin-bottom:clamp(22px,4vh,40px)}
+.ix-gal__row{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:clamp(12px,1.6vw,24px);align-items:start}
+.ix-gal__row .wphone{max-width:300px;width:100%;justify-self:center}
+.ix-tall__g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,30px)}
+.ix-tall__f{margin:0;aspect-ratio:402/874;border-radius:clamp(16px,2.2vw,30px);overflow:hidden;background:#fff;box-shadow:0 26px 60px -26px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.08);max-width:340px;width:100%;justify-self:center}
+.ix-tall__s{height:100%}
+.ix-tall__s img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 0;animation:ixTall var(--d,16s) ease-in-out var(--dl,0s) infinite alternate}
+@keyframes ixTall{0%,10%{object-position:50% 0}90%,100%{object-position:50% 100%}}
+.ix-shots__f{margin:0 0 clamp(14px,2vw,24px);border-radius:clamp(12px,1.4vw,20px);overflow:hidden;background:#fff}
+.ix-shots__f img{display:block;width:100%;height:auto}
+@media (max-width:1023px){
+  .ix-facts{grid-template-columns:1fr 1fr}
+  .ix-gal,.ix-tall,.ix-shots{padding-top:56px;padding-bottom:20px}
+  .ix-gal__row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 calc(-1*var(--gx));padding:0 var(--gx) 10px}
+  .ix-gal__row::-webkit-scrollbar{display:none}
+  .ix-gal__row .wphone{flex:0 0 58vw;scroll-snap-align:center}
+  .ix-tall__g{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 calc(-1*var(--gx));padding:0 var(--gx) 10px}
+  .ix-tall__g::-webkit-scrollbar{display:none}
+  .ix-tall__f{flex:0 0 62vw;scroll-snap-align:center}
+}
+@media (max-width:600px){.ix-facts{grid-template-columns:1fr}.ix-fact--big p{font-size:44px}}
+@media (prefers-reduced-motion:reduce){.ix-tall__s img{animation:none}}
+.wr-glance{margin-top:30px;border-radius:20px;background:#fff;box-shadow:0 0 0 1px rgba(20,20,20,.06);padding:clamp(20px,2.4vw,32px)}
+.wr-glance__h{margin:0 0 16px;font:600 12px/1 Sora,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--pcd,var(--pc))}
+.wr-glance dl{margin:0;display:grid;grid-template-columns:repeat(2,1fr);gap:18px 28px}
+.wr-glance dt{font:600 14px/1.3 Sora,sans-serif;margin-bottom:6px}
+.wr-glance dd{margin:0;font:400 14.5px/1.6 Sora,sans-serif;color:var(--mute)}
+.wr-proc{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:0}
+.wr-proc li{display:grid;grid-template-columns:56px 1fr;gap:18px;padding:22px 0;border-top:1px solid rgba(20,20,20,.1)}
+.wr-proc li:last-child{border-bottom:1px solid rgba(20,20,20,.1)}
+.wr-proc__n{font:400 30px/1 Anton,sans-serif;color:var(--pcd,var(--pc))}
+.wr-proc h3{margin:0 0 8px;font:600 18px/1.35 Sora,sans-serif}
+.wr-proc p{margin:0;font:400 15.5px/1.7 Sora,sans-serif;color:var(--mute)}
+.wr-proc__sum{margin:34px 0 0;font:600 16px/1.35 Sora,sans-serif}
+@media (max-width:700px){.wr-glance dl{grid-template-columns:1fr}.wr-proc li{grid-template-columns:40px 1fr;gap:12px}.wr-proc__n{font-size:24px}}
