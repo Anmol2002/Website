@@ -571,3 +571,10 @@ html body .wr-meta--one div:first-child{padding-left:0!important;border-left:0!i
   html body .wr-meta--one div:last-child:nth-child(odd){grid-column:1/-1!important}
   .wr-meta--one dd{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 }
+.ix-frames{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,1.6vw,22px)}
+.ix-frames figure{margin:0;border-radius:clamp(10px,1.2vw,16px);overflow:hidden;background:rgba(255,255,255,.04)}
+.ix-frames img{display:block;width:100%;height:auto}
+.ix-shots__m{display:grid;gap:clamp(14px,2vw,24px)}
+.ix-gal .ix-shots__m{margin-top:clamp(18px,3vw,32px)}
+.ix-seq--v2 .ix-seq__c b,.ix-br--v2 .ix-br__c b{margin:0}
+@media (max-width:700px){.ix-frames{grid-template-columns:1fr}}
