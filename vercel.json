@@ -826,6 +826,16 @@
       "permanent": true
     },
     {
+      "source": "/work/luxmed",
+      "destination": "/work/luxmed-healthcare-specialist-network",
+      "permanent": true
+    },
+    {
+      "source": "/work/luxmed.html",
+      "destination": "/work/luxmed-healthcare-specialist-network",
+      "permanent": true
+    },
+    {
       "source": "/work/moneo",
       "destination": "/work/moneo-ai-finance-app",
       "permanent": true
