@@ -590,7 +590,7 @@ html body .wr-meta--one div:first-child{padding-left:0!important;border-left:0!i
 .ix-st__l li{display:flex;align-items:baseline;gap:16px;font:600 clamp(14px,1.1vw,17px)/1.35 Sora,sans-serif;color:rgba(255,255,255,.86)}
 .ix-st__l em{font:400 20px/1 Anton,sans-serif;font-style:normal;color:#F97316;min-width:30px}
 .ix-st__stage{position:relative;height:min(78vh,800px);aspect-ratio:950/840;max-width:100%;justify-self:center}
-.ix-st__arcs{position:absolute;inset:0;width:100%;height:100%;overflow:visible;fill:none;stroke:#F97316;stroke-width:1.6;stroke-dasharray:6 7;opacity:.8;pointer-events:none}
+.ix-st__arcs{position:absolute;inset:0;width:100%;height:100%;overflow:visible;fill:none;stroke:var(--arc,#F97316);stroke-width:1.6;opacity:.9;pointer-events:none}
 .ix-st__p{position:absolute;margin:0}
 .ix-st__p--one{transform:rotate(-4deg)}
 .ix-st__glow{position:absolute;left:20%;top:25%;width:60%;height:65%;border-radius:50%;background:radial-gradient(closest-side,rgba(249,115,22,.3),transparent);filter:blur(20px);pointer-events:none}
