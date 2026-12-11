@@ -163,46 +163,6 @@
       gsap.from(tr.children, { y: 80, opacity: 0, duration: 1.1, ease: 'expo.out', stagger: .05, scrollTrigger: { trigger: sec, start: 'top 70%', once: true } });
     });
 
-    /* laptop flow showcase (desktop projects) */
-    ix.querySelectorAll('.ix-dev').forEach((sec) => {
-      const pin = sec.querySelector('.ix-dev__pin'), stage = sec.querySelector('.ix-dev__stage'), dev = sec.querySelector('.ix-dev__device'), scr = sec.querySelector('.ix-dev__screen');
-      const sl = [...sec.querySelectorAll('.ix-dev__s')], cs = [...sec.querySelectorAll('.ix-dev__c')], ds = [...sec.querySelectorAll('.ix-dev__dots i')];
-      const n = sl.length; if (RM || !n) return;
-      let G = null, cur = -1;
-      const geo = () => {
-        const sw = stage.clientWidth, sh = stage.clientHeight;
-        const cw = Math.min(small ? sw * .86 : 880, sw * (small ? .86 : .56), (sh * .8) * 1.6), chh = cw / 1.6;
-        const bz = small ? 6 : 12, bb = small ? 9 : 16, base = small ? 10 : 16;
-        const x = (sw - cw) / 2, y = Math.max(0, (sh - chh - bz - bb - base) / 2) + bz;
-        dev.style.width = cw + 'px'; dev.style.left = x + 'px'; dev.style.top = (y - bz) + 'px';
-        G = { x, y, w: cw, h: chh, sw };
-        sl.forEach((el) => { el.style.left = x + 'px'; el.style.top = y + 'px'; el.style.width = cw + 'px'; el.style.height = chh + 'px'; });
-      };
-      const lerp = (a, b, t) => a + (b - a) * t;
-      const place = (p) => {
-        if (!G) geo();
-        const side = small ? G.w * .72 : Math.min(G.sw * .37, G.w * .98), sc = small ? .36 : .4;
-        sl.forEach((el, i) => {
-          const d = i - p, a = Math.abs(d), sg = Math.sign(d) || 1;
-          let x, y, s, r, o, dim;
-          if (a <= 1) { x = lerp(0, side, a) * sg; y = lerp(0, G.h * .1, a); s = lerp(1, sc, a); r = lerp(0, -20, a) * sg; o = 1; dim = lerp(0, .35, a); }
-          else if (a <= 2) { const t = a - 1; x = (side + G.w * .3 * t) * sg; y = G.h * .1; s = lerp(sc, sc * .8, t); r = -20 * sg; o = 1 - t; dim = .35; }
-          else { x = (side + G.w * .3) * sg; y = G.h * .1; s = sc * .8; r = -20 * sg; o = 0; dim = .35; }
-          gsap.set(el, { x, y, scale: s, rotationY: r, opacity: o, zIndex: 10 - Math.round(a * 3), transformPerspective: 1400 });
-          el.style.setProperty('--dim', dim); el.classList.toggle('side', a > .15);
-        });
-        const k = Math.max(0, Math.min(n - 1, Math.round(p)));
-        if (k !== cur) { cur = k; cs.forEach((c, j) => c.classList.toggle('on', j === k)); ds.forEach((d, j) => d.classList.toggle('on', j <= k));
-          [k + 1, k + 2].forEach((m) => { const im = sl[m] && sl[m].querySelector('img'); if (im) im.loading = 'eager'; }); }
-      };
-      ScrollTrigger.create({ trigger: sec, pin, start: 'top top', end: () => '+=' + innerHeight * .75 * (n - 1), scrub: .6, invalidateOnRefresh: true,
-        snap: { snapTo: 1 / (n - 1), duration: { min: .2, max: .5 }, ease: 'power2.inOut', delay: .05 },
-        onRefresh: (s) => { G = null; place(s.progress * (n - 1)); }, onUpdate: (s) => place(s.progress * (n - 1)) });
-      geo(); place(0);
-      gsap.from(stage, { y: 100, opacity: 0, duration: 1.3, ease: 'expo.out', scrollTrigger: { trigger: sec, start: 'top 75%', once: true } });
-      addEventListener('resize', () => { G = null; });
-    });
-
     /* frame sequence (motion work) */
     ix.querySelectorAll('.ix-seq').forEach((sec) => {
       const pin = sec.querySelector('.ix-seq__pin'), fs = [...sec.querySelectorAll('.ix-seq__f')], cs = [...sec.querySelectorAll('.ix-seq__c')];
