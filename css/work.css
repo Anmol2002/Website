@@ -415,7 +415,7 @@ body.wk-choosing{overflow:hidden}
 .wr-main>.wr-sec:last-child{padding-bottom:0}
 
 /* interactive: chapters size to their content (no empty half-screens between them) */
-.ix-ch:not(.ix-hero):not(.ix-hs):not(.ix-seq):not(.ix-br){min-height:0;padding-top:clamp(60px,9vh,110px);padding-bottom:clamp(60px,9vh,110px)}
+.ix-ch:not(.ix-hero):not(.ix-hs):not(.ix-seq):not(.ix-br):not(.ix-dev){min-height:0;padding-top:clamp(60px,9vh,110px);padding-bottom:clamp(60px,9vh,110px)}
 .ix-sp{min-height:min(88vh,820px)}
 .ix-brief{padding-top:clamp(90px,14vh,150px)}
 .ix-next{padding-bottom:clamp(90px,12vh,140px)}
@@ -581,3 +581,39 @@ html body .wr-meta--one div:first-child{padding-left:0!important;border-left:0!i
 .ix-gal .ix-gal__row+.ix-shots__m{margin-top:clamp(18px,3vw,32px)}
 .ix-frames--g{margin-top:clamp(20px,3vw,32px);grid-template-columns:repeat(3,minmax(0,1fr))}
 @media (max-width:1023px){.ix-frames--g{grid-template-columns:1fr 1fr}}
+/* ===== laptop flow showcase (desktop projects) ===== */
+.ix-ch.ix-dev{padding:0;max-width:none;display:block;min-height:0}
+.ix-dev__pin{height:100vh;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;overflow:hidden;padding:84px var(--gx,24px) 30px;position:relative}
+.ix-dev__head{text-align:center;margin-bottom:clamp(8px,2vh,20px)}
+.ix-dev__head .ix-k{display:inline-block}
+.ix-dev__stage{position:relative;flex:1;min-height:0;perspective:1400px}
+.ix-dev__glow{position:absolute;left:50%;top:56%;width:min(1100px,90vw);height:60%;transform:translate(-50%,-50%);background:radial-gradient(closest-side,color-mix(in srgb,var(--pc) 55%,transparent),transparent 75%);filter:blur(30px);opacity:.75;pointer-events:none}
+.ix-dev__ring{position:absolute;left:50%;bottom:6%;width:min(1200px,96vw);height:34%;transform:translateX(-50%);border-radius:50%;border-top:1.5px dashed color-mix(in srgb,#FF5A1F 70%,transparent);opacity:.55;pointer-events:none}
+.ix-dev__device{position:absolute;left:0;top:0;pointer-events:none;z-index:1}
+.ix-dev__screen{display:block;width:100%;aspect-ratio:16/10;border-radius:16px 16px 0 0;background:#0c0c0c;border:12px solid #141414;border-bottom-width:16px;box-shadow:0 0 0 1px rgba(255,255,255,.14),0 40px 90px -20px rgba(0,0,0,.7);box-sizing:content-box;margin:0 -12px}
+.ix-dev__base{display:block;position:relative;width:calc(100% + 24px + 18%);margin:0 calc(-9% - 12px);height:clamp(10px,1.4vw,18px);border-radius:0 0 22px 22px;background:linear-gradient(#cfd0d4,#8d8f95 55%,#5d5f64);box-shadow:0 18px 30px -10px rgba(0,0,0,.7)}
+.ix-dev__base::before{content:"";position:absolute;left:50%;top:0;width:16%;height:40%;transform:translateX(-50%);border-radius:0 0 8px 8px;background:#9a9ca1}
+.ix-dev__s{position:absolute;left:0;top:0;margin:0;overflow:hidden;background:#fff;border-radius:3px;will-change:transform,opacity;transform-origin:50% 50%;z-index:2}
+.ix-dev__s img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 0}
+.ix-dev__s::after{content:"";position:absolute;inset:0;background:#000;opacity:var(--dim,0);pointer-events:none}
+.ix-dev__s.side{border-radius:10px;box-shadow:0 30px 60px -20px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.12)}
+.ix-dev__foot{display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:clamp(10px,2vh,22px)}
+.ix-dev__caps{position:relative;height:1.6em;width:100%;text-align:center;font:500 clamp(14px,1.1vw,17px)/1.6 Sora,sans-serif}
+.ix-dev__c{position:absolute;inset:0;opacity:0;transform:translateY(8px);transition:opacity .35s,transform .35s;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ix-dev__c.on{opacity:1;transform:none}
+.ix-dev__c em{font-style:normal;color:#FF5A1F;margin-right:10px;font-weight:600}
+.ix-dev__dots{display:flex;gap:8px}
+.ix-dev__dots i{width:30px;height:3px;border-radius:2px;background:rgba(255,255,255,.2);transition:background .3s}
+.ix-dev__dots i.on{background:#FF5A1F}
+@media (max-width:1023px){
+  .ix-dev__pin{padding:96px 16px 104px}
+  .ix-dev__screen{border-width:6px;border-bottom-width:9px;border-radius:9px 9px 0 0;margin:0 -6px}
+  .ix-dev__base{width:calc(100% + 12px + 14%);margin:0 calc(-7% - 6px);border-radius:0 0 12px 12px}
+  .ix-dev__dots i{width:18px}
+}
+@media (prefers-reduced-motion:reduce){
+  .ix-dev__pin{height:auto}
+  .ix-dev__stage{display:grid;gap:16px}
+  .ix-dev__device,.ix-dev__glow,.ix-dev__ring{display:none}
+  .ix-dev__s{position:relative;width:100%;aspect-ratio:16/10}
+}
