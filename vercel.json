@@ -836,6 +836,16 @@
       "permanent": true
     },
     {
+      "source": "/work/healix",
+      "destination": "/work/healix-doctor-consultation-app",
+      "permanent": true
+    },
+    {
+      "source": "/work/healix.html",
+      "destination": "/work/healix-doctor-consultation-app",
+      "permanent": true
+    },
+    {
       "source": "/work/moneo",
       "destination": "/work/moneo-ai-finance-app",
       "permanent": true
