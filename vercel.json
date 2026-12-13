@@ -856,6 +856,16 @@
       "permanent": true
     },
     {
+      "source": "/work/tendly",
+      "destination": "/work/tendly-telehealth-website",
+      "permanent": true
+    },
+    {
+      "source": "/work/tendly.html",
+      "destination": "/work/tendly-telehealth-website",
+      "permanent": true
+    },
+    {
       "source": "/work/moneo",
       "destination": "/work/moneo-ai-finance-app",
       "permanent": true
