@@ -846,6 +846,16 @@
       "permanent": true
     },
     {
+      "source": "/work/tadka",
+      "destination": "/work/tadka-food-ordering-app",
+      "permanent": true
+    },
+    {
+      "source": "/work/tadka.html",
+      "destination": "/work/tadka-food-ordering-app",
+      "permanent": true
+    },
+    {
       "source": "/work/moneo",
       "destination": "/work/moneo-ai-finance-app",
       "permanent": true
