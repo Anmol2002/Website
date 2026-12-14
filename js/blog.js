@@ -62,10 +62,9 @@
   }
 
   /* ---------- article: copy link ---------- */
-  const copy = document.querySelector('.bshare__copy');
-  if (copy) copy.addEventListener('click', async () => {
+  document.querySelectorAll('.bshare__copy').forEach((copy) => copy.addEventListener('click', async () => {
     try { await navigator.clipboard.writeText(location.href); } catch (_) { /* clipboard blocked */ }
     copy.classList.add('ok'); copy.setAttribute('aria-label', 'Link copied');
     setTimeout(() => { copy.classList.remove('ok'); copy.setAttribute('aria-label', 'Copy link'); }, 1800);
-  });
+  }));
 })();

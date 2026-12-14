@@ -195,3 +195,26 @@ html body .bcta b{color:#fff}
 .btable td:last-child,.btable th:last-child{text-align:right;white-space:nowrap}
 .btable tr:last-child td{border-bottom:0}
 .btable tbody tr:nth-child(3) td{font-weight:600;color:#C23E0C}
+
+/* Right column: About card + share (desktop 1280px and up) */
+.bp__aside{display:none}
+@media (min-width:1280px){
+  .bp__grid{grid-template-columns:30rem minmax(0,80rem) 34rem;gap:7rem;justify-content:space-between}
+  .bp__aside{display:grid;gap:4rem;position:sticky;top:12rem}
+  .bp__side .bshare{display:none}
+}
+.babout{position:relative;background:#fff;border-radius:1.4rem;overflow:hidden;padding:0 2.8rem 3rem}
+.babout__img{margin:0 -2.8rem;aspect-ratio:760/460;overflow:hidden}
+.babout__img img{display:block;width:100%;height:100%;object-fit:cover}
+.babout__av{position:relative;margin-top:-2.8rem;width:5.6rem;height:5.6rem;border-radius:50%;background:var(--or);color:#fff;border:.4rem solid #fff;display:grid;place-items:center;font:400 2rem/1 "Anton",sans-serif;letter-spacing:.04em}
+.babout__t{margin:1.8rem 0 0;font-family:"Familjen Grotesk",sans-serif;font-weight:600;font-size:2.4rem;line-height:1.25;color:var(--ink)}
+.babout__p{margin:1.2rem 0 0;font-size:1.6rem;line-height:1.6;color:#3A2E2A}
+.babout__more{display:inline-block;margin-top:2rem;font-size:1.6rem;font-weight:500;color:var(--ink);padding-bottom:.4rem;border-bottom:1px solid rgba(20,20,20,.3);transition:color .25s,border-color .25s}
+.babout__more:hover{color:var(--or);border-color:var(--or)}
+.bshare2{text-align:center}
+.bshare2 p{margin:0 0 1.6rem;font-family:"Familjen Grotesk",sans-serif;font-weight:600;font-size:2rem;color:var(--ink)}
+.bshare2 div{display:flex;justify-content:center;gap:1.2rem}
+.bshare2 a,.bshare2 button{all:unset;cursor:pointer;width:5.2rem;height:5.2rem;border-radius:50%;background:#fff;display:grid;place-items:center;color:var(--ink);transition:background .3s,color .3s}
+.bshare2 a:hover,.bshare2 button:hover{background:var(--ink);color:#fff}
+.bshare2 svg{width:2rem;height:2rem}
+.bshare2 .ok{background:var(--or);color:#fff}
