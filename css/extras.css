@@ -335,3 +335,45 @@ html.pt-in::after{content:"MANPREET KAUR";position:fixed;inset:0;z-index:10000;d
 .nav__talk:hover .nav__dot{transform:scale(1.12)}
 .nav__talk:hover .nav__dot::after{transform:rotate(45deg)}
 @media (prefers-reduced-motion:reduce){.nav__dot,.nav__dot::after{transition:none}}
+
+/* Stats row with a "book a call" card on the right (home + about) */
+.stats.stats--cta{display:grid;grid-template-columns:1fr 44rem;gap:2.4rem;align-items:stretch}
+.stats__box{display:grid;grid-template-columns:repeat(5,1fr);background:var(--card);border-radius:1.6rem;padding:3.6rem 0}
+.stats--cta .stat{height:auto;min-height:0;background:none;border-radius:0;padding:0 2.8rem;gap:5rem;border-left:1px solid rgba(20,20,20,.12)}
+.stats--cta .stat:first-child{border-left:0}
+.stats--cta .stat b{font-size:min(4.6rem,2.6vw)}
+.stats--cta .stat span{font-size:1.8rem;color:var(--ink,#141414);font-weight:500;line-height:1.35}
+.stats--cta .stat--hot{background:none;color:inherit}
+.stats--cta .stat--hot b{color:var(--or)}
+.stats--cta .stat--hot span{color:var(--ink,#141414)}
+.stats__cta{display:flex;flex-direction:column;justify-content:space-between;gap:2.4rem;background:#fff;border:1px solid rgba(20,20,20,.1);border-radius:1.6rem;padding:3.6rem 3.6rem}
+.stats__av{display:flex}
+.stats__av span{width:5.6rem;height:5.6rem;border-radius:50%;display:grid;place-items:center;border:3px solid #fff;font:400 2rem/1 "Anton",sans-serif;letter-spacing:.04em}
+.stats__av span:first-child{background:var(--or);color:#fff}
+.stats__av span+span{margin-left:-1.4rem;background:#F3E3DC;color:#141414}
+.stats__av svg{width:2.4rem;height:2.4rem}
+.stats__cta p{margin:0;font-size:2rem;line-height:1.35;font-weight:600;color:#141414}
+.stats__btn{align-self:flex-start;display:inline-flex;align-items:center;padding:1.5rem 2.8rem;border-radius:5rem;background:#141414;color:#fff;font-size:1.4rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;transition:background .25s}
+.stats__btn:hover{background:var(--or)}
+@media (max-width:1023px){
+  .stats.stats--cta{grid-template-columns:1fr}
+  .stats__box{grid-template-columns:1fr 1fr;padding:0}
+  .stats--cta .stat{padding:2.8rem;border-left:0;border-top:1px solid rgba(20,20,20,.12);gap:1.6rem}
+  .stats--cta .stat:nth-child(-n+2){border-top:0}
+  .stats--cta .stat:nth-child(even){border-left:1px solid rgba(20,20,20,.12)}
+  .stats--cta .stat:last-child{grid-column:1/-1;border-left:0}
+  .stats--cta .stat b{font-size:clamp(28px,8vw,40px)}
+  .stats--cta .stat span{font-size:14px}
+  .stats__cta{padding:28px}
+  .stats__cta p{font-size:18px}
+  .stats__btn{font-size:13px;padding:14px 24px}
+  .stats__av span{width:48px;height:48px;font-size:17px}
+  .stats__av svg{width:20px;height:20px}
+}
+@media (min-width:1024px) and (max-width:1279px){
+  .stats.stats--cta{grid-template-columns:1fr}
+  .stats__cta{flex-direction:row;align-items:center;justify-content:flex-start;gap:3.2rem}
+  .stats__cta p{flex:1;font-size:2.6rem}
+  .stats__btn{align-self:center;font-size:1.8rem}
+  .stats--cta .stat span{font-size:2.2rem}
+}
