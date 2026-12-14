@@ -339,7 +339,7 @@ html.pt-in::after{content:"MANPREET KAUR";position:fixed;inset:0;z-index:10000;d
 /* Stats row with a "book a call" card on the right (home + about) */
 .stats.stats--cta{display:grid;grid-template-columns:1fr 46rem;gap:2.4rem;align-items:stretch}
 .stats__box{display:grid;grid-template-columns:repeat(5,1fr);background:var(--card);border-radius:2rem;padding:3.2rem 1rem}
-.stats--cta .stat{height:auto;min-height:0;background:none;border-radius:0;padding:0 2.4rem;display:block;border-left:1px solid rgba(20,20,20,.1)}
+.stats--cta .stat{height:auto;min-height:0;background:none;border-radius:0;padding:0 2.4rem;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:0;border-left:1px solid rgba(20,20,20,.1)}
 .stats--cta .stat:first-child{border-left:0}
 .stats--cta .stat__ic{width:4.4rem;height:4.4rem;border-radius:1.2rem;background:#fff;color:var(--or);display:grid;place-items:center;margin-bottom:2rem}
 .stats--cta .stat__ic svg{width:2.2rem;height:2.2rem}
