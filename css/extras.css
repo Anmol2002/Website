@@ -342,7 +342,15 @@ html.pt-in::after{content:"MANPREET KAUR";position:fixed;inset:0;z-index:10000;d
 .stats--cta .stat{height:auto;min-height:0;background:none;border-radius:0;padding:0 2.4rem;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:0;border-left:1px solid rgba(20,20,20,.1)}
 .stats--cta .stat:first-child{border-left:0}
 .stats--cta .stat__ic{width:4.4rem;height:4.4rem;border-radius:1.2rem;background:#fff;color:var(--or);display:grid;place-items:center;margin-bottom:2rem}
-.stats--cta .stat__ic svg{width:2.2rem;height:2.2rem}
+.stats--cta .stat__ic svg{width:2.4rem;height:2.4rem}
+.stats--cta .stat__ic--check{background:#E8F7EE}
+.stats--cta .stat__ic--star{background:#FFF5DB}
+.stats--cta .stat__ic--clock{background:#E8EFFE}
+.stats--cta .stat__ic--cal{background:#F1EAFE}
+.stats--cta .stat__ic--upwork{background:#E9F7E4}
+.stats--cta .stat__ic{transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.stats--cta .stat:hover .stat__ic{transform:translateY(-.3rem) rotate(-6deg) scale(1.06)}
+@media (prefers-reduced-motion:reduce){.stats--cta .stat__ic{transition:none}}
 .stats--cta .stat b{display:block;font-size:min(4.4rem,2.5vw);line-height:1;color:var(--ink)}
 .stats--cta .stat > span:last-child{display:block;margin-top:.8rem;font-size:1.7rem;line-height:1.3;font-weight:500;color:var(--mute)}
 .stats--cta .stat--hot{background:none;color:inherit}
