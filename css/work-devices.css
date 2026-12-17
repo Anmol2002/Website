@@ -116,3 +116,12 @@
 .wc[href="work/nova-fashion-ecommerce-website"] .dv{--st:#DF9F89;--st2:#F8CBBB}
 .wc[href="work/flowora-ai-form-builder-saas"] .dv{--st:#AABDCE;--st2:#D3E1EE}
 .wc[href="work/clubhouse-skincare-ecommerce-website"] .dv{--st:#C1C2C4;--st2:#EEEFF1}
+
+/* Website / desktop cards: a faint dot grid in the card's accent colour, glowing behind the device
+   and fading out towards the edges (the outline circle stays on the mobile app cards only) */
+.wc__media .dots{position:absolute;inset:0;pointer-events:none;opacity:.5;
+  background-image:radial-gradient(circle,var(--acc,#FFFFFF) 1.1px,transparent 1.6px);background-size:2.4rem 2.4rem;background-position:center;
+  -webkit-mask-image:radial-gradient(ellipse 58% 62% at 50% 52%,#000 0%,rgba(0,0,0,.55) 45%,transparent 78%);
+          mask-image:radial-gradient(ellipse 58% 62% at 50% 52%,#000 0%,rgba(0,0,0,.55) 45%,transparent 78%);
+  transition:opacity .8s,transform 1.2s cubic-bezier(.16,1,.3,1)}
+.wc:hover .wc__media .dots{opacity:.75;transform:scale(1.04)}
