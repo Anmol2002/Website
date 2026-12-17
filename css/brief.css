@@ -1,0 +1,48 @@
+/* Case study brief: Persona / Problem / Pain Points / Project Goal / Solution on a tilted tablet, with a UX persona card */
+.wb{margin:clamp(28px,3.4vw,48px) 0 clamp(8px,1vw,16px);padding:clamp(10px,2.2vw,34px) clamp(6px,1.4vw,22px)}
+.wb__tab{container-type:inline-size;position:relative;transform:rotate(2.2deg);border:clamp(7px,1.1vw,14px) solid #141414;border-radius:clamp(22px,3vw,40px);
+  background:linear-gradient(90deg,#fff 0,#fff 56%,#E8E3DD 56%);overflow:hidden;box-shadow:0 18px 40px -18px rgba(20,20,20,.35)}
+.wb__in{display:grid;grid-template-columns:50% 50%;align-items:center;min-height:62cqw;padding:5cqw 3.5cqw 5cqw 6cqw}
+.wb__list{display:flex;flex-direction:column;gap:4.6cqw}
+.wb__row{margin:0}
+.wb__tag{position:relative;display:inline-block;padding:.9cqw 2cqw;border-radius:999px;color:#fff;font:600 max(11px,1.75cqw)/1.2 Sora,sans-serif;margin-bottom:1.6cqw}
+.wb__tag::after{content:"";position:absolute;left:2.8cqw;bottom:-.75cqw;width:1.5cqw;height:1.5cqw;background:var(--tc);transform:rotate(45deg);border-radius:.25cqw}
+.wb__tag--persona{background:#F2BF06;--tc:#F2BF06}
+.wb__tag--problem{background:#C3170E;--tc:#C3170E}
+.wb__tag--pain{background:#FF6B2C;--tc:#FF6B2C}
+.wb__tag--goal{background:#8A25E3;--tc:#8A25E3}
+.wb__tag--solution{background:#38CF5A;--tc:#38CF5A}
+.wb__row p{margin:0;font:600 max(13px,1.85cqw)/1.35 Sora,sans-serif;color:#141414;letter-spacing:-.01em;max-width:44cqw}
+
+.wb__side{position:relative;height:100%;display:flex;align-items:center}
+.wb__card{position:relative;width:100%;margin-left:1cqw;aspect-ratio:1.18;border-radius:3cqw;background:#FFF1E6;overflow:hidden;transform:rotate(-1deg)}
+.wb__c1{position:absolute;left:-4cqw;top:15%;width:15cqw;aspect-ratio:1;border-radius:50%;background:#F37216}
+.wb__c2{position:absolute;right:-3cqw;bottom:-6cqw;width:15cqw;aspect-ratio:1;border-radius:50%;background:#FBB977}
+.wb__title{position:absolute;right:6%;top:7%;margin:0;font:400 max(16px,3.9cqw)/1 Sora,sans-serif;color:#141414;letter-spacing:-.02em;padding-bottom:1.2cqw;border-bottom:.5cqw solid #F37216}
+.wb__title b{font-weight:800}
+.wb__prof{position:absolute;left:24%;top:27%;width:68%;background:#fff;border:.25cqw solid #141414;box-shadow:1cqw 1cqw 0 #D9D2CB;transform:rotate(1.4deg);padding:2cqw 2cqw 2.2cqw 29%}
+.wb__ava{position:absolute;left:-14%;top:9%;width:38%;aspect-ratio:120/160;transform:rotate(-1.4deg)}
+.wb__ava svg{display:block;width:100%;height:100%}
+.wb__eye{position:absolute;left:-23%;top:66%;width:14%;transform:rotate(-1.4deg)}
+.wb__name{display:block;font:700 max(11px,1.55cqw)/1.2 Sora,sans-serif;color:#141414}
+.wb__meta{display:block;font:400 max(9px,1.05cqw)/1.3 Sora,sans-serif;color:#6B6460;margin:.3cqw 0 .9cqw}
+.wb__k{display:block;font:700 max(8px,.9cqw)/1 Sora,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#E8590C;margin-top:.9cqw}
+.wb__v{margin:.4cqw 0 0;font:400 max(9.5px,1.15cqw)/1.3 Sora,sans-serif;color:#2B2522}
+.wb__q{display:block;margin-top:1.3cqw;font:italic 400 max(9px,1.08cqw)/1.35 Sora,sans-serif;color:#A1440E}
+.wb__q::before{content:"\201C";font-weight:700;margin-right:.2em}
+
+@container (max-width:560px){
+  .wb__in{grid-template-columns:1fr;padding:7cqw 6cqw;gap:8cqw;min-height:0}
+  .wb__list{gap:6cqw}
+  .wb__tag{font-size:max(11px,3.4cqw);padding:1.4cqw 3.4cqw;margin-bottom:2.6cqw}
+  .wb__row p{font-size:max(14px,4.2cqw);max-width:none}
+  .wb__card{margin-left:0;aspect-ratio:auto;border-radius:5cqw;padding:21cqw 5cqw 9cqw;transform:rotate(-.6deg)}
+  .wb__title{font-size:max(17px,7.4cqw);border-bottom-width:1cqw}
+  .wb__prof{position:relative;left:auto;top:auto;width:auto;margin-left:19%;padding:3.6cqw 3.6cqw 4cqw 31%}
+  .wb__c1{top:22%;width:20cqw}.wb__c2{width:20cqw}
+  .wb__name{font-size:max(12px,3.4cqw)}.wb__meta{font-size:max(10px,2.4cqw)}
+  .wb__k{font-size:max(8.5px,2.1cqw)}.wb__v{font-size:max(10.5px,2.7cqw)}.wb__q{font-size:max(10px,2.5cqw)}
+}
+@media (max-width:767px){
+  .wb__tab{transform:rotate(1.2deg);background:#fff}
+}
