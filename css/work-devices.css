@@ -26,7 +26,7 @@
 @keyframes dvFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-2.2cqw)}}
 /* grounded contact shadows that react to the lift */
 .dv--macbook .dv__shadow,.dv--imac .dv__shadow{transition:transform .6s cubic-bezier(.22,1,.36,1),opacity .6s}
-.wc[data-device]:hover .dv--macbook .dv__shadow,.wc[data-device]:hover .dv--imac .dv__shadow{transform:scale(.9);opacity:.55}
+.wc[data-device]:hover .dv--macbook .dv__shadow,.wc[data-device]:hover .dv--imac .dv__shadow{transform:scale(.92);opacity:.6}
 .dv--ipad .dv__frame{aspect-ratio:3000/2300}
 .dv--macbook .dv__frame{aspect-ratio:3910/2241}
 .dv--imac .dv__frame{aspect-ratio:4716/3977}
@@ -38,7 +38,9 @@
 .dv__screen::after{content:"";position:absolute;top:0;bottom:0;left:-40%;width:180%;z-index:1;pointer-events:none;background:linear-gradient(118deg,rgba(255,255,255,.16) 0%,rgba(255,255,255,.05) 32%,rgba(255,255,255,0) 46%);transform:translateX(0);transition:transform 1.2s cubic-bezier(.22,1,.36,1),opacity .6s}
 .wc[data-device]:hover .dv__screen::after{transform:translateX(18%);opacity:.6}
 .dv--macbook .dv__shadow{bottom:-3%;left:2%;right:2%;height:9%}
-.dv--imac .dv__shadow{bottom:-3%;left:24%;right:24%;height:8%}
+.dv--imac .dv__shadow{bottom:-1.3%;left:35%;right:35%;height:2.8%;z-index:3;filter:blur(2px);background:radial-gradient(closest-side,rgba(0,0,0,.75),rgba(0,0,0,.35) 55%,rgba(0,0,0,0))}
+.dv--imac .dv__frame::after{content:"";position:absolute;left:24%;right:24%;bottom:-4%;height:8%;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.3),rgba(0,0,0,0));filter:blur(8px);z-index:0;pointer-events:none}
+.dv--imac .dv__bezel{filter:drop-shadow(0 .8cqw 1.4cqw rgba(0,0,0,.18))}
 
 /* d) floating Safari-style browser window */
 .dv--browser{--dw:72%}
