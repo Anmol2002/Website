@@ -91,6 +91,3 @@
 .wc[href="work/clubhouse-skincare-ecommerce-website"] .wc__media{background:linear-gradient(160deg,#121A15,#5F7F6A)!important}
 .wc[href="work/tree-yoga-studio-landing-page"] .wc__media{background:linear-gradient(160deg,#1A1912,#7D7A5C)!important}
 
-/* One consistent full circle on every Work card: sized from the card height and centred, so it is never cut off */
-.wc .wc__media .ring{height:84%;width:auto;aspect-ratio:1;left:50%;top:50%;transform:translate(-50%,-50%);border:max(1px,.15rem) solid var(--acc,#FFFFFF);border-radius:50%;opacity:.35;pointer-events:none}
-.wc:hover .wc__media .ring{transform:translate(-50%,-50%) scale(1.08)}
