@@ -13,10 +13,20 @@
 
 /* a-c) Real Apple product frames (iPad Pro 13" M5, MacBook Pro 16", iMac Pro): the photo bezel sits on top,
    the screen underneath is a real container holding the full-page screenshot */
-.dv--ipad{--dw:66%}.dv--macbook{--dw:74%}.dv--imac{--dw:56%}
-.dv--ipad .dv__stage{--tilt:rotateX(10deg) rotateY(-12deg) rotateZ(-4deg)}
-.dv--macbook .dv__stage{--tilt:rotateX(14deg) rotateY(-18deg) rotateZ(1deg)}
-.dv--imac .dv__stage{--tilt:rotateX(6deg) rotateY(16deg)}
+.dv--ipad{--dw:61%}.dv--macbook{--dw:74%}.dv--imac{--dw:56%}
+/* motion that suits a front-on product photo: no 3D bending.
+   MacBook / iMac stay upright and grounded; the iPad rests at a slight angle and floats. */
+.dv--ipad .dv__stage{--tilt:rotate(-7deg) scale(.96)}
+.dv--macbook .dv__stage,.dv--imac .dv__stage{--tilt:scale(.97)}
+.wc[data-device]:hover .dv--ipad .dv__stage,.wc[data-device]:hover .dv--macbook .dv__stage,.wc[data-device]:hover .dv--imac .dv__stage,
+.wc[data-device]:focus-visible .dv--ipad .dv__stage,.wc[data-device]:focus-visible .dv--macbook .dv__stage,.wc[data-device]:focus-visible .dv--imac .dv__stage{
+  transform:translate(calc(var(--nx,0) * 1.4%),calc(-2.5% + var(--ny,0) * 1%)) scale(1.04)}
+.dv--ipad .dv__frame{animation:dvFloat 6s ease-in-out infinite}
+.wc[data-device]:hover .dv--ipad .dv__frame{animation-play-state:paused}
+@keyframes dvFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-2.2cqw)}}
+/* grounded contact shadows that react to the lift */
+.dv--macbook .dv__shadow,.dv--imac .dv__shadow{transition:transform .6s cubic-bezier(.22,1,.36,1),opacity .6s}
+.wc[data-device]:hover .dv--macbook .dv__shadow,.wc[data-device]:hover .dv--imac .dv__shadow{transform:scale(.9);opacity:.55}
 .dv--ipad .dv__frame{aspect-ratio:3000/2300}
 .dv--macbook .dv__frame{aspect-ratio:3910/2241}
 .dv--imac .dv__frame{aspect-ratio:5576/4610}
@@ -27,8 +37,8 @@
 /* glass reflection across the screen, drifts on hover */
 .dv__screen::after{content:"";position:absolute;top:0;bottom:0;left:-40%;width:180%;z-index:1;pointer-events:none;background:linear-gradient(118deg,rgba(255,255,255,.16) 0%,rgba(255,255,255,.05) 32%,rgba(255,255,255,0) 46%);transform:translateX(0);transition:transform 1.2s cubic-bezier(.22,1,.36,1),opacity .6s}
 .wc[data-device]:hover .dv__screen::after{transform:translateX(18%);opacity:.6}
-.dv--macbook .dv__shadow{bottom:-2%}
-.dv--imac .dv__shadow{bottom:-5%;left:28%;right:28%}
+.dv--macbook .dv__shadow{bottom:-3%;left:2%;right:2%;height:9%}
+.dv--imac .dv__shadow{bottom:-3%;left:24%;right:24%;height:8%}
 
 /* d) floating Safari-style browser window */
 .dv--browser{--dw:72%}
@@ -48,6 +58,7 @@
 @media (max-width:1023px){
 }
 @media (prefers-reduced-motion:reduce){
+  .dv--ipad .dv__frame{animation:none}
   .dv__stage,.wc[data-device]:hover .dv__stage{transform:none;transition:none}
   .dv.is-auto .dv__shot{animation:none}
   .dv__shot{transition:opacity .4s}

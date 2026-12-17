@@ -57,11 +57,13 @@
       const ny = Math.max(-1, Math.min(1, ((e.clientY - m.top) / m.height - 0.5) * 2));
       stage.style.setProperty('--my', `${(nx * 6).toFixed(2)}deg`);
       stage.style.setProperty('--mx', `${(-ny * 6).toFixed(2)}deg`);
+      stage.style.setProperty('--nx', nx.toFixed(3));
+      stage.style.setProperty('--ny', ny.toFixed(3));
     }, { passive: true });
 
     card.addEventListener('pointerleave', () => {
       clearTimeout(timer);
-      stage.style.removeProperty('--mx'); stage.style.removeProperty('--my');
+      stage.style.removeProperty('--mx'); stage.style.removeProperty('--my'); stage.style.removeProperty('--nx'); stage.style.removeProperty('--ny');
       const img = dv.querySelector('.dv__shot');
       const cur = getComputedStyle(img).transform;       // freeze where it is, then ease back to the top
       img.style.transition = 'none';
