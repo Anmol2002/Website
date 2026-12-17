@@ -39,13 +39,23 @@
 .dv--macbook .dv__shadow{bottom:-30%;left:0;right:0;height:26%;transform:none}
 
 /* c) iMac / Studio Display on a stand */
-.dv--imac{--dw:58%}
-.dv--imac .dv__stage{--tilt:rotateX(5deg) rotateY(16deg)}
-.dv--imac .dv__frame{padding:1.5cqw;border-radius:2.6cqw;background:linear-gradient(160deg,#eef0f2,#c3c7cc);box-shadow:0 4cqw 7cqw -2cqw rgba(0,0,0,.4)}
-.dv--imac .dv__screen{aspect-ratio:16/10;border-radius:1.1cqw;box-shadow:0 0 0 1.1cqw #0d0d0f}
-.dv--imac .dv__frame{border:1.1cqw solid transparent;background-clip:padding-box;outline:none}
-.dv__neck{position:absolute;z-index:1;left:50%;top:97%;width:20%;margin-left:-10%;height:15cqw;background:linear-gradient(90deg,#b9bdc2,#e7e9ec 45%,#aeb2b8);clip-path:polygon(8% 0,92% 0,100% 100%,0 100%)}
-.dv__foot{position:absolute;z-index:1;left:50%;top:calc(97% + 15cqw);width:42%;margin-left:-21%;height:2cqw;border-radius:.6cqw;background:linear-gradient(180deg,#dfe2e5,#a7abb1);box-shadow:0 1.6cqw 2.6cqw -.6cqw rgba(0,0,0,.4)}
+.dv--imac{--dw:52%}
+.dv--imac .dv__stage{margin-top:-9%;--tilt:rotateX(-14deg) rotateY(24deg);transform-style:preserve-3d;transform-origin:50% 70%}
+.wc[data-device]:hover .dv--imac .dv__stage,.wc[data-device]:focus-visible .dv--imac .dv__stage{transform:rotateX(calc(-12deg + var(--mx,0deg))) rotateY(var(--my,0deg)) scale(1.05)}
+/* 24" iMac: white bezel, aluminium chin, thin body */
+.dv--imac .dv__frame{padding:1.7cqw 1.7cqw 12.6cqw;border-radius:2.2cqw;transform-style:preserve-3d;
+  background:linear-gradient(180deg,#f5f5f7 0,#f5f5f7 calc(100% - 10.9cqw),#e3e5e8 calc(100% - 10.9cqw),#cfd2d6 100%);
+  box-shadow:inset 0 0 0 .25cqw #c8cbd0}
+.dv--imac .dv__frame::before{content:"";position:absolute;left:0;right:0;bottom:10.9cqw;height:.12cqw;background:#d8dade}
+.dv--imac .dv__frame::after{content:"";position:absolute;top:1cqw;bottom:1cqw;left:0;width:1.2cqw;transform-origin:0 50%;transform:rotateY(90deg);background:linear-gradient(180deg,#d4d7db,#aeb2b8)}
+.dv--imac .dv__screen{aspect-ratio:16/9;border-radius:.3cqw;box-shadow:0 0 0 .15cqw #e2e3e6}
+/* stand: aluminium plate behind the display, bent into a flat foot */
+.dv__neck{position:absolute;z-index:0;left:50%;width:25%;margin-left:-12.5%;top:calc(100% - 12cqw);height:26cqw;transform-origin:50% 100%;transform:translateZ(-7cqw) rotateX(10deg);
+  background:linear-gradient(90deg,#b4b8be,#e8eaed 40%,#d3d6da 60%,#a9adb3);border-radius:.6cqw .6cqw 0 0}
+.dv__foot{position:absolute;z-index:0;left:50%;width:31%;margin-left:-15.5%;top:calc(100% + 14cqw);height:30cqw;transform-origin:50% 0;transform:translateZ(-7cqw) rotateX(90deg);
+  background:linear-gradient(180deg,#c9ccd1,#e9ebee 70%,#d6d9dd);border-radius:0 0 2.4cqw 2.4cqw;box-shadow:inset 0 0 0 .2cqw rgba(255,255,255,.5)}
+.dv__foot::after{content:"";position:absolute;left:0;right:0;bottom:0;height:.9cqw;border-radius:0 0 1.6cqw 1.6cqw;background:#9a9ea4;transform-origin:50% 100%;transform:rotateX(-90deg)}
+.dv--imac .dv__shadow{bottom:-36%;left:22%;right:22%;height:18%;transform:none}
 
 /* d) floating Safari-style browser window */
 .dv--browser{--dw:72%}
