@@ -25,25 +25,18 @@
 .dv__thumb--r{right:-1.5%;transform:scaleX(-1) rotate(28deg);transform-origin:50% 100%}
 
 /* b) MacBook Pro, open, 3/4 angle */
-.dv--macbook{--dw:50%}
-.dv--macbook .dv__stage{margin-top:-11%}
-.dv--macbook .dv__stage{--tilt:rotateX(-24deg) rotateY(-26deg);transform-style:preserve-3d;transform-origin:50% 90%}
-.wc[data-device]:hover .dv--macbook .dv__stage,.wc[data-device]:focus-visible .dv--macbook .dv__stage{transform:rotateX(calc(-16deg + var(--mx,0deg))) rotateY(var(--my,0deg)) scale(1.05)}
-/* lid: hinged at the bottom edge, reclined slightly */
-.dv--macbook .dv__frame{padding:2.1cqw 2.1cqw 2.8cqw;border-radius:3cqw 3cqw .6cqw .6cqw;background:#0c0c0e;box-shadow:inset 0 0 0 .35cqw #2e2f33;transform-origin:50% 100%;transform:rotateX(14deg)}
-.dv--macbook .dv__frame::before{content:"";position:absolute;top:0;left:50%;width:14%;height:2.1cqw;margin-left:-7%;border-radius:0 0 1.2cqw 1.2cqw;background:#0c0c0e;z-index:3}
-.dv--macbook .dv__screen{aspect-ratio:16/10;border-radius:.8cqw}
-/* keyboard deck: a flat plane hinged to the lid, lying towards the viewer */
-.dv__base{position:absolute;z-index:1;left:-6%;right:-6%;top:calc(100% - .2cqw);height:58cqw;transform-origin:50% 0;transform:rotateX(90deg);border-radius:.6cqw .6cqw 3.4cqw 3.4cqw;
-  background:
-    radial-gradient(ellipse 9% 4% at 50% 1.2%,#8d9197 0 60%,transparent 62%),
-    linear-gradient(180deg,transparent 7%,#2a2b2f 7% 7.4%,transparent 7.4%),
-    repeating-linear-gradient(90deg,#1c1d21 0 5.2%,#3a3c41 5.2% 5.9%) 9% 11%/82% 40% no-repeat,
-    linear-gradient(180deg,#d4d7db 0%,#c4c8cd 100%) 33% 60%/34% 30% no-repeat,
-    linear-gradient(180deg,#e7e9ec,#cfd2d6);
-  box-shadow:inset 0 0 0 .3cqw rgba(255,255,255,.6)}
-.dv__base::before{content:"";position:absolute;left:0;right:0;bottom:-1.6cqw;height:1.6cqw;border-radius:0 0 3cqw 3cqw;background:linear-gradient(180deg,#a7abb1,#7d8187);transform-origin:50% 0;transform:rotateX(-90deg)}
-.dv--macbook .dv__shadow{bottom:-14%;left:4%;right:4%;height:20%}
+.dv--macbook{--dw:46%}
+.dv--macbook .dv__stage{margin-top:-8%;--tilt:rotateX(-26deg) rotateY(-28deg);transform-style:preserve-3d;transform-origin:50% 92%}
+.wc[data-device]:hover .dv--macbook .dv__stage,.wc[data-device]:focus-visible .dv--macbook .dv__stage{transform:rotateX(calc(-18deg + var(--mx,0deg))) rotateY(var(--my,0deg)) scale(1.05)}
+/* lid: aluminium rim, thin black bezel, notch; hinged at the bottom and reclined */
+.dv--macbook .dv__frame{padding:1.5cqw 1.5cqw 2.2cqw;border-radius:2.6cqw 2.6cqw .5cqw .5cqw;background:#060607;box-shadow:0 0 0 .45cqw #c6c9ce,0 0 0 .6cqw #9a9ea4;transform-origin:50% 100%;transform:rotateX(16deg)}
+.dv--macbook .dv__frame::before{content:"";position:absolute;top:0;left:50%;width:11%;height:1.9cqw;margin-left:-5.5%;border-radius:0 0 .9cqw .9cqw;background:#060607;z-index:3}
+.dv--macbook .dv__frame::after{content:"";position:absolute;top:.55cqw;left:50%;width:.6cqw;height:.6cqw;margin-left:-.3cqw;border-radius:50%;background:#1d2a3a;z-index:4}
+.dv--macbook .dv__screen{aspect-ratio:16/10;border-radius:.6cqw .6cqw 0 0}
+/* keyboard deck (same width as the lid, real MacBook Pro depth), lying flat towards the viewer */
+.dv__base{position:absolute;z-index:1;left:-.6cqw;right:-.6cqw;top:100%;height:69cqw;transform-origin:50% 0;transform:rotateX(90deg);border-radius:0 0 3.2cqw 3.2cqw;background:#d5d8dc url("../images/devices/macbook-deck.svg?v=1") center/100% 100% no-repeat}
+.dv__base::before{content:"";position:absolute;left:1.5cqw;right:1.5cqw;bottom:0;height:1.3cqw;border-radius:0 0 1cqw 1cqw;background:linear-gradient(180deg,#a3a7ad,#7b7f85);transform-origin:50% 100%;transform:rotateX(-90deg)}
+.dv--macbook .dv__shadow{bottom:-30%;left:0;right:0;height:26%;transform:none}
 
 /* c) iMac / Studio Display on a stand */
 .dv--imac{--dw:58%}
