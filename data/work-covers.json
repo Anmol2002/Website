@@ -1,0 +1,205 @@
+{
+ "_note": "Work page desktop cards: device mockup + full-page screenshot that scrolls on hover. Remove a project (or its device/fullPage) to fall back to the original cover.",
+ "projects": [
+  {
+   "slug": "luxmed",
+   "href": "work/luxmed-healthcare-specialist-network",
+   "device": "ipad",
+   "fullPage": "images/work/luxmed/cover-full.webp",
+   "fullPageSize": [
+    960,
+    3971
+   ]
+  },
+  {
+   "slug": "tendly",
+   "href": "work/tendly-telehealth-website",
+   "device": "macbook",
+   "fullPage": "images/work/tendly/cover-full.webp",
+   "fullPageSize": [
+    960,
+    3469
+   ]
+  },
+  {
+   "slug": "flowdeck",
+   "href": "work/flowdeck-ai-workspace-saas",
+   "device": "imac",
+   "fullPage": "images/work/flowdeck/cover-full.webp",
+   "fullPageSize": [
+    960,
+    4092
+   ]
+  },
+  {
+   "slug": "halcyon",
+   "href": "work/halcyon-sneaker-ecommerce-website",
+   "device": "browser",
+   "fullPage": "images/work/halcyon/cover-full.webp",
+   "fullPageSize": [
+    960,
+    5400
+   ]
+  },
+  {
+   "slug": "pinehaven",
+   "href": "work/pinehaven-lodge-booking-website",
+   "device": "ipad",
+   "fullPage": "images/work/pinehaven/cover-full.webp",
+   "fullPageSize": [
+    960,
+    4157
+   ]
+  },
+  {
+   "slug": "nexus",
+   "href": "work/nexusflow-workflow-saas-dashboard",
+   "device": "macbook",
+   "fullPage": "images/work/nexus/cover-full.webp",
+   "fullPageSize": [
+    960,
+    5607
+   ]
+  },
+  {
+   "slug": "puresmile",
+   "href": "work/puresmile-dental-clinic-landing-page",
+   "device": "imac",
+   "fullPage": "images/work/puresmile/cover-full.webp",
+   "fullPageSize": [
+    960,
+    4866
+   ]
+  },
+  {
+   "slug": "kora",
+   "href": "work/kora-headphones-launch-website",
+   "device": "browser",
+   "fullPage": "images/work/kora/cover-full.webp",
+   "fullPageSize": [
+    960,
+    3000
+   ]
+  },
+  {
+   "slug": "sihara",
+   "href": "work/sihara-ai-saas-landing-page",
+   "device": "ipad",
+   "fullPage": "images/work/sihara/cover-full.webp",
+   "fullPageSize": [
+    960,
+    5225
+   ]
+  },
+  {
+   "slug": "vekta",
+   "href": "work/vekta-running-shoe-website",
+   "device": "macbook",
+   "fullPage": "images/work/vekta/cover-full.webp",
+   "fullPageSize": [
+    960,
+    4320
+   ]
+  },
+  {
+   "slug": "nova",
+   "href": "work/nova-fashion-ecommerce-website",
+   "device": "imac",
+   "fullPage": "images/work/nova/cover-full.webp",
+   "fullPageSize": [
+    960,
+    6229
+   ]
+  },
+  {
+   "slug": "trailo",
+   "href": "work/trailo-trek-booking-platform",
+   "device": "browser",
+   "fullPage": "images/work/trailo/cover-full.webp",
+   "fullPageSize": [
+    960,
+    3807
+   ]
+  },
+  {
+   "slug": "vela",
+   "href": "work/vela-luxury-travel-website",
+   "device": "ipad",
+   "fullPage": "images/work/vela/cover-full.webp",
+   "fullPageSize": [
+    960,
+    3780
+   ]
+  },
+  {
+   "slug": "bacix",
+   "href": "work/bacix-shopify-apparel-store",
+   "device": "macbook",
+   "fullPage": "images/work/bacix/cover-full.webp",
+   "fullPageSize": [
+    960,
+    4081
+   ]
+  },
+  {
+   "slug": "floara",
+   "href": "work/flowora-ai-form-builder-saas",
+   "device": "imac",
+   "fullPage": "images/work/floara/cover-full.webp",
+   "fullPageSize": [
+    960,
+    2034
+   ]
+  },
+  {
+   "slug": "hok",
+   "href": "work/hok-beauty-animated-website",
+   "device": "browser",
+   "fullPage": "images/work/hok/cover-full.webp",
+   "fullPageSize": [
+    960,
+    3240
+   ]
+  },
+  {
+   "slug": "nerds",
+   "href": "work/nerds-custom-merch-store-landing-page",
+   "device": "ipad",
+   "fullPage": "images/work/nerds/cover-full.webp",
+   "fullPageSize": [
+    960,
+    2854
+   ]
+  },
+  {
+   "slug": "vikings",
+   "href": "work/luxury-kitchen-arabic-product-landing-page",
+   "device": "macbook",
+   "fullPage": "images/work/vikings/cover-full.webp",
+   "fullPageSize": [
+    960,
+    4293
+   ]
+  },
+  {
+   "slug": "clubhouse",
+   "href": "work/clubhouse-skincare-ecommerce-website",
+   "device": "imac",
+   "fullPage": "images/work/clubhouse/cover-full.webp",
+   "fullPageSize": [
+    960,
+    2590
+   ]
+  },
+  {
+   "slug": "treeyoga",
+   "href": "work/tree-yoga-studio-landing-page",
+   "device": "browser",
+   "fullPage": "images/work/treeyoga/cover-full.webp",
+   "fullPageSize": [
+    960,
+    3587
+   ]
+  }
+ ]
+}
