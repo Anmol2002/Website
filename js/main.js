@@ -80,7 +80,8 @@ const PROJ = [
   ['MONEO', 'work/moneo/home-card', 'AI money coach app', 'Balance · AI chat · Budgets · Cards', 'moneo'],
 ];
 const ARROW = '<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18L18 6M8 6h10v10"/></svg>';
-document.getElementById('projectGrid').innerHTML = PROJ.map(([t, k, a, b, p]) => `
+const projectGrid = document.getElementById('projectGrid');
+if (projectGrid && !projectGrid.children.length) projectGrid.innerHTML = PROJ.map(([t, k, a, b, p]) => `
   <a class="proj" href="${pageOf(p)}">
     <div class="proj__img"><img src="images/${k}.webp?v=3" alt="${t} - ${a}" loading="lazy"></div>
     <div class="proj__meta"><h3>${t}</h3><p>${a}</p><small>${b}</small><span class="proj__go">${ARROW}</span></div>
