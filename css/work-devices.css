@@ -13,7 +13,7 @@
 
 /* a-c) Real Apple product frames (iPad Pro 13" M5, MacBook Pro 16", iMac Pro): the photo bezel sits on top,
    the screen underneath is a real container holding the full-page screenshot */
-.dv--ipad{--dw:61%}.dv--macbook{--dw:74%}.dv--imac{--dw:56%}
+.dv--ipad{--dw:61%}.dv--macbook{--dw:74%}.dv--imac{--dw:52%}
 /* motion that suits a front-on product photo: no 3D bending.
    MacBook / iMac stay upright and grounded; the iPad rests at a slight angle and floats. */
 .dv--ipad .dv__stage{--tilt:rotate(-7deg) scale(.96)}
@@ -29,10 +29,10 @@
 .wc[data-device]:hover .dv--macbook .dv__shadow,.wc[data-device]:hover .dv--imac .dv__shadow{transform:scale(.9);opacity:.55}
 .dv--ipad .dv__frame{aspect-ratio:3000/2300}
 .dv--macbook .dv__frame{aspect-ratio:3910/2241}
-.dv--imac .dv__frame{aspect-ratio:5576/4610}
+.dv--imac .dv__frame{aspect-ratio:4716/3977}
 .dv--ipad .dv__screen{position:absolute;left:4.133%;top:5.130%;width:91.733%;height:89.739%}
 .dv--macbook .dv__screen{position:absolute;left:10.716%;top:4.373%;width:78.568%;height:85.676%}
-.dv--imac .dv__screen{position:absolute;left:4.089%;top:5.271%;width:91.822%;height:62.690%}
+.dv--imac .dv__screen{position:absolute;left:2.502%;top:2.992%;width:94.996%;height:63.364%}
 .dv__bezel{position:absolute;inset:0;z-index:2;display:block;width:100%;height:100%;pointer-events:none;filter:drop-shadow(0 2.4cqw 3cqw rgba(0,0,0,.35)) drop-shadow(0 .6cqw .8cqw rgba(0,0,0,.2))}
 /* glass reflection across the screen, drifts on hover */
 .dv__screen::after{content:"";position:absolute;top:0;bottom:0;left:-40%;width:180%;z-index:1;pointer-events:none;background:linear-gradient(118deg,rgba(255,255,255,.16) 0%,rgba(255,255,255,.05) 32%,rgba(255,255,255,0) 46%);transform:translateX(0);transition:transform 1.2s cubic-bezier(.22,1,.36,1),opacity .6s}
