@@ -72,17 +72,17 @@ FEAT.forEach(([a, b, m], i) => {
 const SLUG = {"metapixel": "metapixel-crypto-banking-app", "nova": "nova-fashion-ecommerce-website", "nexus": "nexusflow-workflow-saas-dashboard", "pinehaven": "pinehaven-lodge-booking-website", "halcyon": "halcyon-sneaker-ecommerce-website", "finora": "finora-personal-finance-app", "careerpilot": "careerpilot-ai-career-coach-app", "sihara": "sihara-ai-saas-landing-page", "trailo": "trailo-trek-booking-platform", "pulse": "pulse-fitness-app", "bacix": "bacix-shopify-apparel-store", "floara": "flowora-ai-form-builder-saas", "kora": "kora-headphones-launch-website", "zipp": "zipp-ride-booking-app", "clubhouse": "clubhouse-skincare-ecommerce-website", "puresmile": "puresmile-dental-clinic-landing-page", "vekta": "vekta-running-shoe-website", "vela": "vela-luxury-travel-website", "nerds": "nerds-custom-merch-store-landing-page", "treeyoga": "tree-yoga-studio-landing-page", "vikings": "luxury-kitchen-arabic-product-landing-page", "dropp": "dropp-parcel-delivery-app", "moneo": "moneo-ai-finance-app", "flowdeck": "flowdeck-ai-workspace-saas", "simpler": "simpler-one-click-checkout", "hok": "hok-beauty-animated-website", "voyage": "voyage-travel-planner-app"};
 const pageOf = (p) => 'work/' + (SLUG[p] || p);
 const PROJ = [
-  ['METAPIXEL', 'work/metapixel/card', 'Fintech mobile app', 'Banking · Cards · Crypto · 190+ screens', 'metapixel'],
-  ['FLOWDECK', 'work/flowdeck/card', 'AI workspace SaaS', 'Dashboard · AI agents · Mobile app · Website', 'flowdeck'],
-  ['HALCYON', 'work/halcyon/card', 'Animated sneaker website', 'Loader · Colourways · Product · Bag', 'halcyon'],
-  ['NEXUSFLOW', 'work/nexus/card', 'Enterprise workflow SaaS', 'Dashboard · Requests · AI assistant', 'nexus'],
-  ['NOVA', 'work/nova/card', 'Fashion e-commerce website', 'Home · Listing · Product · Checkout', 'nova'],
-  ['MONEO', 'work/moneo/card', 'AI money coach app', 'Balance · AI chat · Budgets · Cards', 'moneo'],
+  ['METAPIXEL', 'work/metapixel/home-card', 'Fintech mobile app', 'Banking · Cards · Crypto · 190+ screens', 'metapixel'],
+  ['FLOWDECK', 'work/flowdeck/home-card', 'AI workspace SaaS', 'Dashboard · AI agents · Mobile app · Website', 'flowdeck'],
+  ['HALCYON', 'work/halcyon/home-card', 'Animated sneaker website', 'Loader · Colourways · Product · Bag', 'halcyon'],
+  ['NEXUSFLOW', 'work/nexus/home-card', 'Enterprise workflow SaaS', 'Dashboard · Requests · AI assistant', 'nexus'],
+  ['NOVA', 'work/nova/home-card', 'Fashion e-commerce website', 'Home · Listing · Product · Checkout', 'nova'],
+  ['MONEO', 'work/moneo/home-card', 'AI money coach app', 'Balance · AI chat · Budgets · Cards', 'moneo'],
 ];
 const ARROW = '<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18L18 6M8 6h10v10"/></svg>';
 document.getElementById('projectGrid').innerHTML = PROJ.map(([t, k, a, b, p]) => `
   <a class="proj" href="${pageOf(p)}">
-    <div class="proj__img"><img src="images/${k}.webp?v=2" alt="${t} - ${a}" loading="lazy"></div>
+    <div class="proj__img"><img src="images/${k}.webp?v=3" alt="${t} - ${a}" loading="lazy"></div>
     <div class="proj__meta"><h3>${t}</h3><p>${a}</p><small>${b}</small><span class="proj__go">${ARROW}</span></div>
   </a>`).join('');
 
