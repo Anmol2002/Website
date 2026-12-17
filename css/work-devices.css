@@ -67,17 +67,12 @@
 .dv__bar u{flex:0 1 46%;height:2.6cqw;margin:0 auto;border-radius:.8cqw;background:#e6e2dd}
 .dv--browser .dv__screen{aspect-ratio:16/10}
 
-/* "View case study" pill following the cursor (inside the card only) */
-.wc-pill{position:absolute;left:0;top:0;z-index:6;padding:1.1rem 1.9rem;border-radius:5rem;background:#141414;color:#fff;font:600 1.5rem/1 "Sora",sans-serif;white-space:nowrap;pointer-events:none;opacity:0;transform:translate3d(var(--px,0),var(--py,0),0) translate(-50%,-50%) scale(.85);transition:opacity .25s,scale .25s}
-.wc[data-device].is-pill .wc-pill{opacity:1}
-html.dv-hover .ccur{opacity:0!important;visibility:hidden!important}
 
 /* touch: slow auto-scroll while the card is in view */
 @keyframes dvAuto{0%,12%{transform:translate3d(0,0,0)}88%,100%{transform:translate3d(0,var(--dist,0px),0)}}
 .dv.is-auto .dv__shot{animation:dvAuto var(--dur,14s) ease-in-out infinite alternate}
 
 @media (max-width:1023px){
-  .wc-pill{display:none}
 }
 @media (prefers-reduced-motion:reduce){
   .dv__stage,.wc[data-device]:hover .dv__stage{transform:none;transition:none}
@@ -85,3 +80,29 @@ html.dv-hover .ccur{opacity:0!important;visibility:hidden!important}
   .dv__shot{transition:opacity .4s}
   .wc[data-device]:hover .dv__shot{opacity:.82}
 }
+
+/* Light covers: deeper brand-colour gradients so they stand out from the page background */
+.wc[href="work/halcyon-sneaker-ecommerce-website"] .wc__media,
+.wc[href="work/pinehaven-lodge-booking-website"] .wc__media,
+.wc[href="work/puresmile-dental-clinic-landing-page"] .wc__media,
+.wc[href="work/kora-headphones-launch-website"] .wc__media,
+.wc[href="work/vekta-running-shoe-website"] .wc__media,
+.wc[href="work/nova-fashion-ecommerce-website"] .wc__media,
+.wc[href="work/vela-luxury-travel-website"] .wc__media,
+.wc[href="work/flowora-ai-form-builder-saas"] .wc__media,
+.wc[href="work/hok-beauty-animated-website"] .wc__media,
+.wc[href="work/luxury-kitchen-arabic-product-landing-page"] .wc__media,
+.wc[href="work/clubhouse-skincare-ecommerce-website"] .wc__media,
+.wc[href="work/tree-yoga-studio-landing-page"] .wc__media{--ink:#FFFFFF!important}
+.wc[href="work/halcyon-sneaker-ecommerce-website"] .wc__media{background:linear-gradient(160deg,#1A120B,#B9772E)!important}
+.wc[href="work/pinehaven-lodge-booking-website"] .wc__media{background:linear-gradient(160deg,#0F1F18,#2F6B4F)!important}
+.wc[href="work/puresmile-dental-clinic-landing-page"] .wc__media{background:linear-gradient(160deg,#0E211A,#3E7A63)!important}
+.wc[href="work/kora-headphones-launch-website"] .wc__media{background:linear-gradient(160deg,#2A0F0A,#D85C3A)!important}
+.wc[href="work/vekta-running-shoe-website"] .wc__media{background:linear-gradient(160deg,#151B0B,#6E9E1F)!important}
+.wc[href="work/nova-fashion-ecommerce-website"] .wc__media{background:linear-gradient(160deg,#1E1813,#8C6A52)!important}
+.wc[href="work/vela-luxury-travel-website"] .wc__media{background:linear-gradient(160deg,#22130E,#AD775A)!important}
+.wc[href="work/flowora-ai-form-builder-saas"] .wc__media{background:linear-gradient(160deg,#0B201A,#2E8A6E)!important}
+.wc[href="work/hok-beauty-animated-website"] .wc__media{background:linear-gradient(160deg,#2A1020,#B0557F)!important}
+.wc[href="work/luxury-kitchen-arabic-product-landing-page"] .wc__media{background:linear-gradient(160deg,#1C150F,#9A7B55)!important}
+.wc[href="work/clubhouse-skincare-ecommerce-website"] .wc__media{background:linear-gradient(160deg,#121A15,#5F7F6A)!important}
+.wc[href="work/tree-yoga-studio-landing-page"] .wc__media{background:linear-gradient(160deg,#1A1912,#7D7A5C)!important}
