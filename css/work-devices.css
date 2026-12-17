@@ -93,3 +93,17 @@
 .wc[href="work/clubhouse-skincare-ecommerce-website"] .wc__media{background:linear-gradient(160deg,#121A15,#5F7F6A)!important}
 .wc[href="work/tree-yoga-studio-landing-page"] .wc__media{background:linear-gradient(160deg,#1A1912,#7D7A5C)!important}
 
+
+/* Soft corner glows (same as the mobile app cards) for the cards that did not have them */
+.wc[href="work/halcyon-sneaker-ecommerce-website"] .wc__media{--acc:#D5AD82!important;--acc2:#FF5A1F!important}
+.wc[href="work/pinehaven-lodge-booking-website"] .wc__media{--acc:#82A695!important;--acc2:#FF5A1F!important}
+.wc[href="work/puresmile-dental-clinic-landing-page"] .wc__media{--acc:#8BAFA1!important;--acc2:#FF5A1F!important}
+.wc[href="work/kora-headphones-launch-website"] .wc__media{--acc:#E89D89!important;--acc2:#FF5A1F!important}
+.wc[href="work/vekta-running-shoe-website"] .wc__media{--acc:#A8C579!important;--acc2:#FF5A1F!important}
+.wc[href="work/nova-fashion-ecommerce-website"] .wc__media{--acc:#BAA697!important;--acc2:#FF5A1F!important}
+.wc[href="work/vela-luxury-travel-website"] .wc__media{--acc:#CEAD9C!important;--acc2:#FF5A1F!important}
+.wc[href="work/flowora-ai-form-builder-saas"] .wc__media{--acc:#82B9A8!important;--acc2:#FF5A1F!important}
+.wc[href="work/hok-beauty-animated-website"] .wc__media{--acc:#D099B2!important;--acc2:#FF5A1F!important}
+.wc[href="work/luxury-kitchen-arabic-product-landing-page"] .wc__media{--acc:#C2B099!important;--acc2:#FF5A1F!important}
+.wc[href="work/clubhouse-skincare-ecommerce-website"] .wc__media{--acc:#9FB2A6!important;--acc2:#FF5A1F!important}
+.wc[href="work/tree-yoga-studio-landing-page"] .wc__media{--acc:#B1AF9D!important;--acc2:#FF5A1F!important}
