@@ -95,6 +95,7 @@ Key facts:
 ## Blog: UI/UX guides
 
 - [Website Redesign Checklist: 4 Things to Check First](https://uiuxflow.co.in/blog/before-website-redesign-checklist): Planning a website or app redesign? Check 4 things first: your data, users, goal and content. A short pre-redesign checklist that saves months.
+- [Fintech App UX Design: 8 Patterns That Build Trust](https://uiuxflow.co.in/blog/fintech-app-ux-design): People don’t leave finance apps over features. They leave when they don’t feel safe. 8 fintech app UX patterns for banking apps people trust.
 - [Designing AI Features Users Trust: 7 UX Patterns That Work](https://uiuxflow.co.in/blog/ai-feature-ux-trust-patterns): Users don’t abandon AI features because the model is weak. They leave when they can’t check it. 7 UX patterns I use to design AI features people trust.
 - [Is Your Shopify Store Ready for AI Shopping Agents? 7 Fixes](https://uiuxflow.co.in/blog/shopify-ai-shopping-agents): Shoppers now find and buy products inside ChatGPT, Gemini and Copilot. 7 practical fixes that help AI agents recommend your Shopify products and close the sale.
 - [4 Small Checkout UX Details That Cost You Sales](https://uiuxflow.co.in/blog/checkout-ux-details): Cart abandonment often comes down to small details. Fix 4 checkout UX issues: surprise costs, forced accounts, unclear errors and missing trust signals.

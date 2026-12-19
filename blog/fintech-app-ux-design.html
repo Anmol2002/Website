@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4D47KGGFRD"></script>
+<script src="/js/ga-config.js?v=20261205a"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fintech App UX Design: 8 Trust Patterns | Manpreet Kaur</title>
+<meta name="description" content="People don’t leave finance apps over features. They leave when they don’t feel safe. 8 fintech app UX patterns I use to design banking apps people trust.">
+<meta name="author" content="Manpreet Kaur">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="theme-color" content="#FF5A1F">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="../android-chrome-192x192.png">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<link rel="canonical" href="https://uiuxflow.co.in/blog/fintech-app-ux-design">
+<link rel="alternate" hreflang="en" href="https://uiuxflow.co.in/blog/fintech-app-ux-design">
+<link rel="alternate" hreflang="x-default" href="https://uiuxflow.co.in/blog/fintech-app-ux-design">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Manpreet Kaur — UI/UX Designer">
+<meta property="og:locale" content="en_IN">
+<meta property="og:title" content="Fintech App UX Design: 8 Patterns That Build Trust">
+<meta property="og:description" content="People don’t leave finance apps over features. They leave when they don’t feel safe. 8 fintech app UX patterns I use to design banking apps people trust.">
+<meta property="og:url" content="https://uiuxflow.co.in/blog/fintech-app-ux-design">
+<meta property="og:image" content="https://uiuxflow.co.in/images/blog/cover-fintech-app-ux-design.jpg">
+<meta property="og:image:alt" content="Finora and Metapixel screens with hand-drawn notes: one clear answer, fees before you send, you’re in control, and a fintech trust check">
+<meta property="article:published_time" content="2026-12-19T09:00:00+05:30">
+<meta property="article:author" content="Manpreet Kaur">
+<meta property="article:section" content="Mobile apps">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Fintech App UX Design: 8 Patterns That Build Trust">
+<meta name="twitter:description" content="People don’t leave finance apps over features. They leave when they don’t feel safe. 8 fintech app UX patterns I use to design banking apps people trust.">
+<meta name="twitter:image" content="https://uiuxflow.co.in/images/blog/cover-fintech-app-ux-design.jpg">
+<link rel="preload" href="../fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://uiuxflow.co.in/blog/fintech-app-ux-design#page",
+      "url": "https://uiuxflow.co.in/blog/fintech-app-ux-design",
+      "name": "Fintech App UX Design: 8 Patterns That Build Trust | Manpreet Kaur",
+      "description": "People don’t leave finance apps over features. They leave when they don’t feel safe. 8 fintech app UX patterns I use to design banking apps people trust.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://uiuxflow.co.in/#website"
+      },
+      "about": {
+        "@id": "https://uiuxflow.co.in/#manpreet"
+      },
+      "breadcrumb": {
+        "@id": "https://uiuxflow.co.in/blog/fintech-app-ux-design#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://uiuxflow.co.in/blog/fintech-app-ux-design#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://uiuxflow.co.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://uiuxflow.co.in/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Fintech App UX Design: 8 Patterns That Build Trust",
+          "item": "https://uiuxflow.co.in/blog/fintech-app-ux-design"
+        }
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "abstract": "Fintech apps earn trust when people can see that their money is safe and understand what will happen before they tap. Show security at the moment it matters, lead each screen with one clear answer, slow down money movement in the right places, show fees and totals before the confirm button, explain every verification step, turn numbers into plain words, put controls like freezing a card in the user’s hands and design calm states for pending and failed payments.",
+      "@id": "https://uiuxflow.co.in/blog/fintech-app-ux-design#post",
+      "headline": "Fintech App UX Design: 8 Patterns That Build Trust",
+      "url": "https://uiuxflow.co.in/blog/fintech-app-ux-design",
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "image": "https://uiuxflow.co.in/images/blog/cover-fintech-app-ux-design.jpg",
+      "author": {
+        "@id": "https://uiuxflow.co.in/#manpreet"
+      },
+      "description": "People don’t leave finance apps over features. They leave when they don’t feel safe. 8 fintech app UX patterns I use to design banking apps people trust.",
+      "publisher": {
+        "@id": "https://uiuxflow.co.in/#manpreet"
+      },
+      "inLanguage": "en",
+      "mainEntityOfPage": {
+        "@id": "https://uiuxflow.co.in/blog/fintech-app-ux-design#page"
+      },
+      "keywords": "fintech app UX design, fintech UX, banking app UX, fintech app design, mobile banking app design, finance app trust",
+      "articleSection": "Mobile apps",
+      "wordCount": 1413,
+      "isPartOf": {
+        "@id": "https://uiuxflow.co.in/blog#blog"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What makes good fintech app UX?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Good fintech UX makes people feel safe and in control. It answers the main money question on the first screen, explains why data is needed, shows fees and totals before every payment, warns before actions that can’t be undone and gives users controls like freezing a card."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you build trust in a banking app?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Show security at the moments people feel exposed, such as sharing ID or sending money, use plain language for every number, design clear review and success screens for payments and make pending and failed states say exactly what happened to the money."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many steps should fintech onboarding have?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "As few as regulation allows, but the number matters less than how predictable it feels. Show progress, explain why each detail is needed, let people save and return and tell them how long approval takes."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://uiuxflow.co.in/#manpreet",
+      "name": "Manpreet Kaur",
+      "jobTitle": "Senior UI/UX Designer",
+      "url": "https://uiuxflow.co.in/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://uiuxflow.co.in/#website",
+      "url": "https://uiuxflow.co.in/",
+      "name": "Manpreet Kaur — Freelance UI/UX Designer",
+      "publisher": {
+        "@id": "https://uiuxflow.co.in/#manpreet"
+      },
+      "inLanguage": "en"
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="../vendor/lenis.css">
+<link rel="stylesheet" href="../css/style.css?v=20261201a">
+<link rel="stylesheet" href="../css/pages.css?v=20261207a">
+<script src="/js/motion-flag.js?v=20261205a"></script>
+<link rel="stylesheet" href="../css/extras.css?v=20261212a">
+<link rel="stylesheet" href="../css/blog.css?v=20261214a">
+<link rel="stylesheet" href="../css/readable.css?v=20261124p">
+</head>
+<body class="pg-blog pg-post">
+<header class="nav" id="nav">
+  <nav class="nav__left" aria-label="Main">
+    <a href="../work" class="nav__pill">Work</a>
+    <a href="../services" class="nav__pill">Services</a>
+    <a href="../white-label" class="nav__pill">Agencies</a>
+    <div class="nav__dd" data-dd>
+      <button type="button" class="nav__pill nav__ddbtn is-active" aria-haspopup="true" aria-expanded="false" aria-controls="dd-more">Explore <svg class="nav__chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <div class="nav__panel" id="dd-more" role="menu">
+        <a href="../about" class="nav__item nav__item--big" role="menuitem">
+          <span class="nav__thumb"><img aria-hidden="true" src="../images/nav/about-sm.webp" alt="About Manpreet Kaur, freelance UI/UX designer" width="120" height="90" decoding="async"></span>
+          <span class="nav__txt"><b>About</b><small>Who I am and how I work</small></span><svg class="nav__ar" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="../blog" class="nav__item nav__item--big" role="menuitem">
+          <span class="nav__thumb"><img aria-hidden="true" src="../images/nav/blog-sm.webp" alt="UI/UX design blog" width="120" height="90" decoding="async"></span>
+          <span class="nav__txt"><b>Blog</b><small>Practical UI/UX guides</small></span><svg class="nav__ar" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="../quiz" class="nav__item nav__item--big" role="menuitem">
+          <span class="nav__thumb"><img aria-hidden="true" src="../images/nav/quiz-sm.webp" alt="UX quiz game" width="120" height="90" decoding="async"></span>
+          <span class="nav__txt"><b>UX Quiz</b><small>How UX are you? 3-minute game</small></span><svg class="nav__ar" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="../blog/fintech-app-ux-design" class="nav__latest" role="menuitem"><i>NEW</i><span>Fintech App UX: 8 Trust Patterns</span></a>
+        <a href="../contact" class="nav__foot" role="menuitem">Need a hand? <span>Let's talk <span class="tarr" aria-hidden="true">→</span></span></a>
+      </div>
+    </div>
+  </nav>
+  <a href="../" class="nav__logo">MANPREET KAUR</a>
+  <div class="nav__right">
+    <p class="nav__hours">Top Rated on Upwork<br>100% Job Success</p>
+    <a href="../contact" class="nav__talk">Let’s talk <span class="nav__dot"></span></a>
+    <button class="nav__menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mmenu"><i></i><i></i></button>
+  </div>
+</header>
+<div class="mmenu" id="mmenu" aria-hidden="true">
+  <ul class="mmenu__links"><li><a href="../" style="--i:0"><small>01</small>Home</a></li><li><a href="../work" style="--i:1"><small>02</small>Work</a></li><li><a href="../services" style="--i:2"><small>03</small>Services</a></li><li><a href="../white-label" style="--i:3"><small>04</small>Agencies</a></li><li><a href="../about" style="--i:4"><small>05</small>About</a></li><li><a href="../blog" style="--i:5" class="is-on" aria-current="page"><small>06</small>Blog</a></li><li><a href="../quiz" style="--i:6"><small>07</small>Quiz</a></li><li><a href="../contact" style="--i:7"><small>08</small>Contact</a></li></ul>
+  <div class="mmenu__foot"><p class="mmenu__badge">Top Rated on Upwork · 100% Job Success</p>
+    <p class="mmenu__soc"><a href="https://www.upwork.com/freelancers/~0199f7520e8c05b6f7?mp_source=share" target="_blank" rel="noopener">Upwork</a><a href="https://www.behance.net/uiuxflow19" target="_blank" rel="noopener">Behance</a><a href="https://www.linkedin.com/in/manpreet-kaur-uiux/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/manpreet.uiuxflow/" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@manpreet.uiuxflow" target="_blank" rel="noopener">YouTube</a></p></div>
+</div>
+<main>
+<i class="bprog" aria-hidden="true"></i>
+<article class="bp">
+  <header class="bp__hero wrap">
+    <nav class="bp__crumbs" aria-label="Breadcrumb"><a href="../">Home</a><span>/</span><a href="../blog">Blog</a><span>/</span><span>Mobile apps</span></nav>
+    <span class="bchip">Mobile apps</span>
+    <h1 class="bp__t">Fintech App UX Design: 8 Patterns That Build Trust</h1>
+    <p class="bp__lead">People rarely leave a finance app because it’s missing a feature. They leave when they don’t feel safe or can’t tell what will happen to their money. These are the patterns I design with.</p>
+    <div class="bp__by"><span class="bp__av" aria-hidden="true">MK</span><div><b>Manpreet Kaur</b><div class="bmeta"><span>Senior UI/UX Designer</span><i></i><span>6 min read</span></div></div></div>
+  </header>
+  <figure class="bp__cover wrap"><img src="../images/blog/cover-fintech-app-ux-design.webp" alt="Finora and Metapixel screens with hand-drawn notes: one clear answer, fees before you send, you’re in control, and a fintech trust check"></figure>
+  <div class="bp__grid wrap">
+    <aside class="bp__side">
+      <nav class="btoc" aria-label="On this page"><p>ON THIS PAGE</p><ol><li><a href="#show-security-when-it-matters">1. Show security when it matters, not in the footer</a></li><li><a href="#lead-with-one-clear-answer">2. Lead every screen with one clear answer</a></li><li><a href="#slow-down-money-movement">3. Slow down money movement in the right places</a></li><li><a href="#show-fees-before-the-button">4. Show fees and the total before the button</a></li><li><a href="#make-verification-feel-short">5. Make verification feel short and predictable</a></li><li><a href="#explain-numbers-in-plain-words">6. Explain numbers in plain words</a></li><li><a href="#put-control-in-their-hands">7. Put control in the user’s hands</a></li><li><a href="#design-calm-pending-and-failed-states">8. Design calm pending and failed states</a></li><li><a href="#a-quick-trust-check-for-your-fintech-app">A quick trust check for your fintech app</a></li><li><a href="#putting-it-together">Putting it together</a></li><li><a href="#quick-answers">Quick answers</a></li></ol></nav>
+      <div class="bside-cta"><b>NEED A HAND?</b><p>I design SaaS products, stores and apps that convert. Free intro call, reply within 3–4 hours.</p><a href="../contact">Let’s talk <span class="tarr" aria-hidden="true">→</span></a></div>
+      <div class="bshare"><span>Share</span><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fuiuxflow.co.in%2Fblog%2Ffintech-app-ux-design" target="_blank" rel="noopener" aria-label="Share on LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5A2.5 2.5 0 1 1 5 8.5a2.5 2.5 0 0 1-.02-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.84-2.05 3.79-2.05 4.05 0 4.8 2.66 4.8 6.12V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.95 1.32-1.95 2.69V21h-4z"/></svg><span class="vh">Share on LinkedIn</span></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fuiuxflow.co.in%2Fblog%2Ffintech-app-ux-design&amp;text=Fintech%20App%20UX%20Design%3A%208%20Patterns%20That%20Build%20Trust" target="_blank" rel="noopener" aria-label="Share on X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.8 3h3.1l-6.8 7.8L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L2 3h6.3l4.4 5.9zm-1.1 16.2h1.7L7.4 4.7H5.6z"/></svg><span class="vh">Share on X</span></a><button class="bshare__copy" type="button" aria-label="Copy link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg></button></div>
+    </aside>
+    <div class="bp__body">
+<aside class="bqa" aria-label="Quick answer"><p class="bqa__k">Quick answer</p><p class="bqa__a">Fintech apps earn trust when people can see that their money is safe and understand what will happen before they tap. Show security at the moment it matters, lead each screen with one clear answer, slow down money movement in the right places, show fees and totals before the confirm button, explain every verification step, turn numbers into plain words, put controls like freezing a card in the user’s hands and design calm states for pending and failed payments.</p></aside>
+<p>A finance app has a harder job than most products. People aren’t just trying something new. They’re trusting you with their salary, their savings and their card details. One confusing screen, and they don’t complain. They quietly move their money somewhere else.</p>
+<p>The worry is real. In a <a href="https://www.nerdwallet.com/banking/studies/most-banking-customers-use-an-app-despite-security-concerns" target="_blank" rel="noopener">2022 NerdWallet survey</a>, 74% of mobile banking app users said they had concerns, from accounts being hacked to getting locked out. More recently, <a href="https://rfi.global/?p=55208" target="_blank" rel="noopener">RFI Global</a> found that customers judge trust, reassurance and control through what they can see and do inside the app. In other words, trust is a design problem as much as a security one.</p>
+<p>I’ve designed three fintech products end to end: <a href="../work/metapixel-crypto-banking-app">Metapixel</a>, a banking and crypto app with more than 190 screens, <a href="../work/finora-personal-finance-app">Finora</a>, a personal finance app with UPI payments and an AI coach, and <a href="../work/moneo-ai-finance-app">MONEO</a>, an AI money coach. These are the eight patterns I come back to every time.</p>
+<h2 id="show-security-when-it-matters">1. Show security when it matters, not in the footer</h2>
+<p>Most apps keep their security promises on a policy page nobody reads. Trust is built at the exact moment someone feels exposed: sharing their ID, adding a card or sending money for the first time.</p>
+<ul><li>Explain what you protect and how, right next to the field that asks for it</li><li>Show biometric sign-in and masked card numbers by default</li><li>Use short, specific lines such as “0 impact on your credit score”, not “bank-grade security”</li></ul>
+<p>In Metapixel, the identity screen asks for a Social Security number and, on the same screen, explains in three short lines that the data is private, encrypted and won’t affect the user’s credit score.</p>
+<figure class="bfig"><a href="../work/metapixel-crypto-banking-app"><img src="../images/blog/fig-fintech-metapixel.jpg" alt="Metapixel identity check and send screens with hand-drawn notes: why we ask, safe in plain words, price held and fee plus total first" loading="lazy"></a><figcaption><span>Metapixel explains why it needs your ID and shows the fee and total before you send.</span><a href="../work/metapixel-crypto-banking-app">View project <span class="tarr" aria-hidden="true">→</span></a></figcaption></figure>
+<h2 id="lead-with-one-clear-answer">2. Lead every screen with one clear answer</h2>
+<p>People open a money app to answer a simple question. How much do I have? Can I afford this? Did my salary arrive? If the first thing they see is a wall of transactions, they leave without an answer and trust the app a little less.</p>
+<p>On Finora’s home screen, net worth sits in one large number, with the change since last month right under it. Everything else, from bills to investments, comes after that answer.</p>
+<h2 id="slow-down-money-movement">3. Slow down money movement in the right places</h2>
+<p>Speed is good, until it’s your money. Sending, selling and withdrawing should feel deliberate. That doesn’t mean adding friction everywhere. It means adding one clear pause where a mistake would be expensive.</p>
+<ul><li>Show the recipient’s name and photo, not just an account number</li><li>Make the amount the biggest thing on the review screen</li><li>Warn before anything that can’t be undone, in plain words</li><li>Confirm with Face ID or a PIN, then show a clear success screen</li></ul>
+<p>Metapixel’s send flow warns that crypto sent to the wrong kind of wallet is lost for good, before the user gets to the confirm button, not after.</p>
+<h2 id="show-fees-before-the-button">4. Show fees and the total before the button</h2>
+<p>Nothing breaks trust faster than a number changing after you tap “send”. Fees, exchange rates and the final total belong on the review screen, above the button, every time.</p>
+<p>If a price can change, say so and show how long it’s held. In Metapixel, the crypto confirmation shows the amount, the fee and a short countdown, so users know exactly what they’re agreeing to and for how long.</p>
+<h2 id="make-verification-feel-short">5. Make verification feel short and predictable</h2>
+<p>Know-your-customer checks are where many finance apps lose people. The steps are required, so the design job is to make them feel finite and fair.</p>
+<ul><li>Show how many steps there are and where the user is</li><li>Explain why each piece of information is needed</li><li>Let people save and come back later</li><li>Tell them what happens next and how long approval takes</li></ul>
+<p>Metapixel’s onboarding uses a simple vertical checklist, so a new user always sees what’s done and what’s left before they reach a working account.</p>
+<h2 id="explain-numbers-in-plain-words">6. Explain numbers in plain words</h2>
+<p>A credit score of 784 means nothing on its own. Is that good? Did it go up? What should I do? Every important number needs a short sentence that answers those questions.</p>
+<p>Finora shows the score with a simple label, the change since last month and one line about what it means. MONEO goes a step further: every insight ends with a button, such as moving money to a goal or cancelling a forgotten subscription.</p>
+<figure class="bfig"><a href="../work/finora-personal-finance-app"><img src="../images/blog/fig-fintech-finora.jpg" alt="Finora credit score and notification screens with hand-drawn notes: score in plain words, only what matters and an alert you can act on" loading="lazy"></a><figcaption><span>Finora explains the score in a sentence and turns security alerts into something you can act on.</span><a href="../work/finora-personal-finance-app">View project <span class="tarr" aria-hidden="true">→</span></a></figcaption></figure>
+<h2 id="put-control-in-their-hands">7. Put control in the user’s hands</h2>
+<p>People feel safer when they can act themselves instead of waiting for support. The controls that matter most should be one tap away, not buried in settings.</p>
+<ul><li>Freeze and unfreeze a card instantly</li><li>Set spending limits and turn online or international use on and off</li><li>See active sessions and sign out other devices</li><li>Get alerts that say what happened and what to do, such as “New sign-in on an iPhone. Not you? Review your sessions.”</li></ul>
+<p>Finora’s cards screen is called “Your cards. Your rules.” for a reason: freeze, limits and card details sit right under the card.</p>
+<h2 id="design-calm-pending-and-failed-states">8. Design calm pending and failed states</h2>
+<p>Payments don’t always go through first time. When they don’t, people panic, because it’s money. A vague “Something went wrong” makes it worse.</p>
+<ul><li>Say clearly whether the money left the account</li><li>Give a realistic time for pending payments and refunds</li><li>Offer one next step: try again, change the payment method or contact support</li><li>Keep a receipt or reference number on screen for every transaction</li></ul>
+<h2 id="a-quick-trust-check-for-your-fintech-app">A quick trust check for your fintech app</h2>
+<ol><li>Does the home screen answer “how am I doing?” in one glance?</li><li>Do users see why you need their data at the moment you ask for it?</li><li>Are fees and the final total visible before every confirm button?</li><li>Is there a clear warning before anything that can’t be undone?</li><li>Can users freeze a card or sign out a device in one or two taps?</li><li>Does every failed payment say what happened to the money?</li></ol>
+<p>If you answer “no” to two or more, users are probably double-checking your app or keeping their main account somewhere else.</p>
+<h2 id="putting-it-together">Putting it together</h2>
+<p>Trust in a finance app isn’t a badge or a padlock icon. It’s the sum of small moments: knowing why you’re asked for something, seeing the full cost before you pay and being able to act when something looks wrong. Get those moments right and people stop treating your app as a second account and start using it every day.</p>
+<p>If you’re building a finance app, start with <a href="mobile-app-onboarding-ux">mobile app onboarding that gets people to a working account</a> and <a href="thumb-friendly-mobile-app-design">thumb-friendly layouts for one-handed use</a>. Adding AI to your product? Read <a href="ai-feature-ux-trust-patterns">how to design AI features people trust</a>. Want an outside view on your app? That’s part of my <a href="../services">mobile app UI/UX design work</a>.</p>
+<div class="bcta"><div><b>BUILDING A FINANCE APP?</b><p>Send me your screens and I’ll show you where users hesitate and what to fix first.</p></div><div class="bcta__btns"><a href="../contact">Let’s talk <span class="tarr" aria-hidden="true">→</span></a><a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1UZaHdWdPZfNbz6EbeKSVkB_2joCzfSsNoj5VowWSXTNTKhWIxMsYi6u_b1enccbM40qFm4Rm3" target="_blank" rel="noopener">Book a free call</a></div></div>
+<section class="bfaq"><h2 id="quick-answers">Quick answers</h2><details open><summary>What makes good fintech app UX?</summary><p>Good fintech UX makes people feel safe and in control. It answers the main money question on the first screen, explains why data is needed, shows fees and totals before every payment, warns before actions that can’t be undone and gives users controls like freezing a card.</p></details><details><summary>How do you build trust in a banking app?</summary><p>Show security at the moments people feel exposed, such as sharing ID or sending money, use plain language for every number, design clear review and success screens for payments and make pending and failed states say exactly what happened to the money.</p></details><details><summary>How many steps should fintech onboarding have?</summary><p>As few as regulation allows, but the number matters less than how predictable it feels. Show progress, explain why each detail is needed, let people save and return and tell them how long approval takes.</p></details></section>
+
+<div class="bauthor"><span class="bp__av" aria-hidden="true">MK</span><div><b>Written by Manpreet Kaur</b><p>Senior freelance UI/UX designer in Mohali, India. Top Rated on Upwork with 100% Job Success, designing SaaS products, e-commerce stores and mobile apps since 2021.</p><div class="bauthor__links"><a href="../about">About me</a><a href="https://www.linkedin.com/in/manpreet-kaur-uiux/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.upwork.com/freelancers/~0199f7520e8c05b6f7" target="_blank" rel="noopener">Upwork</a><a href="../work">Case studies</a></div></div></div>
+    </div>
+    <aside class="bp__aside" aria-label="About the author">
+      <div class="babout"><div class="babout__img"><img src="../images/blog/about-manpreet.webp" alt="UI/UX projects designed by Manpreet Kaur: Tadka, NOVA and Healix" width="760" height="460" loading="lazy"></div><span class="babout__av" aria-hidden="true">MK</span><p class="babout__t">About Manpreet</p><p class="babout__p">Manpreet Kaur is a freelance UI/UX designer in Mohali, India. She designs SaaS dashboards, mobile apps, websites and online stores for startups and growing businesses. Top Rated on Upwork with 100% Job Success and 1,300+ hours delivered.</p><a class="babout__more" href="../about">Learn more</a></div>
+      <div class="bshare2"><p>Share this article</p><div><button class="bshare__copy" type="button" aria-label="Copy link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/></svg></button><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fuiuxflow.co.in%2Fblog%2Ffintech-app-ux-design" target="_blank" rel="noopener" aria-label="Share on Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21h3z"/></svg><span class="vh">Share on Facebook</span></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fuiuxflow.co.in%2Fblog%2Ffintech-app-ux-design&amp;text=Fintech%20App%20UX%20Design%3A%208%20Patterns%20That%20Build%20Trust" target="_blank" rel="noopener" aria-label="Share on X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.8 3h3.1l-6.8 7.8L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L2 3h6.3l4.4 5.9zm-1.1 16.2h1.7L7.4 4.7H5.6z"/></svg><span class="vh">Share on X</span></a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fuiuxflow.co.in%2Fblog%2Ffintech-app-ux-design" target="_blank" rel="noopener" aria-label="Share on LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5A2.5 2.5 0 1 1 5 8.5a2.5 2.5 0 0 1-.02-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.84-2.05 3.79-2.05 4.05 0 4.8 2.66 4.8 6.12V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.95 1.32-1.95 2.69V21h-4z"/></svg><span class="vh">Share on LinkedIn</span></a></div></div>
+    </aside>
+  </div>
+</article>
+
+<section class="brel wrap">
+  <p class="kicker reveal">KEEP READING</p><h2 class="h2 reveal">MORE DESIGN READS</h2>
+  <div class="bgrid"><a class="bcard reveal" data-cat="Mobile apps" href="../blog/mobile-app-onboarding-ux"><div class="bcard__img"><img src="../images/blog/cover-mobile-app-onboarding-ux.webp" alt="Zipp ride app onboarding screens designed by Manpreet Kaur" loading="lazy"></div><div class="bcard__txt"><span class="bchip">Mobile apps</span><h3>Mobile App Onboarding UX: How to Turn First-Time Users Into Regulars</h3><p>The first two minutes decide whether people keep your app. Here’s how I design onboarding that gets users to value fast.</p><div class="bcard__foot"><span class="bmeta">2 min read</span><span class="bread">Read article <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div></a><a class="bcard reveal" data-cat="Mobile apps" href="../blog/thumb-friendly-mobile-app-design"><div class="bcard__img"><img src="../images/blog/cover-thumb-friendly-mobile-app-design.webp" alt="Illustration of the thumb zone on a phone screen" loading="lazy"></div><div class="bcard__txt"><span class="bchip">Mobile apps</span><h3>5 Rules for Thumb-Friendly Mobile App Design</h3><p>Your app is used on a bus, in a queue and with a coffee in the other hand. These five rules make it easy to use with one thumb.</p><div class="bcard__foot"><span class="bmeta">1 min read</span><span class="bread">Read article <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div></a><a class="bcard reveal" data-cat="SaaS" href="../blog/ai-feature-ux-trust-patterns"><div class="bcard__img"><img src="../images/blog/cover-ai-feature-ux-trust-patterns.webp?v=2" alt="FlowDeck AI inbox with notes on confidence, a labelled AI draft, send and edit, and approve before running" loading="lazy"></div><div class="bcard__txt"><span class="bchip">SaaS</span><h3>Designing AI Features Users Trust: 7 UX Patterns That Work</h3><p>People rarely give up on an AI feature because the model isn’t clever enough. They give up when they can’t tell what it did or how to fix it. These are the patterns I design with.</p><div class="bcard__foot"><span class="bmeta">5 min read</span><span class="bread">Read article <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div></a></div>
+</section>
+
+<section class="abcta wrap">
+  <div class="abcta__box reveal">
+    <h2 class="abcta__h">LET’S MAKE YOUR<br>PRODUCT EASIER.</h2>
+    <div class="abcta__btns"><a class="abcta__b" href="../contact">Let’s talk <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="abcta__g" href="../blog">All articles</a></div>
+  </div>
+</section>
+<footer class="footer">
+  <p class="footer__big">MANPREET KAUR</p>
+  <div class="footer__row">
+    <p>Freelance UI/UX Designer - Mohali, India · Working worldwide</p>
+    <p class="footer__soc"><a href="https://www.upwork.com/freelancers/~0199f7520e8c05b6f7?mp_source=share" target="_blank" rel="noopener">Upwork</a><a href="https://www.behance.net/uiuxflow19" target="_blank" rel="noopener">Behance</a><a href="https://www.linkedin.com/in/manpreet-kaur-uiux/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/manpreet.uiuxflow/" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@manpreet.uiuxflow" target="_blank" rel="noopener">YouTube</a><a href="/quiz">Quiz</a></p>
+  </div>
+  <div class="footer__bot"><p class="footer__c">© 2026 Manpreet Kaur<span class="footer__legal"><a href="/manpreet-kaur-ui-ux-brochure.pdf" download="Manpreet-Kaur-UI-UX-Brochure.pdf">Brochure (PDF)</a><a href="../privacy-policy">Privacy Policy</a><a href="../terms">Terms of Use</a></span></p></div>
+</footer>
+
+</main>
+<script src="../vendor/gsap.min.js"></script>
+<script src="../vendor/ScrollTrigger.min.js"></script>
+<script src="../vendor/lenis.min.js"></script>
+<script src="../js/pages.js?v=20261201a"></script>
+<script src="../js/menu.js?v=20261123a"></script>
+<script src="../js/nav.js?v=20261123a"></script>
+<script src="../js/extras.js?v=20261126p"></script>
+<script src="../js/blog.js?v=20261214a"></script>
+<a class="wa-float" href="https://wa.me/917527992711?text=Hi%20Manpreet%2C%20I%E2%80%99d%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener" aria-label="Chat with Manpreet on WhatsApp, +91 75279 92711"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg><span class="wa-float__t">Chat on WhatsApp</span></a>
+</body>
+</html>
