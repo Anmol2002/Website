@@ -218,3 +218,5 @@ html body .bcta b{color:#fff}
 .bshare2 a:hover,.bshare2 button:hover{background:var(--ink);color:#fff}
 .bshare2 svg{width:2rem;height:2rem}
 .bshare2 .ok{background:var(--or);color:#fff}
+/* Quick answers: question stays bold, answer is regular weight so the two read differently */
+html body .bp__body .bfaq details > p{font-weight:400;color:#4A3F3B}
