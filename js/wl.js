@@ -124,7 +124,8 @@
       });
       const json = await res.json().catch(() => ({}));
       if (!res.ok || String(json.success) === 'false') throw new Error('failed');
-      window.location.href = 'thanks';
+      const goThanks = () => { window.location.href = 'thanks'; };
+      if (window.uxLead) window.uxLead('partner_form', goThanks); else goThanks();
     } catch (_) {
       err.innerHTML = `Sorry, your message couldn’t be sent. Please email me directly at <a href="mailto:${mail}">${mail}</a>.`;
       err.hidden = false;

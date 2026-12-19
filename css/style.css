@@ -515,3 +515,5 @@ html body .cs-fig figcaption{font-size:max(1.7rem,13px);line-height:1.5}
 .cs-hero .crumbs{margin-bottom:3rem;color:#fff}
 @media (max-width:1023px){.crumbs{font-size:max(2.2rem,13px)}.cs-hero .crumbs{margin-bottom:4rem}}
 @media (max-width:1023px){.hero__loop--l{top:41rem}.hero__loop--r{top:39rem}}
+/* width/height attributes only reserve space; CSS keeps controlling the size */
+:where(img[width][height]){height:auto}

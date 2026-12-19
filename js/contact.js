@@ -178,7 +178,8 @@ form.addEventListener('submit', async (e) => {
     const json = await res.json().catch(() => ({}));
     if (!res.ok || String(json.success) === 'false') throw new Error(json.message || 'Request failed');
 
-    window.location.href = 'thanks'; return;
+    const goThanks = () => { window.location.href = 'thanks'; };
+    if (window.uxLead) window.uxLead('contact_form', goThanks); else goThanks(); return;
     form.hidden = true;
     form.previousElementSibling.hidden = true;               // subtitle
     form.previousElementSibling.previousElementSibling.hidden = true; // heading

@@ -3,11 +3,11 @@
 <head>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-4D47KGGFRD"></script>
-<script src="/js/ga-config.js?v=20261205a"></script>
+<script src="/js/ga-config.js?v=20261219a"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SaaS Dashboard UI/UX Design: 9 Principles | Manpreet Kaur</title>
-<meta name="description" content="Dashboard UI/UX design principles for SaaS: hierarchy, empty states, filters, tables and charts, and how to turn complex data into a dashboard teams use.">
+<title>SaaS Dashboard Design: UI/UX Principles That Work | Manpreet Kaur</title>
+<meta name="description" content="How to design a SaaS dashboard teams use: clear hierarchy, numbers with context, filters, tables, charts and empty states, with examples from real projects.">
 <meta name="author" content="Manpreet Kaur">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <meta name="theme-color" content="#FF5A1F">
@@ -24,8 +24,8 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Manpreet Kaur — UI/UX Designer">
 <meta property="og:locale" content="en_IN">
-<meta property="og:title" content="SaaS Dashboard Design: 9 Principles That Make Complex Data Simple">
-<meta property="og:description" content="Dashboard UI/UX design principles for SaaS: hierarchy, empty states, filters, tables and charts, and how to turn complex data into a dashboard teams use.">
+<meta property="og:title" content="SaaS Dashboard Design: UI/UX Principles That Work | Manpreet Kaur">
+<meta property="og:description" content="How to design a SaaS dashboard teams use: clear hierarchy, numbers with context, filters, tables, charts and empty states, with examples from real projects.">
 <meta property="og:url" content="https://uiuxflow.co.in/blog/saas-dashboard-design-principles">
 <meta property="og:image" content="https://uiuxflow.co.in/images/blog/cover-saas-dashboard-design-principles.jpg?v=20261219b">
 <meta property="og:image:alt" content="Flowdeck SaaS dashboard annotated with dashboard design principles">
@@ -33,8 +33,8 @@
 <meta property="article:author" content="Manpreet Kaur">
 <meta property="article:section" content="SaaS">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="SaaS Dashboard Design: 9 Principles That Make Complex Data Simple">
-<meta name="twitter:description" content="Dashboard UI/UX design principles for SaaS: hierarchy, empty states, filters, tables and charts, and how to turn complex data into a dashboard teams use.">
+<meta name="twitter:title" content="SaaS Dashboard Design: UI/UX Principles That Work | Manpreet Kaur">
+<meta name="twitter:description" content="How to design a SaaS dashboard teams use: clear hierarchy, numbers with context, filters, tables, charts and empty states, with examples from real projects.">
 <meta name="twitter:image" content="https://uiuxflow.co.in/images/blog/cover-saas-dashboard-design-principles.jpg?v=20261219b">
 <link rel="preload" href="../fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">
@@ -45,8 +45,8 @@
       "@type": "WebPage",
       "@id": "https://uiuxflow.co.in/blog/saas-dashboard-design-principles#page",
       "url": "https://uiuxflow.co.in/blog/saas-dashboard-design-principles",
-      "name": "SaaS Dashboard UI/UX Design: 9 Principles | Manpreet Kaur",
-      "description": "Dashboard UI/UX design principles for SaaS: hierarchy, empty states, filters, tables and charts, and how to turn complex data into a dashboard teams use.",
+      "name": "SaaS Dashboard Design: UI/UX Principles That Work | Manpreet Kaur",
+      "description": "How to design a SaaS dashboard teams use: clear hierarchy, numbers with context, filters, tables, charts and empty states, with examples from real projects.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://uiuxflow.co.in/#website"
@@ -94,7 +94,7 @@
       "author": {
         "@id": "https://uiuxflow.co.in/#manpreet"
       },
-      "description": "Dashboard UI/UX design principles for SaaS: hierarchy, empty states, filters, tables and charts, and how to turn complex data into a dashboard teams use.",
+      "description": "How to design a SaaS dashboard teams use: clear hierarchy, numbers with context, filters, tables, charts and empty states, with examples from real projects.",
       "publisher": {
         "@id": "https://uiuxflow.co.in/#manpreet"
       },
@@ -151,7 +151,7 @@
 }
 </script>
 <link rel="stylesheet" href="../vendor/lenis.css">
-<link rel="stylesheet" href="../css/style.css?v=20261201a">
+<link rel="stylesheet" href="../css/style.css?v=20261219a">
 <link rel="stylesheet" href="../css/pages.css?v=20261207a">
 <script src="/js/motion-flag.js?v=20261205a"></script>
 <link rel="stylesheet" href="../css/extras.css?v=20261212a">
@@ -206,7 +206,7 @@
     <p class="bp__lead">A dashboard isn’t a wall of charts. Here are the principles I use to design SaaS dashboards people open every morning.</p>
     <div class="bp__by"><span class="bp__av" aria-hidden="true">MK</span><div><b>Manpreet Kaur</b><div class="bmeta"><span>Senior UI/UX Designer</span><i></i><span>4 min read</span></div></div></div>
   </header>
-  <figure class="bp__cover wrap"><img src="../images/blog/cover-saas-dashboard-design-principles.webp?v=20261219b" alt="Flowdeck SaaS dashboard annotated with dashboard design principles"></figure>
+  <figure class="bp__cover wrap"><img width="1600" height="1000" src="../images/blog/cover-saas-dashboard-design-principles.webp?v=20261219b" alt="Flowdeck SaaS dashboard annotated with dashboard design principles"></figure>
   <div class="bp__grid wrap">
     <aside class="bp__side">
       <nav class="btoc" aria-label="On this page"><p>ON THIS PAGE</p><ol><li><a href="#start-with-the-job-not-the-data">1. Start with the job, not the data</a></li><li><a href="#build-a-clear-visual-hierarchy">2. Build a clear visual hierarchy</a></li><li><a href="#make-numbers-meaningful">3. Make numbers meaningful</a></li><li><a href="#choose-the-simplest-chart-that-works">4. Choose the simplest chart that works</a></li><li><a href="#design-tables-for-scanning">5. Design tables for scanning</a></li><li><a href="#filters-should-be-visible-and-forgiving">6. Filters should be visible and forgiving</a></li><li><a href="#design-empty-loading-and-error-states">7. Design empty, loading and error states</a></li><li><a href="#keep-navigation-boring">8. Keep navigation boring</a></li><li><a href="#build-it-on-a-design-system">9. Build it on a design system</a></li><li><a href="#a-quick-dashboard-review-you-can-run-today">A quick dashboard review you can run today</a></li><li><a href="#putting-it-together">Putting it together</a></li><li><a href="#quick-answers">Quick answers</a></li></ol></nav>
@@ -221,7 +221,7 @@
 <p>A simple exercise I run with teams: write each user role on a sticky note, then list the questions that role asks the product every morning. Those questions become the widgets on the dashboard. Anything that doesn’t answer a question belongs in a report, not on the home screen.</p>
 <h2 id="build-a-clear-visual-hierarchy">2. Build a clear visual hierarchy</h2>
 <p>Put the most important numbers top left, where eyes land first. Use size, weight and colour to show priority, and keep the number of “loud” elements on screen small. If everything is bold, nothing is.</p>
-<figure class="bfig"><a href="../work/nexusflow-workflow-saas-dashboard"><img src="../images/nx_dash.jpg" alt="The Nexus dashboard leads with what needs action, then shows trends and activity below." loading="lazy"></a><figcaption><span>The Nexus dashboard leads with what needs action, then shows trends and activity below.</span><a href="../work/nexusflow-workflow-saas-dashboard">View project <span class="tarr" aria-hidden="true">→</span></a></figcaption></figure>
+<figure class="bfig"><a href="../work/nexusflow-workflow-saas-dashboard"><img width="1440" height="1024" src="../images/nx_dash.jpg" alt="The Nexus dashboard leads with what needs action, then shows trends and activity below." loading="lazy"></a><figcaption><span>The Nexus dashboard leads with what needs action, then shows trends and activity below.</span><a href="../work/nexusflow-workflow-saas-dashboard">View project <span class="tarr" aria-hidden="true">→</span></a></figcaption></figure>
 <h2 id="make-numbers-meaningful">3. Make numbers meaningful</h2>
 <p>A number alone tells users little. Pair key metrics with context: change versus last period, a target or a small trend line. “142 open requests, up 12% this week” is something people can act on.</p>
 <h2 id="choose-the-simplest-chart-that-works">4. Choose the simplest chart that works</h2>
@@ -259,7 +259,7 @@
 
 <section class="brel wrap">
   <p class="kicker reveal">KEEP READING</p><h2 class="h2 reveal">MORE DESIGN READS</h2>
-  <div class="bgrid"><a class="bcard reveal" data-cat="SaaS" href="../blog/confusing-dashboard-signs"><div class="bcard__img"><img src="../images/blog/cover-confusing-dashboard-signs.webp?v=20261219b" alt="Analytics dashboard marked up with questions where users get confused" loading="lazy"></div><div class="bcard__txt"><span class="bchip">SaaS</span><h3>5 Signs Your SaaS Dashboard Is Confusing Users (and How to Fix Them)</h3><p>Your dashboard can be full of useful data and still leave people lost. These five signs tell you it’s time to simplify, with a fix for each one.</p><div class="bcard__foot"><span class="bmeta">1 min read</span><span class="bread">Read article <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div></a><a class="bcard reveal" data-cat="Design systems" href="../blog/design-system-early-startups"><div class="bcard__img"><img src="../images/blog/cover-design-system-early-startups.webp" alt="Halcyon design system cover designed in Figma by Manpreet Kaur" loading="lazy"></div><div class="bcard__txt"><span class="bchip">Design systems</span><h3>Why Startups Need a Design System Earlier Than They Think</h3><p>Most startups wait until the product is a mess before building a design system. Starting small and early is cheaper, faster and kinder to your developers.</p><div class="bcard__foot"><span class="bmeta">2 min read</span><span class="bread">Read article <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div></a><a class="bcard reveal" data-cat="SaaS" href="../blog/saas-onboarding-first-win"><div class="bcard__img"><img src="../images/blog/cover-saas-onboarding-first-win.webp" alt="Illustration of an onboarding path leading to a first win" loading="lazy"></div><div class="bcard__txt"><span class="bchip">SaaS</span><h3>SaaS Onboarding: How to Get Users to Their First Win Faster</h3><p>Users don’t sign up for your product. They sign up for a result. The faster they get their first win, the more likely they are to stay.</p><div class="bcard__foot"><span class="bmeta">4 min read</span><span class="bread">Read article <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div></a></div>
+  <div class="bgrid"><a class="bcard reveal" data-cat="SaaS" href="../blog/confusing-dashboard-signs"><div class="bcard__img"><img width="1600" height="1000" src="../images/blog/cover-confusing-dashboard-signs.webp?v=20261219b" alt="Analytics dashboard marked up with questions where users get confused" loading="lazy"></div><div class="bcard__txt"><span class="bchip">SaaS</span><h3>5 Signs Your SaaS Dashboard Is Confusing Users (and How to Fix Them)</h3><p>Your dashboard can be full of useful data and still leave people lost. These five signs tell you it’s time to simplify, with a fix for each one.</p><div class="bcard__foot"><span class="bmeta">1 min read</span><span class="bread">Read article <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div></a><a class="bcard reveal" data-cat="Design systems" href="../blog/design-system-early-startups"><div class="bcard__img"><img width="1600" height="1000" src="../images/blog/cover-design-system-early-startups.webp" alt="Halcyon design system cover designed in Figma by Manpreet Kaur" loading="lazy"></div><div class="bcard__txt"><span class="bchip">Design systems</span><h3>Why Startups Need a Design System Earlier Than They Think</h3><p>Most startups wait until the product is a mess before building a design system. Starting small and early is cheaper, faster and kinder to your developers.</p><div class="bcard__foot"><span class="bmeta">2 min read</span><span class="bread">Read article <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div></a><a class="bcard reveal" data-cat="SaaS" href="../blog/saas-onboarding-first-win"><div class="bcard__img"><img width="1600" height="1000" src="../images/blog/cover-saas-onboarding-first-win.webp" alt="Illustration of an onboarding path leading to a first win" loading="lazy"></div><div class="bcard__txt"><span class="bchip">SaaS</span><h3>SaaS Onboarding: How to Get Users to Their First Win Faster</h3><p>Users don’t sign up for your product. They sign up for a result. The faster they get their first win, the more likely they are to stay.</p><div class="bcard__foot"><span class="bmeta">4 min read</span><span class="bread">Read article <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div></a></div>
 </section>
 
 <section class="abcta wrap">
