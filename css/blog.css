@@ -220,3 +220,4 @@ html body .bcta b{color:#fff}
 .bshare2 .ok{background:var(--or);color:#fff}
 /* Quick answers: question stays bold, answer is regular weight so the two read differently */
 html body .bp__body .bfaq details > p{font-weight:400;color:#4A3F3B}
+.bl__f sup{font-size:.7em;margin-left:.4em;opacity:.55;font-weight:400;vertical-align:super;line-height:0}
