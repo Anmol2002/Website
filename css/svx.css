@@ -1,0 +1,69 @@
+/* Services page: proof, FAQ, plan finder, process examples */
+.svp{padding:clamp(40px,6vw,90px) 0 clamp(20px,3vw,40px)}
+.svp__stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:18px}
+.svp__stat{background:var(--card);border-radius:22px;padding:24px 26px}
+.svp__stat b{display:block;font:400 clamp(40px,4vw,58px)/1 "Anton";color:var(--ink)}
+.svp__stat b em{font-style:normal;color:var(--or)}
+.svp__stat span{display:block;margin-top:8px;font-weight:600;font-size:14px;line-height:1.3;color:var(--mute)}
+.svp__row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.svp__rv{margin:0;background:#fff;border-radius:22px;padding:26px;display:flex;flex-direction:column;gap:16px;box-shadow:0 22px 44px -32px rgba(80,30,10,.45)}
+.svp__stars{color:#F5A400;font-size:17px;letter-spacing:2px;line-height:1}
+.svp__rv blockquote{margin:0;font-size:17px;line-height:1.55;color:#2a2220}
+.svp__rv figcaption{display:flex;align-items:center;gap:12px;margin-top:auto;font-weight:600;font-size:14px;line-height:1.3;color:var(--ink)}
+.svp__rv figcaption small{display:block;font-weight:400;color:var(--mute)}
+.svp__av{flex:none;width:40px;height:40px;border-radius:50%;background:var(--or);color:#fff;display:grid;place-items:center;font-size:13px;font-weight:600}
+.svp__ver{margin-left:auto;font-size:12px;color:#14A800;border:1px solid rgba(20,168,0,.35);padding:6px 10px;border-radius:999px;white-space:nowrap}
+.svp__more{display:inline-flex;margin-top:18px;font-weight:600;font-size:15px;color:var(--or);text-decoration:none}
+.svp__more:hover{text-decoration:underline;text-underline-offset:4px}
+.sfaq{padding:clamp(30px,5vw,70px) 0;display:grid;grid-template-columns:1fr 1.6fr;gap:clamp(24px,5vw,70px);align-items:start}
+.sfaq__h{font:400 clamp(44px,5vw,72px)/.95 "Anton";margin:10px 0 0;color:var(--ink)}
+.sfaq__h span{color:var(--or)}
+.sfaq__list details{border-bottom:1px solid rgba(20,20,20,.12);padding:20px 0}
+.sfaq__list details:first-child{border-top:1px solid rgba(20,20,20,.12)}
+.sfaq__list summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;font-weight:600;font-size:clamp(17px,1.4vw,20px);line-height:1.35;color:var(--ink);cursor:pointer}
+.sfaq__list summary::-webkit-details-marker{display:none}
+.sfaq__list summary::after{content:"+";flex:none;width:36px;height:36px;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:22px;font-weight:400;transition:background .3s,color .3s}
+.sfaq__list details[open] summary::after{content:"\2013";background:var(--or);color:#fff}
+.sfaq__list summary:focus-visible{outline:2px solid var(--or);outline-offset:4px;border-radius:8px}
+.sfaq__list p{margin:12px 0 0;max-width:62ch;font-size:16px;line-height:1.6;color:var(--mute)}
+.fit{margin:clamp(20px,4vw,50px) auto clamp(40px,6vw,80px);background:var(--ink);color:#fff;border-radius:28px;padding:clamp(28px,4vw,48px);display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(24px,4vw,52px);align-items:center}
+.fit__k{margin:0;font-weight:600;font-size:12px;letter-spacing:.14em;color:var(--or)}
+.fit__h{font:400 clamp(40px,4.4vw,60px)/.95 "Anton";margin:12px 0 16px;color:#fff}
+.fit__h span{color:var(--or)}
+.fit__p{margin:0;font-size:16px;line-height:1.55;color:#cfc5c1}
+.fit__step{display:flex;justify-content:space-between;font-weight:600;font-size:12px;letter-spacing:.08em;color:#9a8f8b;margin-bottom:10px}
+.fit__back{all:unset;cursor:pointer;color:#cfc5c1}.fit__back:hover,.fit__back:focus-visible{color:#fff;text-decoration:underline}
+.fit__bar{height:6px;border-radius:9px;background:rgba(255,255,255,.12);margin-bottom:22px;overflow:hidden}
+.fit__bar i{display:block;height:100%;width:33%;border-radius:9px;background:var(--or);transition:width .45s cubic-bezier(.22,1,.36,1)}
+.fit__q{margin:0 0 14px;font-weight:600;font-size:17px;color:#fff}
+.fit__opts{display:flex;flex-wrap:wrap;gap:10px}
+.fit__opts button{all:unset;box-sizing:border-box;cursor:pointer;padding:13px 16px;border-radius:14px;border:1px solid rgba(255,255,255,.2);font-weight:600;font-size:14px;line-height:1;color:#fff;transition:background .25s,border-color .25s,transform .25s}
+.fit__opts button:hover{border-color:var(--or);transform:translateY(-2px)}
+.fit__opts button:focus-visible{outline:2px solid var(--or);outline-offset:3px}
+.fit__opts button[aria-pressed="true"]{background:var(--or);border-color:var(--or)}
+.fit__res{margin-top:22px;background:#fff;color:var(--ink);border-radius:18px;padding:18px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.fit__res[hidden]{display:none}
+.fit__res small{display:block;font-size:13px;color:var(--mute)}
+.fit__res b{display:block;font:400 30px/1.05 "Anton";letter-spacing:.01em}
+.fit__res .fit__go{margin-left:auto;background:var(--or);color:#fff;border-radius:999px;padding:13px 18px;font-weight:600;font-size:14px;text-decoration:none;white-space:nowrap}
+.fit__res .fit__go:hover{background:#e04a12}
+.fit__again{all:unset;cursor:pointer;font-size:13px;color:var(--mute);text-decoration:underline;text-underline-offset:3px}
+/* process examples */
+.s4__btn{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:6px;margin-top:14px;font-weight:600;font-size:14px;color:var(--or)}
+.s4__btn:focus-visible{outline:2px solid var(--or);outline-offset:4px;border-radius:6px}
+.s4__btn i{font-style:normal;display:inline-block;transition:transform .3s}
+.s4__btn[aria-expanded="true"] i{transform:rotate(45deg)}
+.s4__x{margin-top:14px}
+.s4__x[hidden]{display:none}
+.s4__img{display:block;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,.14);background:#1d1d1d}
+.s4__img img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top;transition:transform .6s cubic-bezier(.22,1,.36,1)}
+.s4__img:hover img{transform:scale(1.04)}
+.s4__cap{display:inline-flex;margin-top:10px;font-size:13px;color:#cfc5c1;text-decoration:none}
+.s4__cap:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
+@media (max-width:900px){
+  .svp__stats{grid-template-columns:repeat(2,1fr);gap:12px}
+  .svp__row{grid-template-columns:1fr;gap:12px}
+  .sfaq{grid-template-columns:1fr}
+  .fit{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){.fit__bar i,.s4__img img,.fit__opts button,.s4__btn i{transition:none}}
