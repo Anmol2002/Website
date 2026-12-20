@@ -117,3 +117,5 @@
 .wc[href="work/flowora-ai-form-builder-saas"] .dv{--st:#AABDCE;--st2:#D3E1EE}
 .wc[href="work/clubhouse-skincare-ecommerce-website"] .dv{--st:#C1C2C4;--st2:#EEEFF1}
 
+/* device covers sit a little lower so the project name behind them shows */
+.wc[data-device] .dv{transform:translateY(8%)}
