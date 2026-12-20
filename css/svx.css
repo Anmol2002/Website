@@ -1,5 +1,5 @@
 /* Services page: proof, FAQ, plan finder, process examples */
-.svp{padding:clamp(40px,6vw,90px) 0 clamp(20px,3vw,40px)}
+.svp{padding-top:clamp(40px,6vw,90px);padding-bottom:clamp(20px,3vw,40px)}
 .svp__stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:18px}
 .svp__stat{background:var(--card);border-radius:22px;padding:24px 26px}
 .svp__stat b{display:block;font:400 clamp(40px,4vw,58px)/1 "Anton";color:var(--ink)}
@@ -16,7 +16,7 @@
 .svp__ver{font-size:12px;color:#14A800;border:1px solid rgba(20,168,0,.35);padding:6px 10px;border-radius:999px;white-space:nowrap}
 .svp__more{display:inline-flex;margin-top:18px;font-weight:600;font-size:15px;color:var(--or);text-decoration:none}
 .svp__more:hover{text-decoration:underline;text-underline-offset:4px}
-.sfaq{padding:clamp(30px,5vw,70px) 0;display:grid;grid-template-columns:1fr 1.6fr;gap:clamp(24px,5vw,70px);align-items:start}
+.sfaq{padding-top:clamp(30px,5vw,70px);padding-bottom:clamp(30px,5vw,70px);display:grid;grid-template-columns:1fr 1.6fr;gap:clamp(24px,5vw,70px);align-items:start}
 .sfaq__h{font:400 clamp(44px,5vw,72px)/.95 "Anton";margin:10px 0 0;color:var(--ink)}
 .sfaq__h span{color:var(--or)}
 .sfaq__list details{border-bottom:1px solid rgba(20,20,20,.12);padding:20px 0}
