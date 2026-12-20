@@ -36,12 +36,27 @@
   }
   // ---- process examples (start closed on smaller screens so the grid stays even)
   if(window.innerWidth>600&&window.innerWidth<1024){document.querySelectorAll('.s4__btn[aria-expanded="true"]').forEach(function(b){b.setAttribute('aria-expanded','false');b.querySelector('span').textContent='See example';var x=document.getElementById(b.getAttribute('aria-controls'));if(x)x.hidden=true;});}
-  document.querySelectorAll('.s4__btn').forEach(function(b){
+  var btns=[].slice.call(document.querySelectorAll('.s4__btn'));
+  function setOpen(b,open){
+    var x=document.getElementById(b.getAttribute('aria-controls'));if(!x)return;
+    b.setAttribute('aria-expanded',open?'true':'false');x.hidden=!open;
+    b.querySelector('span').textContent=open?'Hide example':'See example';
+  }
+  function only(b){btns.forEach(function(o){setOpen(o,o===b);});if(window.ScrollTrigger)window.ScrollTrigger.refresh();}
+  btns.forEach(function(b){
     b.addEventListener('click',function(){
-      var x=document.getElementById(b.getAttribute('aria-controls'));var open=b.getAttribute('aria-expanded')==='true';
-      b.setAttribute('aria-expanded',open?'false':'true');x.hidden=open;
-      b.querySelector('span').textContent=open?'See example':'Hide example';
-      if(window.ScrollTrigger)window.ScrollTrigger.refresh();
+      var open=b.getAttribute('aria-expanded')==='true';
+      if(open){setOpen(b,false);if(window.ScrollTrigger)window.ScrollTrigger.refresh();}else only(b);
     });
   });
+  // on mouse devices, hovering (or keyboard focus on) a step shows its example and hides the others
+  if(window.matchMedia&&window.matchMedia('(hover:hover) and (pointer:fine)').matches){
+    var t;
+    btns.forEach(function(b){
+      var step=b.closest('.s4');if(!step)return;
+      step.addEventListener('mouseenter',function(){clearTimeout(t);t=setTimeout(function(){if(b.getAttribute('aria-expanded')!=='true')only(b);},90);});
+      step.addEventListener('mouseleave',function(){clearTimeout(t);});
+      step.addEventListener('focusin',function(){if(b.getAttribute('aria-expanded')!=='true')only(b);});
+    });
+  }
 })();
