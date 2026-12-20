@@ -95,6 +95,7 @@ Key facts:
 ## Blog: UI/UX guides
 
 - [Website Redesign Checklist: 4 Things to Check First](https://uiuxflow.co.in/blog/before-website-redesign-checklist): Planning a website or app redesign? Check 4 things first: your data, users, goal and content. A short pre-redesign checklist that saves months.
+- [Do I Need a UI/UX Designer, or Can My Developer Handle the Design?](https://uiuxflow.co.in/blog/do-i-need-a-ui-ux-designer): Can your developer design your app or website, or do you need a UI/UX designer? When a developer is enough, the signs you need a designer, and what AI changes.
 - [Healthcare Website Design: 9 UX Rules Patients Trust](https://uiuxflow.co.in/blog/healthcare-website-design): Patients compare clinics before they book. 9 healthcare website design rules so nervous patients trust the page and book a visit.
 - [Fintech App UX Design: 8 Patterns That Build Trust](https://uiuxflow.co.in/blog/fintech-app-ux-design): People don’t leave finance apps over features. They leave when they don’t feel safe. 8 fintech app UX patterns for banking apps people trust.
 - [Designing AI Features Users Trust: 7 UX Patterns That Work](https://uiuxflow.co.in/blog/ai-feature-ux-trust-patterns): Users don’t abandon AI features because the model is weak. They leave when they can’t check it. 7 UX patterns I use to design AI features people trust.

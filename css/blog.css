@@ -221,3 +221,7 @@ html body .bcta b{color:#fff}
 /* Quick answers: question stays bold, answer is regular weight so the two read differently */
 html body .bp__body .bfaq details > p{font-weight:400;color:#4A3F3B}
 .bl__f sup{font-size:.7em;margin-left:.4em;opacity:.55;font-weight:400;vertical-align:super;line-height:0}
+/* two text columns (comparison tables) */
+.btable--cmp td:last-child,.btable--cmp th:last-child{text-align:left;white-space:normal}
+.btable--cmp th,.btable--cmp td{width:50%;vertical-align:top}
+.btable--cmp tbody tr:nth-child(3) td{font-weight:inherit;color:inherit}
