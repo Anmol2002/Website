@@ -76,3 +76,12 @@
   .svp__rv blockquote{font-size:16px}
   .steps4__row{grid-template-columns:1fr!important}
 }
+/* section panels: pricing, proof and FAQ each sit in their own rounded panel */
+.svx-panel{border-radius:40px;margin-left:clamp(10px,2vw,30px);margin-right:clamp(10px,2vw,30px)}
+.price.svx-panel{background:#FFF6F2;padding-top:clamp(50px,7vw,100px)!important;padding-bottom:clamp(40px,6vw,90px)!important}
+.svp.svx-panel{background:#fff;margin-top:30px;padding-bottom:clamp(40px,5vw,70px)}
+.svp.svx-panel .svp__stat{background:#FCE6E1}
+.svp.svx-panel .svp__rv{box-shadow:0 0 0 1px rgba(20,20,20,.08)}
+.sfaq.svx-panel{background:#FFF6F2;margin-top:30px;margin-bottom:30px}
+.srvwl{padding-top:30px}
+@media (max-width:600px){.svx-panel{border-radius:26px}}
