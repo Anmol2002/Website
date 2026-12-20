@@ -34,7 +34,8 @@
     box.querySelector('.fit__again').addEventListener('click',function(){step=0;ans=[];res.hidden=true;render();var f=opts.querySelector('button');if(f)f.focus();});
     render();
   }
-  // ---- process examples
+  // ---- process examples (start closed on smaller screens so the grid stays even)
+  if(window.innerWidth<1024){document.querySelectorAll('.s4__btn[aria-expanded="true"]').forEach(function(b){b.setAttribute('aria-expanded','false');b.querySelector('span').textContent='See example';var x=document.getElementById(b.getAttribute('aria-controls'));if(x)x.hidden=true;});}
   document.querySelectorAll('.s4__btn').forEach(function(b){
     b.addEventListener('click',function(){
       var x=document.getElementById(b.getAttribute('aria-controls'));var open=b.getAttribute('aria-expanded')==='true';
