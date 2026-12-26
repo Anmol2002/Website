@@ -225,3 +225,5 @@ html body .bp__body .bfaq details > p{font-weight:400;color:#4A3F3B}
 .btable--cmp td:last-child,.btable--cmp th:last-child{text-align:left;white-space:normal}
 .btable--cmp th,.btable--cmp td{width:50%;vertical-align:top}
 .btable--cmp tbody tr:nth-child(3) td{font-weight:inherit;color:inherit}
+
+@media (max-width:600px){.bp__by .bdt-dot{display:none}.bp__by .bdt{flex-basis:100%}}
