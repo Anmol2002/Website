@@ -94,6 +94,7 @@ Key facts:
 
 ## Blog: UI/UX guides
 
+- [UI/UX Design in 2026: The Year in Review, Quarter by Quarter](https://uiuxflow.co.in/blog/ui-ux-design-2026-year-in-review): A quarter-by-quarter review of UI/UX design in 2026, from AI fatigue to generative UI, the Liquid Glass fix, Config India and new accessibility rules.
 - [UI/UX Design Trends for 2027: What’s Worth Using and What to Skip](https://uiuxflow.co.in/blog/ui-ux-design-trends-2027): The UI/UX design trends worth using in 2027, from AI agents and voice to accessible design, and the ones to skip.
 - [Website Redesign Checklist: 4 Things to Check First](https://uiuxflow.co.in/blog/before-website-redesign-checklist): Planning a website or app redesign? Check 4 things first: your data, users, goal and content. A short pre-redesign checklist that saves months.
 - [Mobile Product Page UX: What Shoppers Need to See Before They Scroll](https://uiuxflow.co.in/blog/mobile-product-page-ux): Most shoppers now buy on their phones. What a mobile product page must show before the scroll, from photos and price to size, delivery and an add-to-bag button.
